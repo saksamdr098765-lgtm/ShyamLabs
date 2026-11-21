@@ -58,7 +58,7 @@ export default function Step5Results({ assessment }) {
               return (
                 <TrackingLink
                   key={item.packageId}
-                  href={`/packages/${item.packageId}`}
+                  href={`/package-detail-page/${item.packageId}`}
                   tracking={`health-assessment-package-${item.packageId}`}
                   className="group rounded-2xl border border-blue-100 bg-blue-50/60 p-5 transition hover:-translate-y-0.5 hover:shadow-md"
                 >

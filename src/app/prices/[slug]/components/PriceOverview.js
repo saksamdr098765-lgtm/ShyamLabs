@@ -114,7 +114,7 @@ export default function PriceOverview({ priceCard, testTitle, slug }) {
               <div className="mt-5 rounded-xl bg-blue-50 border border-blue-200 p-3.5 text-xs text-blue-900">
                 <p className="font-bold">✨ Fast & Reliable Results</p>
                 <p className="mt-1 text-blue-800 leading-4">
-                  Samples are processed using modern automated equipment under strict diagnostic protocols.
+                  Samples are processed on modern diagnostic platforms at our partner laboratory under strict quality protocols.
                 </p>
               </div>
             </div>

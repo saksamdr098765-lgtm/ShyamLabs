@@ -130,7 +130,7 @@ export default function PackageComparison({ testTitle, offerPrice = 399, slug })
 
             <div className="mt-5 flex flex-wrap gap-2 pt-3 border-t border-green-500/30">
               <TrackingLink
-                href={`/packages/${featuredPackage.slug}`}
+                href={`/package-detail-page/${featuredPackage.slug}`}
                 tracking={`package-comp-view-${featuredPackage.slug}-${slug}`}
                 className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-[#78BE43] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-green-600"
               >

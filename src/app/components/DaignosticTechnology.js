@@ -17,15 +17,15 @@ const workflow = [
     icon: FaFlask,
   },
   {
-    title: "Laboratory Analysis",
+    title: "Partner Lab Processing",
     description:
-      "Samples processed using modern diagnostic equipment and workflows.",
+      "Samples processed using modern diagnostic platforms and calibrated workflows.",
     icon: FaMicroscope,
   },
   {
-    title: "Quality Validation",
+    title: "Quality Control Checks",
     description:
-      "Every result passes through strict quality-control verification.",
+      "Standard multi-step quality checks conducted during laboratory analysis.",
     icon: FaShieldAlt,
   },
   {
@@ -63,7 +63,7 @@ export default function DiagnosticTechnology() {
             viewport={{ once: true }}
           >
             <span className="inline-flex px-4 py-2 rounded-full border border-green-100 bg-green-50 text-[#78BE43] text-xs sm:text-sm font-semibold">
-              LABORATORY EXCELLENCE
+              DIAGNOSTIC PROCESS
             </span>
 
             <h2 className="mt-6 text-4xl sm:text-5xl md:text-6xl font-black text-slate-900 leading-[1]">
@@ -82,8 +82,8 @@ export default function DiagnosticTechnology() {
             {/* Trust Points */}
             <div className="mt-8 space-y-4">
               {[
-                "Automated Diagnostic Systems",
-                "Multi-Level Quality Validation",
+                "Modern Testing Platforms",
+                "Standardized Quality Checks",
                 "Fast Digital Reports",
                 "Home Sample Collection",
               ].map((item) => (

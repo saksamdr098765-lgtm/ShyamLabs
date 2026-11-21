@@ -281,7 +281,7 @@ export const blogs = [
       title: "CBC Test Price",
       description:
         "Check the latest CBC test price and available home sample collection options.",
-      href: "/prices/cbc-test-price-chandigarh",
+      href: "/tests/cbc-test",
     },
     {
       title: "CBC Test Details",
@@ -308,7 +308,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "CBC test with home sample collection.",
-          href: "/locations/cbc-test-in-chandigarh",
+          href: "/tests/cbc-test",
         },
         {
           title: "Mohali",
@@ -421,7 +421,7 @@ export const blogs = [
     description: "Get accurate CBC testing with doorstep sample collection and same-day reports.",
     buttonText: "Book Test Now",
     whatsappText: "Hi, I want to book a CBC test.",
-    features: ["Experienced Lab", "100+ Tests", "Fast Reports", "Experienced Staff"],
+    features: ["Tricity Phlebotomy", "100+ Tests", "Fast Reports", "Experienced Staff"],
     serviceLink:"/tests/cbc-test"
   },
 },
@@ -682,7 +682,7 @@ export const blogs = [
           title: "Thyroid Test Price",
           description:
             "Check the latest thyroid test price and available home sample collection options.",
-          href: "/prices/thyroid-test-price-chandigarh",
+          href: "/tests/thyroid-profile-test",
         },
         {
           title: "Thyroid Test Details",
@@ -710,7 +710,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Thyroid test with home sample collection.",
-          href: "/locations/thyroid-test-in-chandigarh",
+          href: "/tests/thyroid-profile-test",
         },
         {
           title: "Mohali",
@@ -838,7 +838,7 @@ export const blogs = [
     description: "Get accurate TSH, T3 & T4 testing with doorstep sample collection and same-day reports.",
     buttonText: "Book Test Now",
     whatsappText: "Hi, I want to book a thyroid test.",
-    features: ["Experienced Lab", "100+ Tests", "Fast Reports", "Experienced Staff"],
+    features: ["Tricity Phlebotomy", "100+ Tests", "Fast Reports", "Experienced Staff"],
     serviceLink: "/tests/thyroid-profile-test",
   },
 },
@@ -1163,7 +1163,7 @@ export const blogs = [
           title: "Lipid Profile Test Price",
           description:
             "Check the latest lipid profile test price and available home sample collection options.",
-          href: "/prices/lipid-profile-test-price-chandigarh",
+          href: "/tests/lipid-profile",
         },
         {
           title: "Lipid Profile Test Details",
@@ -1191,7 +1191,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Lipid profile test with home sample collection.",
-          href: "/locations/lipid-profile-test-in-chandigarh",
+          href: "/tests/lipid-profile",
         },
         {
           title: "Mohali",
@@ -1324,7 +1324,7 @@ export const blogs = [
     description: "Get accurate cholesterol testing with doorstep sample collection and same-day reports.",
     buttonText: "Book Test Now",
     whatsappText: "Hi, I want to book a lipid profile test.",
-    features: ["Experienced Lab", "100+ Tests", "Fast Reports", "Experienced Staff"],
+    features: ["Tricity Phlebotomy", "100+ Tests", "Fast Reports", "Experienced Staff"],
     serviceLink: "/tests/lipid-profile",
   },
 },
@@ -1691,7 +1691,7 @@ export const blogs = [
           title: "Liver Function Test Price",
           description:
             "Check the latest LFT price and available home sample collection options.",
-          href: "/prices/liver-function-test-price-chandigarh",
+          href: "/tests/liver-function-test",
         },
         {
           title: "Liver Function Test Details",
@@ -1719,7 +1719,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Liver function test with home sample collection.",
-          href: "/locations/liver-function-test-in-chandigarh",
+          href: "/tests/liver-function-test",
         },
         {
           title: "Mohali",
@@ -1847,7 +1847,7 @@ export const blogs = [
     description: "Get accurate LFT testing with doorstep sample collection and same-day reports.",
     buttonText: "Book Test Now",
     whatsappText: "Hi, I want to book a liver function test.",
-    features: ["Experienced Lab", "100+ Tests", "Fast Reports", "Experienced Staff"],
+    features: ["Tricity Phlebotomy", "100+ Tests", "Fast Reports", "Experienced Staff"],
     serviceLink: "/tests/liver-function-test",
   },
 },
@@ -2182,7 +2182,7 @@ export const blogs = [
           title: "Vitamin D Test Price",
           description:
             "Check the latest vitamin D test price and available home sample collection options.",
-          href: "/prices/vitamin-d-test-price-chandigarh",
+          href: "/tests/vitamin-d-test",
         },
         {
           title: "Vitamin D Test Details",
@@ -2210,7 +2210,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Vitamin D test with home sample collection.",
-          href: "/locations/vitamin-d-test-in-chandigarh",
+          href: "/tests/vitamin-d-test",
         },
         {
           title: "Mohali",
@@ -2343,7 +2343,7 @@ export const blogs = [
     description: "Get an accurate 25-OH vitamin D test with doorstep sample collection and same-day reports.",
     buttonText: "Book Test Now",
     whatsappText: "Hi, I want to book a vitamin D test.",
-    features: ["Experienced Lab", "100+ Tests", "Fast Reports", "Experienced Staff"],
+    features: ["Tricity Phlebotomy", "100+ Tests", "Fast Reports", "Experienced Staff"],
     serviceLink: "/tests/vitamin-d-test",
   },
 },
@@ -2714,7 +2714,7 @@ export const blogs = [
           title: "Dengue Test Price",
           description:
             "Check the latest dengue test price and available home sample collection options.",
-          href: "/prices/dengue-test-price-chandigarh",
+          href: "/tests/dengue-test",
         },
         {
           title: "Dengue Test Details",
@@ -2742,7 +2742,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Dengue test with home sample collection.",
-          href: "/locations/dengue-test-in-chandigarh",
+          href: "/tests/dengue-test",
         },
         {
           title: "Mohali",
@@ -2880,7 +2880,7 @@ export const blogs = [
     description: "Get accurate NS1, IgM and IgG dengue testing with doorstep sample collection and same-day reports.",
     buttonText: "Book Test Now",
     whatsappText: "Hi, I want to book a dengue test.",
-    features: ["Experienced Lab", "100+ Tests", "Fast Reports", "Experienced Staff"],
+    features: ["Tricity Phlebotomy", "100+ Tests", "Fast Reports", "Experienced Staff"],
     serviceLink: "/tests/dengue-test",
   },
 },
@@ -3281,7 +3281,7 @@ export const blogs = [
           title: "Typhoid Test Price",
           description:
             "Check the latest Widal and Typhidot prices and home sample collection options.",
-          href: "/prices/typhoid-test-price-chandigarh",
+          href: "/tests/widal-test",
         },
         {
           title: "Widal Test Details",
@@ -3315,7 +3315,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Typhoid test with home sample collection.",
-          href: "/locations/typhoid-test-in-chandigarh",
+          href: "/tests/widal-test",
         },
         {
           title: "Mohali",
@@ -3453,7 +3453,7 @@ export const blogs = [
     description: "Get accurate Widal and Typhidot testing with doorstep sample collection and same-day reports.",
     buttonText: "Book Test Now",
     whatsappText: "Hi, I want to book a typhoid test.",
-    features: ["Experienced Lab", "100+ Tests", "Fast Reports", "Experienced Staff"],
+    features: ["Tricity Phlebotomy", "100+ Tests", "Fast Reports", "Experienced Staff"],
     serviceLink: "/tests/typhidot-test",
   },
 },
@@ -3852,7 +3852,7 @@ export const blogs = [
           title: "HbA1c Test Price",
           description:
             "Check the latest HbA1c test price and available home sample collection options.",
-          href: "/prices/hba1c-test-price-chandigarh",
+          href: "/tests/hba1c-test",
         },
         {
           title: "HbA1c Test Details",
@@ -3880,7 +3880,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "HbA1c test with home sample collection.",
-          href: "/locations/hba1c-test-in-chandigarh",
+          href: "/tests/hba1c-test",
         },
         {
           title: "Mohali",
@@ -4018,7 +4018,7 @@ export const blogs = [
     description: "Get an accurate HbA1c test with doorstep sample collection and same-day reports. No fasting needed.",
     buttonText: "Book Test Now",
     whatsappText: "Hi, I want to book an HbA1c test.",
-    features: ["Experienced Lab", "100+ Tests", "Fast Reports", "Experienced Staff"],
+    features: ["Tricity Phlebotomy", "100+ Tests", "Fast Reports", "Experienced Staff"],
     serviceLink: "/tests/hba1c-test",
   },
 },
@@ -4388,7 +4388,7 @@ export const blogs = [
           title: "Vitamin B12 Test Price",
           description:
             "Check the latest vitamin B12 test price and available home sample collection options.",
-          href: "/prices/vitamin-b12-test-price-chandigarh",
+          href: "/tests/vitamin-b12-test",
         },
         {
           title: "Vitamin B12 Test Details",
@@ -4416,7 +4416,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Vitamin B12 test with home sample collection.",
-          href: "/locations/vitamin-b12-test-in-chandigarh",
+          href: "/tests/vitamin-b12-test",
         },
         {
           title: "Mohali",
@@ -4549,7 +4549,7 @@ export const blogs = [
     description: "Get an accurate vitamin B12 test with doorstep sample collection and same-day reports.",
     buttonText: "Book Test Now",
     whatsappText: "Hi, I want to book a vitamin B12 test.",
-    features: ["Experienced Lab", "100+ Tests", "Fast Reports", "Experienced Staff"],
+    features: ["Tricity Phlebotomy", "100+ Tests", "Fast Reports", "Experienced Staff"],
     serviceLink: "/tests/vitamin-b12-test",
   },
 },
@@ -4945,7 +4945,7 @@ export const blogs = [
           title: "KFT Test Price",
           description:
             "Check the latest KFT price and available home sample collection options.",
-          href: "/prices/kidney-function-test-price-chandigarh",
+          href: "/tests/kidney-function-test",
         },
         {
           title: "KFT Test Details",
@@ -4973,7 +4973,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Kidney function test with home sample collection.",
-          href: "/locations/kidney-function-test-in-chandigarh",
+          href: "/tests/kidney-function-test",
         },
         {
           title: "Mohali",
@@ -5116,7 +5116,7 @@ export const blogs = [
     description: "Get accurate KFT testing with doorstep sample collection and same-day reports.",
     buttonText: "Book Test Now",
     whatsappText: "Hi, I want to book a kidney function test.",
-    features: ["Experienced Lab", "100+ Tests", "Fast Reports", "Experienced Staff"],
+    features: ["Tricity Phlebotomy", "100+ Tests", "Fast Reports", "Experienced Staff"],
     serviceLink: "/tests/kidney-function-test",
   },
 },
@@ -5511,7 +5511,7 @@ export const blogs = [
           title: "Malaria Test Price",
           description:
             "Check the latest malaria test price and available home sample collection options.",
-          href: "/prices/malaria-test-price-chandigarh",
+          href: "/tests/mp-antigen-test",
         },
         {
           title: "Malaria Test Details",
@@ -5539,7 +5539,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Malaria test with home sample collection.",
-          href: "/locations/malaria-test-in-chandigarh",
+          href: "/tests/mp-antigen-test",
         },
         {
           title: "Mohali",
@@ -5677,7 +5677,7 @@ export const blogs = [
     description: "Get an accurate malaria antigen test with doorstep sample collection and same-day reports.",
     buttonText: "Book Test Now",
     whatsappText: "Hi, I want to book a malaria test.",
-    features: ["Experienced Lab", "100+ Tests", "Fast Reports", "Experienced Staff"],
+    features: ["Tricity Phlebotomy", "100+ Tests", "Fast Reports", "Experienced Staff"],
     serviceLink: "/tests/mp-antigen-test",
   },
 },
@@ -6083,7 +6083,7 @@ export const blogs = [
           title: "Blood Sugar Test Price",
           description:
             "Check the latest blood sugar test price and available home sample collection options.",
-          href: "/prices/blood-sugar-test-price-chandigarh",
+          href: "/tests/blood-sugar-test",
         },
         {
           title: "Blood Sugar Test Details",
@@ -6117,7 +6117,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Blood sugar test with home sample collection.",
-          href: "/locations/blood-sugar-test-in-chandigarh",
+          href: "/tests/blood-sugar-test",
         },
         {
           title: "Mohali",
@@ -6260,7 +6260,7 @@ export const blogs = [
     description: "Get an accurate fasting, post-meal, or random blood sugar test with doorstep sample collection and same-day reports.",
     buttonText: "Book Test Now",
     whatsappText: "Hi, I want to book a blood sugar test.",
-    features: ["Experienced Lab", "100+ Tests", "Fast Reports", "Experienced Staff"],
+    features: ["Tricity Phlebotomy", "100+ Tests", "Fast Reports", "Experienced Staff"],
     serviceLink: "/tests/blood-sugar-test",
   },
 },
@@ -6656,7 +6656,7 @@ export const blogs = [
           title: "Urine Test Price",
           description:
             "Check the latest urine routine test price and sample collection options.",
-          href: "/prices/urine-test-price-chandigarh",
+          href: "/tests/urine-examination",
         },
         {
           title: "Urine Test Details",
@@ -6684,7 +6684,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Urine routine test with convenient sample collection.",
-          href: "/locations/urine-test-in-chandigarh",
+          href: "/tests/urine-examination",
         },
         {
           title: "Mohali",
@@ -6822,7 +6822,7 @@ export const blogs = [
     description: "Get an accurate urine routine and microscopy test with easy sample collection and same-day reports.",
     buttonText: "Book Test Now",
     whatsappText: "Hi, I want to book a urine test.",
-    features: ["Experienced Lab", "100+ Tests", "Fast Reports", "Experienced Staff"],
+    features: ["Tricity Phlebotomy", "100+ Tests", "Fast Reports", "Experienced Staff"],
     serviceLink: "/tests/urine-examination",
   },
 },
@@ -6957,7 +6957,7 @@ export const blogs = [
           title: "CBC Test Price",
           description:
             "Check the latest CBC and hemoglobin test prices with home sample collection options.",
-          href: "/prices/cbc-test-price-chandigarh",
+          href: "/tests/cbc-test",
         },
         {
           title: "CBC Test Details",
@@ -6969,7 +6969,7 @@ export const blogs = [
           title: "Blood Test Price in Panchkula",
           description:
             "Compare full routine blood test prices and diagnostic health checkup packages.",
-          href: "/prices/blood-test-price-panchkula",
+          href: "/tests/cbc-test",
         },
       ],
     },
@@ -6991,7 +6991,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "CBC test and hemoglobin check with home sample collection.",
-          href: "/locations/cbc-test-in-chandigarh",
+          href: "/tests/cbc-test",
         },
         {
           title: "Mohali",
@@ -7024,7 +7024,7 @@ export const blogs = [
     description: "Get accurate hemoglobin testing with a Complete Blood Count (CBC), fast reports, affordable pricing, and convenient home sample collection from Shyam Pathology Lab.",
     buttonText: "Book CBC Test",
     whatsappText: "Hi, I want to book a cbc test.",
-    features: ["Experienced Lab", "100+ Tests", "Fast Reports", "Experienced Staff"],
+    features: ["Tricity Phlebotomy", "100+ Tests", "Fast Reports", "Experienced Staff"],
     serviceLink: "/tests/cbc-test",
     serviceName: "CBC Test",
   }
@@ -7134,7 +7134,7 @@ export const blogs = [
     { type: "heading", level: 2, text: "Cholesterol Testing in Panchkula" },
     { type: "paragraph", text: "Shyam Pathology Lab offers accurate Lipid Profile Testing in Panchkula with affordable pricing, experienced laboratory professionals, and convenient home sample collection services." },
     { type: "paragraph", text: "Patients from Panchkula, Chandigarh, Mohali, Zirakpur, Pinjore, Kalka, and surrounding areas can easily book cholesterol testing online or by phone." },
-    { type: "paragraph", text: "Our laboratory provides:" },
+    { type: "paragraph", text: "Our diagnostic collection service provides:" },
     { type: "list", items: ["Complete Lipid Profile", "Total Cholesterol", "LDL Cholesterol", "HDL Cholesterol", "Triglycerides", "VLDL Cholesterol", "Preventive Heart Health Packages", "Home Blood Sample Collection", "Same-Day Reports for most routine investigations"] },
     { type: "paragraph", text: "Regular cholesterol testing allows early detection of cardiovascular risk factors, enabling timely lifestyle changes and medical treatment before serious complications occur." },
     {
@@ -7147,7 +7147,7 @@ export const blogs = [
           title: "Lipid Profile Test Price",
           description:
             "Check the latest lipid profile and cholesterol test price with doorstep collection.",
-          href: "/prices/lipid-profile-test-price-chandigarh",
+          href: "/tests/lipid-profile",
         },
         {
           title: "Lipid Profile Test Details",
@@ -7159,7 +7159,7 @@ export const blogs = [
           title: "Blood Test Price in Panchkula",
           description:
             "Explore full body health checkup and cardiovascular test pricing.",
-          href: "/prices/blood-test-price-panchkula",
+          href: "/tests/cbc-test",
         },
       ],
     },
@@ -7181,7 +7181,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Lipid profile and cholesterol test with doorstep sample collection.",
-          href: "/locations/lipid-profile-test-in-chandigarh",
+          href: "/tests/lipid-profile",
         },
         {
           title: "Mohali",
@@ -7214,7 +7214,7 @@ export const blogs = [
     description: "Monitor your cholesterol levels with an accurate Lipid Profile Test, experienced laboratory professionals, affordable pricing, home sample collection, and reliable reports from Shyam Pathology Lab.",
     buttonText: "Book Lipid Profile Test",
     whatsappText: "Hi, I want to book a lipid profile test.",
-    features: ["Experienced Lab", "100+ Tests", "Fast Reports", "Experienced Staff"],
+    features: ["Tricity Phlebotomy", "100+ Tests", "Fast Reports", "Experienced Staff"],
     serviceLink: "/tests/lipid-profile",
     serviceName: "Lipid Profile Test",
   }

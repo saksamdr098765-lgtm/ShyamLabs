@@ -45,7 +45,7 @@ export default function MainFooter({links,packages}) {
               <div className="mt-8 flex flex-col sm:flex-row gap-4 sm:gap-6">
                 <div className="flex items-center gap-2 text-sm font-medium text-slate-700">
                   <FaCheckCircle className="text-[#78BE43]" />
-                  Certified Laboratory
+                  Certified Testing Standards
                 </div>
 
                 <div className="flex items-center gap-2 text-sm font-medium text-slate-700">

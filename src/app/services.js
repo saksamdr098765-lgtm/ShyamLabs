@@ -119,7 +119,7 @@ normalRanges: [
   title: "CBC Test in Panchkula",
   content: [
     "If you are looking for a CBC Test in Panchkula, Shyam Budget Friendly Labs offers reliable testing with home sample collection. A CBC test is one of the most frequently recommended blood tests and helps doctors evaluate overall health status.",
-    "Our laboratory follows strict quality standards and provides timely reports. Whether you need a routine health screening, pre-surgery evaluation, or follow-up monitoring, CBC testing provides valuable information about blood health."
+    "Our collection centre follows strict sample handling standards and provides timely reports. Tests are processed at a partner laboratory. Whether you need a routine health screening, pre-surgery evaluation, or follow-up monitoring, CBC testing provides valuable information about blood health."
   ]
 },
 {
@@ -1739,7 +1739,7 @@ keywords: [
     {
       title: "Benefits of Choosing Shyam Budget Friendly Labs",
       content: [
-        "Shyam Budget Friendly Labs is committed to providing reliable diagnostic services with affordable pricing and patient-focused care. Our laboratory follows strict quality standards to ensure accurate and dependable malaria testing.",
+        "Shyam Budget Friendly Labs is committed to providing reliable diagnostic services with affordable pricing and patient-focused care. Our diagnostic collection services follow strict quality standards to ensure accurate and dependable malaria testing.",
         "We offer professional home sample collection, experienced laboratory technicians, modern diagnostic equipment, same-day reporting for routine malaria investigations, transparent pricing, and excellent customer support. Patients can conveniently schedule blood collection from home without visiting the laboratory.",
         "Whether you require routine malaria screening, emergency fever evaluation, or follow-up testing after treatment, our diagnostic team is dedicated to delivering fast, accurate, and trustworthy reports."
       ]
@@ -1778,14 +1778,14 @@ keywords: [
       content: [
         "Shyam Budget Friendly Labs provides convenient home blood sample collection for Malaria Testing across Panchkula, Chandigarh, Mohali, Zirakpur, Pinjore, Kalka, and nearby locations.",
         "Our trained phlebotomists follow strict safety and hygiene protocols while collecting blood samples from your home, ensuring a comfortable and hassle-free experience for children, elderly patients, working professionals, and individuals who are unwell.",
-        "Once the sample is collected, it is transported safely to our laboratory for analysis using standardized diagnostic procedures. Reports are delivered quickly through online and offline channels, allowing doctors to begin treatment without unnecessary delays."
+        "Once the sample is collected, it is transported safely to our partner laboratory for analysis using standardized diagnostic procedures. Reports are delivered quickly through online and offline channels, allowing doctors to begin treatment without unnecessary delays."
       ]
     },
         {
       title: "How Is a Malaria Test Performed?",
       content: [
         "A Malaria Test is a simple blood investigation that helps identify malaria parasites or malaria-specific antigens in the bloodstream. The procedure is quick, safe, and usually takes only a few minutes to complete.",
-        "During sample collection, a trained healthcare professional cleans the skin and collects a small blood sample from a vein in your arm using sterile equipment. The sample is then transported to our laboratory under controlled conditions for analysis.",
+        "During sample collection, a trained healthcare professional cleans the skin and collects a small blood sample from a vein in your arm using sterile equipment. The sample is then transported to our partner laboratory under controlled conditions for analysis.",
         "Depending on your doctor's recommendation, the laboratory may perform a Rapid Malaria Antigen Test, Peripheral Blood Smear Examination, or both. In many cases, a Complete Blood Count (CBC) is also advised because malaria commonly causes low platelet counts, anemia, and changes in white blood cell levels.",
         "Once the analysis is complete, experienced laboratory professionals carefully verify the results before issuing the report. Most routine malaria reports are available on the same day, allowing doctors to begin treatment without unnecessary delays."
       ]
@@ -1815,7 +1815,7 @@ keywords: [
       title: "Why Choose Shyam Budget Friendly Labs?",
       content: [
         "Shyam Budget Friendly Labs is dedicated to providing high-quality diagnostic services with accurate reporting, affordable pricing, and exceptional patient care. We understand the importance of timely diagnosis, especially for infectious diseases such as malaria.",
-        "Our laboratory is equipped with modern diagnostic technology and follows strict quality control protocols to ensure reliable results. Every blood sample is handled by trained professionals using standardized laboratory procedures.",
+        "Our partner laboratory is equipped with modern diagnostic technology and follows strict quality control protocols to ensure reliable results. Every blood sample is handled by trained professionals using standardized laboratory procedures.",
         "Patients benefit from convenient online booking, home sample collection, transparent pricing, same-day reporting for routine malaria investigations, and responsive customer support. Our goal is to make diagnostic testing simple, affordable, and accessible for every family.",
         "Whether you live in Panchkula, Chandigarh, Mohali, Zirakpur, Pinjore, Kalka, or nearby areas, our experienced team is committed to delivering accurate malaria testing with the highest standards of safety and professionalism."
       ]
@@ -2095,7 +2095,7 @@ keywords: [
         {
       title: "Benefits of Choosing Shyam Budget Friendly Labs",
       content: [
-        "At Shyam Budget Friendly Labs, we believe that accurate diagnostics are the foundation of quality healthcare. Our laboratory follows standardized quality control procedures and uses modern diagnostic equipment to ensure reliable urine test results. Every sample is carefully processed and verified by experienced laboratory professionals before the final report is issued.",
+        "At Shyam Budget Friendly Labs, we believe that accurate diagnostics are the foundation of quality healthcare. Our partner testing network follows standardized quality control procedures and uses modern diagnostic platforms to ensure reliable urine test results. Every sample is carefully processed and verified by experienced laboratory professionals before the final report is issued.",
 
         "Patients choose us because of our affordable pricing, transparent service, convenient online booking, professional home sample collection, and fast digital report delivery. Whether you need a routine urine examination, a preventive health checkup, or follow-up monitoring for an existing medical condition, we are committed to providing dependable diagnostic services with complete patient satisfaction."
       ]
@@ -2277,7 +2277,7 @@ keywords: [
     "Choose your preferred date and collection time.",
     "Our trained phlebotomist visits your home.",
     "Samples are collected using sterile disposable equipment.",
-    "Samples are transported safely to our laboratory.",
+    "Samples are transported safely under controlled conditions to our partner laboratory.",
     "Reports are shared digitally via WhatsApp, Email, or Online Portal."
   ],
 
@@ -2347,7 +2347,7 @@ keywords: [
       content: [
         "Shyam Budget Friendly Labs provides safe, convenient, and professional Home Sample Collection services across Panchkula, Chandigarh, Mohali, Zirakpur, Pinjore, Kalka, New Chandigarh, and nearby areas. Instead of traveling to a diagnostic center or waiting in long queues, you can schedule a laboratory technician to visit your home at a time that suits you. Our service is designed to make pathology testing simple, comfortable, and accessible for everyone.",
 
-        "Whether you require a routine blood test, preventive health package, diabetes monitoring, thyroid profile, vitamin testing, urine examination, or doctor-prescribed investigations, our experienced phlebotomists collect samples using sterile disposable equipment while following strict hygiene and safety protocols. Every sample is transported safely to our laboratory to ensure accurate and reliable results."
+        "Whether you require a routine blood test, preventive health package, diabetes monitoring, thyroid profile, vitamin testing, urine examination, or doctor-prescribed investigations, our experienced phlebotomists collect samples using sterile disposable equipment while following strict hygiene and safety protocols. Every sample is transported safely to our partner laboratory to ensure accurate and reliable results."
       ]
     },
 

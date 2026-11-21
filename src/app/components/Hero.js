@@ -54,11 +54,15 @@ export default function Hero() {
             transition={{ duration: 0.4 }}
             className="lg:col-span-7 text-left"
           >
-            {/* NABL Quality Pill */}
+            {/* Quality Standard Pill */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-emerald-300/80 bg-emerald-50/90 text-emerald-800 text-xs font-bold shadow-2xs">
               <span className="flex h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
               <FiShield size={14} className="text-[#78BE43]" />
-              <span>NABL Quality Assured • Budget Friendly Pathology</span>
+              <span>
+                {SITE_CONFIG.trustFlags?.nablStatus
+                  ? "NABL Quality Assured • Budget Friendly Pathology"
+                  : "Quality Standard Testing • Budget Friendly Pathology"}
+              </span>
             </div>
 
             {/* Main Title */}
@@ -71,7 +75,7 @@ export default function Hero() {
 
             {/* Subtitle */}
             <p className="mt-3 sm:mt-4 text-sm sm:text-base lg:text-lg text-slate-600 leading-relaxed font-medium max-w-2xl">
-              100% precise pathology & diagnostic blood tests at transparent, budget-friendly rates with <span className="font-bold text-slate-800">Free Doorstep Sample Collection</span> across Chandigarh, Panchkula & Mohali.
+              Standardized diagnostic quality protocols & calibrated testing at transparent, budget-friendly rates with <span className="font-bold text-slate-800">Free Doorstep Sample Collection</span> across Panchkula, Chandigarh, Mohali & Zirakpur.
             </p>
 
             {/* Quick Search Chips */}
@@ -148,8 +152,10 @@ export default function Hero() {
                   <FiCheckCircle size={17} />
                 </div>
                 <div>
-                  <div className="text-xs font-bold text-slate-800">NABL Standard</div>
-                  <div className="text-[10px] text-slate-500 hidden sm:block">100% Accuracy</div>
+                  <div className="text-xs font-bold text-slate-800">
+                    {SITE_CONFIG.trustFlags?.nablStatus ? "NABL Standard" : "Quality Standard"}
+                  </div>
+                  <div className="text-[10px] text-slate-500 hidden sm:block">Calibrated Testing</div>
                 </div>
               </div>
             </div>
@@ -173,6 +179,7 @@ export default function Hero() {
                     src="/logo.png"
                     alt="Shyam Budget Friendly Labs"
                     fill
+                    sizes="(max-width: 640px) 260px, 280px"
                     priority
                     className="object-contain"
                   />

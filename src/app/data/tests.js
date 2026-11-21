@@ -41,10 +41,10 @@ export const tests = [
 
   seo: {
     // 52 characters
-    title: "Malaria Test in Chandigarh - MP Antigen Test & Price",
+    title: "Malaria Test Price in Panchkula & Chandigarh - MP Antigen | Shyam Labs",
     // 121 characters
     description:
-      "Book malaria test (MP antigen) in Chandigarh with home sample collection. Check malaria test price, results & report time.",
+      "Book rapid malaria MP antigen test in Panchkula & Chandigarh with doorstep sample collection. Check test price, results, and same-day reports.",
     keywords: [
       "malaria test",
       "mp antigen test",
@@ -86,7 +86,7 @@ export const tests = [
 
     bookButton: "Book Malaria Test",
 
-    bookingUrl: "/prices/malaria-test-price-chandigarh",
+    bookingUrl: "/tests/mp-antigen-test",
 
     phone: "tel:+919914899300",
   },
@@ -206,7 +206,7 @@ export const tests = [
 
     price: 150,
 
-    priceUrl: "/prices/malaria-test-price-chandigarh",
+    priceUrl: "/tests/mp-antigen-test",
   },
 
   relatedTests: [
@@ -309,7 +309,7 @@ export const tests = [
 
     priceText: "Check detailed malaria test pricing and booking options.",
 
-    bookingUrl: "/prices/malaria-test-price-chandigarh",
+    bookingUrl: "/tests/mp-antigen-test",
 
     phone: "tel:+919914899300",
 
@@ -390,10 +390,10 @@ export const tests = [
 
   seo: {
     // 51 characters
-    title: "Vitamin D Test in Chandigarh - Price & Normal Range",
+    title: "Vitamin D Test Price in Panchkula & Chandigarh - 25-OH Range | Shyam Labs",
     // 121 characters
     description:
-      "Book vitamin D test (25-OH) in Chandigarh with home sample collection. Check vitamin D test price, normal range & levels.",
+      "Book Vitamin D (25-OH) test in Panchkula & Chandigarh with home sample collection. Check Vitamin D price, deficiency levels, and report time.",
     keywords: [
       "vitamin d test",
       "vitamin d test price",
@@ -435,7 +435,7 @@ export const tests = [
 
     bookButton: "Book Vitamin D Test",
 
-    bookingUrl: "/prices/vitamin-d-test-price-chandigarh",
+    bookingUrl: "/tests/vitamin-d-test",
 
     phone: "tel:+919914899300",
   },
@@ -554,7 +554,7 @@ export const tests = [
 
     price: 450,
 
-    priceUrl: "/prices/vitamin-d-test-price-chandigarh",
+    priceUrl: "/tests/vitamin-d-test",
   },
 
   relatedTests: [
@@ -656,7 +656,7 @@ export const tests = [
 
     priceText: "Check detailed vitamin D test pricing and booking options.",
 
-    bookingUrl: "/prices/vitamin-d-test-price-chandigarh",
+    bookingUrl: "/tests/vitamin-d-test",
 
     phone: "tel:+919914899300",
 
@@ -684,10 +684,10 @@ export const tests = [
 
   seo: {
     // 52 characters
-    title: "Vitamin B12 Test in Chandigarh - Price & Normal Range",
+    title: "Vitamin B12 Test Price in Panchkula & Chandigarh - Normal Range | Shyam Labs",
     // 120 characters
     description:
-      "Book vitamin B12 test in Chandigarh with home sample collection. Check B12 test price, normal range & deficiency levels.",
+      "Book Vitamin B12 test in Panchkula & Chandigarh with doorstep sample collection. Check B12 test price, normal range, and deficiency levels.",
     keywords: [
       "vitamin b12 test",
       "vitamin b12 test price",
@@ -729,7 +729,7 @@ export const tests = [
 
     bookButton: "Book Vitamin B12 Test",
 
-    bookingUrl: "/prices/vitamin-b12-test-price-chandigarh",
+    bookingUrl: "/tests/vitamin-b12-test",
 
     phone: "tel:+919914899300",
   },
@@ -848,7 +848,7 @@ export const tests = [
 
     price: 400,
 
-    priceUrl: "/prices/vitamin-b12-test-price-chandigarh",
+    priceUrl: "/tests/vitamin-b12-test",
   },
 
   relatedTests: [
@@ -955,7 +955,7 @@ export const tests = [
 
     priceText: "Check detailed vitamin B12 test pricing and booking options.",
 
-    bookingUrl: "/prices/vitamin-b12-test-price-chandigarh",
+    bookingUrl: "/tests/vitamin-b12-test",
 
     phone: "tel:+919914899300",
 
@@ -981,10 +981,10 @@ export const tests = [
 
   seo: {
     // 52 characters
-    title: "Thyroid Test in Chandigarh - Price, TSH Normal Range",
+    title: "Thyroid Test Price in Panchkula & Chandigarh - T3, T4, TSH | Shyam Labs",
     // 131 characters
     description:
-      "Book thyroid test (T3, T4, TSH) in Chandigarh with home sample collection from Shyam Labs. Check thyroid test price & normal range.",
+      "Book thyroid profile test (T3, T4, TSH) in Panchkula & Chandigarh with home sample collection from Shyam Labs. Check thyroid price & report time.",
     keywords: [
       "thyroid test",
       "tsh test",
@@ -1026,7 +1026,7 @@ export const tests = [
 
     bookButton: "Book Thyroid Test",
 
-    bookingUrl: "/prices/thyroid-test-price-chandigarh",
+    bookingUrl: "/tests/thyroid-profile-test",
 
     phone: "tel:+919914899300",
   },
@@ -1147,7 +1147,7 @@ export const tests = [
 
     price: 360,
 
-    priceUrl: "/prices/thyroid-test-price-chandigarh",
+    priceUrl: "/tests/thyroid-profile-test",
   },
 
   relatedTests: [
@@ -1248,7 +1248,7 @@ export const tests = [
 
     priceText: "Check detailed thyroid test pricing and booking options.",
 
-    bookingUrl: "/prices/thyroid-test-price-chandigarh",
+    bookingUrl: "/tests/thyroid-profile-test",
 
     phone: "tel:+919914899300",
 
@@ -1276,10 +1276,10 @@ export const tests = [
   status: "published",
 
   seo: {
-    title: "CBC Test in Chandigarh - Price, Normal Range & Full Form",
+    title: "CBC Test Price in Panchkula & Chandigarh - Complete Blood Count | Shyam Labs",
 
     description:
-      "Book CBC test in Chandigarh with home sample collection from Shyam Labs. Check CBC test price, normal range & get digital reports.",
+      "Book CBC test in Panchkula & Chandigarh with doorstep sample collection. Check CBC test price, normal range, platelet count, and digital reports.",
 
     keywords: [
       "cbc test",
@@ -1325,7 +1325,7 @@ export const tests = [
 
     bookButton: "Book CBC Test",
 
-    bookingUrl: "/prices/cbc-test-price-chandigarh",
+    bookingUrl: "/tests/cbc-test",
 
     phone: "tel:+919914899300",
   },
@@ -1449,7 +1449,7 @@ export const tests = [
 
     price: 200,
 
-    priceUrl: "/prices/cbc-test-price-chandigarh",
+    priceUrl: "/tests/cbc-test",
   },
 
   relatedTests: [
@@ -1565,7 +1565,7 @@ export const tests = [
     priceText:
       "Check detailed CBC test pricing and booking options.",
 
-    bookingUrl: "/prices/cbc-test-price-chandigarh",
+    bookingUrl: "/tests/cbc-test",
 
     phone: "tel:+919914899300",
 
@@ -1674,10 +1674,10 @@ export const tests = [
 
   seo: {
     // 53 characters
-    title: "Blood Sugar Test in Chandigarh - Price & Normal Range",
+    title: "Blood Sugar Test Price in Panchkula & Chandigarh - FBS & PPBS | Shyam Labs",
     // 126 characters
     description:
-      "Book blood sugar test (fasting, PP or random) in Chandigarh with home sample collection. Check sugar test price & normal range.",
+      "Book blood sugar test (fasting FBS, PPBS, or random) in Panchkula & Chandigarh with home sample collection. Affordable ₹49 test with quick reports.",
     keywords: [
       "blood sugar test",
       "sugar test",
@@ -1719,7 +1719,7 @@ export const tests = [
 
     bookButton: "Book Blood Sugar Test",
 
-    bookingUrl: "/prices/blood-sugar-test-price-chandigarh",
+    bookingUrl: "/tests/blood-sugar-test",
 
     phone: "tel:+919914899300",
   },
@@ -1841,7 +1841,7 @@ export const tests = [
 
     price: 49,
 
-    priceUrl: "/prices/blood-sugar-test-price-chandigarh",
+    priceUrl: "/tests/blood-sugar-test",
   },
 
   relatedTests: [
@@ -1944,7 +1944,7 @@ export const tests = [
 
     priceText: "Check detailed blood sugar test pricing and booking options.",
 
-    bookingUrl: "/prices/blood-sugar-test-price-chandigarh",
+    bookingUrl: "/tests/blood-sugar-test",
 
     phone: "tel:+919914899300",
 
@@ -1976,10 +1976,10 @@ export const tests = [
 
   seo: {
     // 51 characters
-    title: "KFT Test in Chandigarh - Kidney Function Test Price",
+    title: "KFT Kidney Function Test Price in Panchkula & Chandigarh | Shyam Labs",
     // 124 characters
     description:
-      "Book KFT (kidney function test) in Chandigarh with home sample collection. Check KFT price, normal range, creatinine & urea.",
+      "Book Kidney Function Test (KFT / RFT) in Panchkula & Chandigarh with home sample collection. Check KFT price, creatinine, urea, and report time.",
     keywords: [
       "kft test",
       "kidney function test",
@@ -2021,7 +2021,7 @@ export const tests = [
 
     bookButton: "Book KFT Test",
 
-    bookingUrl: "/prices/kidney-function-test-price-chandigarh",
+    bookingUrl: "/tests/kidney-function-test",
 
     phone: "tel:+919914899300",
   },
@@ -2147,7 +2147,7 @@ export const tests = [
 
     price: 500,
 
-    priceUrl: "/prices/kidney-function-test-price-chandigarh",
+    priceUrl: "/tests/kidney-function-test",
   },
 
   relatedTests: [
@@ -2256,7 +2256,7 @@ export const tests = [
 
     priceText: "Check detailed KFT pricing and booking options.",
 
-    bookingUrl: "/prices/kidney-function-test-price-chandigarh",
+    bookingUrl: "/tests/kidney-function-test",
 
     phone: "tel:+919914899300",
 
@@ -2397,10 +2397,10 @@ export const tests = [
  
   seo: {
     // 55 characters
-    title: "Lipid Profile Test in Chandigarh - Price & Normal Range",
+    title: "Lipid Profile Test Price in Panchkula & Chandigarh - Cholesterol | Shyam Labs",
     // 134 characters
     description:
-      "Book lipid profile (cholesterol) test in Chandigarh with home sample collection. Check price, normal range & LDL, HDL, triglycerides.",
+      "Book lipid profile cholesterol test in Panchkula & Chandigarh with doorstep sample collection. Check price, LDL, HDL, triglycerides, and normal range.",
     keywords: [
       "lipid profile test",
       "cholesterol test",
@@ -2442,7 +2442,7 @@ export const tests = [
  
     bookButton: "Book Lipid Profile Test",
  
-    bookingUrl: "/prices/lipid-profile-test-price-chandigarh",
+    bookingUrl: "/tests/lipid-profile",
  
     phone: "tel:+919914899300",
   },
@@ -2565,7 +2565,7 @@ export const tests = [
  
     price: 450,
  
-    priceUrl: "/prices/lipid-profile-test-price-chandigarh",
+    priceUrl: "/tests/lipid-profile",
   },
  
   relatedTests: [
@@ -2667,7 +2667,7 @@ export const tests = [
  
     priceText: "Check detailed lipid profile test pricing and booking options.",
  
-    bookingUrl: "/prices/lipid-profile-test-price-chandigarh",
+    bookingUrl: "/tests/lipid-profile",
  
     phone: "tel:+919914899300",
  
@@ -2790,10 +2790,10 @@ export const tests = [
 
   seo: {
     // 56 characters
-    title: "Liver Function Test in Chandigarh - Price & Normal Range",
+    title: "Liver Function Test Price in Panchkula & Chandigarh - LFT | Shyam Labs",
     // 128 characters
     description:
-      "Book LFT (liver function test) in Chandigarh with home sample collection. Check LFT price, normal range, SGOT, SGPT & bilirubin.",
+      "Book LFT (Liver Function Test) in Panchkula & Chandigarh with home sample collection. Check LFT price, SGOT, SGPT, bilirubin, and normal values.",
     keywords: [
       "liver function test",
       "lft test",
@@ -2835,7 +2835,7 @@ export const tests = [
 
     bookButton: "Book LFT Test",
 
-    bookingUrl: "/prices/liver-function-test-price-chandigarh",
+    bookingUrl: "/tests/liver-function-test",
 
     phone: "tel:+919914899300",
   },
@@ -2963,7 +2963,7 @@ export const tests = [
 
     price: 350,
 
-    priceUrl: "/prices/liver-function-test-price-chandigarh",
+    priceUrl: "/tests/liver-function-test",
   },
 
   relatedTests: [
@@ -3073,7 +3073,7 @@ export const tests = [
 
     priceText: "Check detailed LFT pricing and booking options.",
 
-    bookingUrl: "/prices/liver-function-test-price-chandigarh",
+    bookingUrl: "/tests/liver-function-test",
 
     phone: "tel:+919914899300",
 
@@ -3214,10 +3214,10 @@ export const tests = [
 
   seo: {
     // 55 characters
-    title: "Widal Test in Chandigarh - Price, Titre Chart & Meaning",
+    title: "Widal Typhoid Test Price in Panchkula & Chandigarh - Titre Meaning | Shyam Labs",
     // 128 characters
     description:
-      "Book Widal test in Chandigarh with home sample collection. Check Widal test price, normal range, titre chart & positive meaning.",
+      "Book Widal test in Panchkula & Chandigarh with doorstep sample collection. Check Widal test price, slide agglutination, titre chart, and report time.",
     keywords: [
       "widal test",
       "widal test price",
@@ -3259,7 +3259,7 @@ export const tests = [
 
     bookButton: "Book Widal Test",
 
-    bookingUrl: "/prices/typhoid-test-price-chandigarh",
+    bookingUrl: "/tests/widal-test",
 
     phone: "tel:+919914899300",
   },
@@ -3381,7 +3381,7 @@ export const tests = [
 
     price: 200,
 
-    priceUrl: "/prices/typhoid-test-price-chandigarh",
+    priceUrl: "/tests/widal-test",
   },
 
   relatedTests: [
@@ -3479,7 +3479,7 @@ export const tests = [
 
     priceText: "Check detailed typhoid test pricing and booking options.",
 
-    bookingUrl: "/prices/typhoid-test-price-chandigarh",
+    bookingUrl: "/tests/widal-test",
 
     phone: "tel:+919914899300",
 
@@ -3509,10 +3509,10 @@ export const tests = [
 
   seo: {
     // 53 characters
-    title: "Typhidot Test in Chandigarh - Price & IgM IgG Meaning",
+    title: "Typhidot Test Price in Panchkula & Chandigarh - IgM & IgG | Shyam Labs",
     // 114 characters
     description:
-      "Book Typhidot test in Chandigarh with home sample collection. Check Typhidot price, IgM IgG meaning & report time.",
+      "Book Typhidot rapid antibody test in Panchkula & Chandigarh with doorstep sample collection. Check Typhidot price, IgM IgG meaning, and quick reports.",
     keywords: [
       "typhidot test",
       "typhidot test price",
@@ -3554,7 +3554,7 @@ export const tests = [
 
     bookButton: "Book Typhidot Test",
 
-    bookingUrl: "/prices/typhoid-test-price-chandigarh",
+    bookingUrl: "/tests/widal-test",
 
     phone: "tel:+919914899300",
   },
@@ -3674,7 +3674,7 @@ export const tests = [
 
     price: 400,
 
-    priceUrl: "/prices/typhoid-test-price-chandigarh",
+    priceUrl: "/tests/widal-test",
   },
 
   relatedTests: [
@@ -3777,7 +3777,7 @@ export const tests = [
 
     priceText: "Check detailed typhoid test pricing and booking options.",
 
-    bookingUrl: "/prices/typhoid-test-price-chandigarh",
+    bookingUrl: "/tests/widal-test",
 
     phone: "tel:+919914899300",
 
@@ -3929,10 +3929,10 @@ export const tests = [
 
   seo: {
     // 47 characters
-    title: "HbA1c Test in Chandigarh - Price & Normal Range",
+    title: "HbA1c Test Price in Panchkula & Chandigarh - Glycated Hemoglobin | Shyam Labs",
     // 120 characters
     description:
-      "Book HbA1c test in Chandigarh with home sample collection. No fasting needed. Check HbA1c price, normal range & meaning.",
+      "Book HbA1c test in Panchkula & Chandigarh with doorstep collection. No fasting required. Check 3-month sugar average price, normal range, and reports.",
     keywords: [
       "hba1c test",
       "hba1c test price",
@@ -3974,7 +3974,7 @@ export const tests = [
 
     bookButton: "Book HbA1c Test",
 
-    bookingUrl: "/prices/hba1c-test-price-chandigarh",
+    bookingUrl: "/tests/hba1c-test",
 
     phone: "tel:+919914899300",
   },
@@ -4094,7 +4094,7 @@ export const tests = [
 
     price: 350,
 
-    priceUrl: "/prices/hba1c-test-price-chandigarh",
+    priceUrl: "/tests/hba1c-test",
   },
 
   relatedTests: [
@@ -4207,7 +4207,7 @@ export const tests = [
 
     priceText: "Check detailed HbA1c test pricing and booking options.",
 
-    bookingUrl: "/prices/hba1c-test-price-chandigarh",
+    bookingUrl: "/tests/hba1c-test",
 
     phone: "tel:+919914899300",
 
@@ -4476,10 +4476,10 @@ export const tests = [
 
   seo: {
     // 49 characters
-    title: "Dengue Test in Chandigarh - NS1, IgM, IgG & Price",
+    title: "Dengue Test Price in Panchkula & Chandigarh - NS1, IgM, IgG | Shyam Labs",
     // 114 characters
     description:
-      "Book dengue test (NS1, IgM, IgG) in Chandigarh with home sample collection. Check dengue test price & report time.",
+      "Book dengue test (NS1 antigen, IgM, IgG antibodies) in Panchkula & Chandigarh with urgent home sample collection. Check dengue price and reports.",
     keywords: [
       "dengue test",
       "dengue fever test",
@@ -4521,7 +4521,7 @@ export const tests = [
 
     bookButton: "Book Dengue Test",
 
-    bookingUrl: "/prices/dengue-test-price-chandigarh",
+    bookingUrl: "/tests/dengue-test",
 
     phone: "tel:+919914899300",
   },
@@ -4642,7 +4642,7 @@ export const tests = [
 
     price: 600,
 
-    priceUrl: "/prices/dengue-test-price-chandigarh",
+    priceUrl: "/tests/dengue-test",
   },
 
   relatedTests: [
@@ -4750,7 +4750,7 @@ export const tests = [
 
     priceText: "Check detailed dengue test pricing and booking options.",
 
-    bookingUrl: "/prices/dengue-test-price-chandigarh",
+    bookingUrl: "/tests/dengue-test",
 
     phone: "tel:+919914899300",
 
@@ -4800,10 +4800,10 @@ export const tests = [
 
   seo: {
     // 55 characters
-    title: "Urine Routine Test in Chandigarh - Price & Normal Range",
+    title: "Urine Routine Test Price in Panchkula & Chandigarh - Urine R/M | Shyam Labs",
     // 121 characters
     description:
-      "Book urine routine and microscopy test in Chandigarh with home sample collection. Check urine test price & normal values.",
+      "Book urine routine and microscopy test (R/M) in Panchkula & Chandigarh with doorstep sample collection. Check urine test price and normal values.",
     keywords: [
       "urine test",
       "urine routine test",
@@ -4845,7 +4845,7 @@ export const tests = [
 
     bookButton: "Book Urine Test",
 
-    bookingUrl: "/prices/urine-test-price-chandigarh",
+    bookingUrl: "/tests/urine-examination",
 
     phone: "tel:+919914899300",
   },
@@ -4981,7 +4981,7 @@ export const tests = [
 
     price: 110,
 
-    priceUrl: "/prices/urine-test-price-chandigarh",
+    priceUrl: "/tests/urine-examination",
   },
 
   relatedTests: [
@@ -5084,7 +5084,7 @@ export const tests = [
 
     priceText: "Check detailed urine test pricing and booking options.",
 
-    bookingUrl: "/prices/urine-test-price-chandigarh",
+    bookingUrl: "/tests/urine-examination",
 
     phone: "tel:+919914899300",
 

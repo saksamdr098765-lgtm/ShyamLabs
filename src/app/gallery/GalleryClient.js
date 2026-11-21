@@ -70,9 +70,8 @@ export default function GalleryClient() {
           </h1>
 
           <p className="mt-6 max-w-2xl text-lg text-slate-600">
-            Explore our laboratory environment, diagnostic
-            technology, patient care facilities, and quality
-            testing processes.
+            Explore our collection centre facilities, patient care environment,
+            and standardized diagnostic sample collection processes.
           </p>
         </div>
       </section>
@@ -121,19 +120,19 @@ export default function GalleryClient() {
             <div className="grid md:grid-cols-3 gap-8 text-center">
               <div>
                 <h3 className="text-5xl font-black text-[#0A4F8A]">
-                  25K+
+                  100+
                 </h3>
                 <p className="mt-2 text-slate-600">
-                  Tests Processed
+                  Tests &amp; Profiles
                 </p>
               </div>
 
               <div>
                 <h3 className="text-5xl font-black text-[#0A4F8A]">
-                  99.8%
+                  100%
                 </h3>
                 <p className="mt-2 text-slate-600">
-                  Accuracy Rate
+                  Quality Verified Protocols
                 </p>
               </div>
 
@@ -142,7 +141,7 @@ export default function GalleryClient() {
                   24H
                 </h3>
                 <p className="mt-2 text-slate-600">
-                  Reporting Time
+                  Standard Turnaround
                 </p>
               </div>
             </div>

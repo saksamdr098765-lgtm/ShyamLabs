@@ -19,7 +19,7 @@ const values = [
     icon: FaShieldAlt,
     title: "Accuracy First",
     description:
-      "Every diagnostic report undergoes strict quality control and NABL validation procedures.",
+      "Every diagnostic report undergoes strict quality control and standardized laboratory validation procedures.",
   },
   {
     icon: FaHeartbeat,
@@ -31,26 +31,26 @@ const values = [
     icon: FaMicroscope,
     title: "Modern Technology",
     description:
-      "Advanced automated laboratory systems ensure precision and speed in every test result.",
+      "Modern testing platforms at our certified partner laboratory ensure precision and speed in every test result.",
   },
 ];
 
 const stats = [
   {
-    number: "25,000+",
-    label: "Tests Processed",
+    number: "100+",
+    label: "Diagnostic Tests",
   },
   {
-    number: "99.8%",
-    label: "Diagnostic Accuracy",
+    number: "100%",
+    label: "Calibrated Quality",
   },
   {
-    number: "10+",
-    label: "Years Experience",
+    number: "Tricity",
+    label: "Doorstep Phlebotomy",
   },
   {
     number: "24 Hours",
-    label: "Average Reporting",
+    label: "Typical Turnaround",
   },
 ];
 
@@ -229,14 +229,14 @@ export default function AboutClient() {
               Why Patients Trust Us
             </h2>
             <p className="mt-2 text-xs sm:text-sm text-slate-600 font-medium">
-              Every blood test &amp; screening package follows NABL standard testing protocols for high diagnostic accuracy.
+              Every blood test &amp; screening package follows standardized quality control protocols with certified partner laboratory processing.
             </p>
           </div>
 
           <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
-              "Certified Laboratory Procedures",
-              "Advanced Automated Equipment",
+              "Certified Testing Procedures",
+              "Modern Testing Platforms",
               "Affordable Health Checkup Packages",
               "Free Doorstep Sample Collection",
               "Fast Digital Reports via WhatsApp",

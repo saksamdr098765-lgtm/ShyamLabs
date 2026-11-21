@@ -62,7 +62,7 @@ export default function Step4Details({
       </h2>
 
       <p className="mt-2 text-xs leading-5 text-slate-600 sm:text-base">
-        These details help us improve your laboratory test recommendations.
+        These details help us improve your diagnostic test recommendations.
       </p>
 
       {/* Age & Gender */}

@@ -93,7 +93,7 @@ export default function WhyChooseUs() {
                 shadow-sm
               "
             >
-              Why Choose Our Laboratory
+              Why Choose Shyam Labs
             </span>
 
 
@@ -123,8 +123,8 @@ export default function WhyChooseUs() {
                 text-slate-600
               "
             >
-              Bhangal Clinical Laboratory provides accurate diagnostic
-              testing with a strong focus on quality, technology, and
+              Shyam Budget Friendly Labs provides accessible diagnostic
+              testing with a strong focus on quality protocols, convenience, and
               patient care. Our standardized processes help deliver
               reliable health insights for individuals, families, and
               healthcare providers.

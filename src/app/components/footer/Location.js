@@ -8,7 +8,7 @@ export default function Location() {
   <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-6">
     <div>
       <span className="text-sm font-semibold tracking-wider text-[#78BE43] uppercase">
-        Visit Our Laboratory
+        Visit Our Collection Centre
       </span>
 
       <h3 className="mt-2 text-2xl md:text-3xl font-black text-slate-900">

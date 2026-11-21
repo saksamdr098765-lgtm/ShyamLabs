@@ -23,13 +23,13 @@ export default function WhyShyamLabs() {
     },
     {
       icon: FaMicroscope,
-      title: "Modern NABL Standard Lab",
-      desc: "State-of-the-art automated testing equipment for reliable, precision diagnostic results.",
+      title: "Partner Lab Processing",
+      desc: "Diagnostic samples are processed on modern testing platforms at certified partner laboratories.",
     },
     {
       icon: FaFlask,
-      title: "25,000+ Tests Completed",
-      desc: "Trusted by thousands of families across the region for affordable preventive healthcare.",
+      title: "Trusted Tricity Service",
+      desc: "Serving families across Panchkula, Chandigarh, Mohali & Zirakpur with budget-friendly healthcare.",
     },
   ];
 
@@ -70,7 +70,7 @@ export default function WhyShyamLabs() {
           </h2>
 
           <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed font-medium">
-            Every diagnostic report is supported by advanced laboratory systems, NABL quality assurance protocols, and patient-first care.
+            Every diagnostic test follows standardized sample handling protocols, partner laboratory testing, and patient-first care.
           </p>
         </motion.div>
 
@@ -87,16 +87,16 @@ export default function WhyShyamLabs() {
               <FaShieldAlt size={32} />
             </div>
 
-            <div className="mt-6 text-5xl sm:text-6xl font-black text-white tracking-tight">
-              99.8%
+            <div className="mt-6 text-3xl sm:text-4xl font-black text-white tracking-tight uppercase">
+              Calibrated
             </div>
 
             <p className="mt-2 text-base font-bold text-emerald-300">
-              Diagnostic Precision &amp; Accuracy
+              Standardized Testing Protocols
             </p>
 
             <p className="mt-3 text-xs text-white/80 leading-relaxed max-w-sm mx-auto font-medium">
-              Verified by strict multi-level quality control testing procedures and certified diagnostic standards.
+              Diagnostic samples are collected by trained phlebotomists and processed under strict laboratory quality protocols.
             </p>
           </motion.div>
 
@@ -133,9 +133,9 @@ export default function WhyShyamLabs() {
         {/* Bottom Quick Stats Row */}
         <div className="mt-10 sm:mt-14 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
           {[
-            ["25,000+", "Tests Processed"],
+            ["100+", "Diagnostic Tests"],
             ["24 Hours", "Report Turnaround"],
-            ["100%", "Quality Verified"],
+            ["Verified", "Quality Protocols"],
             ["7 Days", "Home Sample Collection"],
           ].map(([val, label]) => (
             <div

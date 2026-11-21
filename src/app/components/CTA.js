@@ -106,7 +106,11 @@ export default function CTA() {
             <span className="text-slate-300">•</span>
             <div className="flex items-center gap-1.5">
               <FiCheckCircle className="text-[#78BE43]" size={14} />
-              <span>NABL Standard Quality</span>
+              <span>
+                {SITE_CONFIG.trustFlags?.nablStatus
+                  ? "NABL Standard Quality"
+                  : "Certified Testing Standards"}
+              </span>
             </div>
           </div>
         </motion.div>

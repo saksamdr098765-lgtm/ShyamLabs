@@ -252,7 +252,10 @@ export default function PackagesClient() {
           <div className="max-w-3xl text-left sm:text-center sm:mx-auto">
             {/* Top Pill Badge */}
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-green-200 bg-green-50 text-[#78BE43] text-xs font-bold uppercase tracking-wider">
-              <FiShield size={14} /> NABL Verified Lab Services
+              <FiShield size={14} />{" "}
+              {SITE_CONFIG.trustFlags?.nablStatus
+                ? "NABL Verified Lab Services"
+                : "Quality Verified Lab Services"}
             </span>
 
             {/* Mobile First Heading */}
@@ -369,15 +372,17 @@ export default function PackagesClient() {
               </h2>
             </div>
             <span className="text-xs font-bold text-slate-500 bg-slate-100 rounded-full px-3 py-1 self-start sm:self-auto">
-              {packages.length} Recommended Packages
+              {packages.filter((p) => p.slug !== "home-sample-collection" && Number(p.price) > 0).length} Recommended Packages
             </span>
           </div>
 
           {/* Mobile-First Grid: 1 col on mobile, 2 on tablet, 3 on desktop */}
           <div className="mt-6 sm:mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
-            {packages.map((pkg) => (
-              <PackageCard pkg={pkg} key={pkg.slug} />
-            ))}
+            {packages
+              .filter((pkg) => pkg.slug !== "home-sample-collection" && Number(pkg.price) > 0)
+              .map((pkg) => (
+                <PackageCard pkg={pkg} key={pkg.slug} />
+              ))}
           </div>
         </div>
       </section>

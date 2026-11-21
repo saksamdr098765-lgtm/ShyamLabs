@@ -914,7 +914,7 @@ At Shyam Budget Friendly Labs, we focus on affordable pricing, dependable diagno
     {
       title: "Why Patients in Patiala Choose Shyam Budget Friendly Labs",
       content: [
-        "Patients choose our laboratory services for affordable pricing, dependable reporting, patient-focused support, and convenient home collection options.",
+        "Patients choose our diagnostic services for affordable pricing, dependable reporting, patient-focused support, and convenient home collection options.",
         "We focus on delivering accessible diagnostic services that help individuals and families manage their healthcare needs more conveniently."
       ]
     }
@@ -1270,7 +1270,7 @@ Shyam Budget Friendly Labs is committed to making quality diagnostic testing aff
     {
       title: "Why Rajpura Residents Choose Shyam Budget Friendly Labs",
       content: [
-        "Patients choose our laboratory services for affordable pricing, dependable reporting, convenient home collection, and responsive customer support.",
+        "Patients choose our diagnostic services for affordable pricing, dependable reporting, convenient home collection, and responsive customer support.",
         "We focus on delivering accessible diagnostic services while making healthcare more convenient for families and individuals throughout Rajpura."
       ]
     }
@@ -2986,13 +2986,13 @@ Shyam Budget Friendly Labs is committed to making reliable diagnostic services e
 
 We offer a comprehensive range of pathology services including Complete Blood Count (CBC), Blood Sugar Tests, HbA1c Diabetes Monitoring, Thyroid Profile (T3, T4 & TSH), Lipid Profile, Liver Function Test (LFT), Kidney Function Test (KFT), Vitamin D Test, Vitamin B12 Test, Urine Routine Examination, Dengue Test, Malaria Test, Typhoid Test, Pregnancy Tests, Allergy Testing, Infection Screening, and comprehensive Full Body Health Checkup Packages. Every investigation is performed following strict quality control procedures to ensure dependable and clinically accurate results.
 
-For many patients, visiting a laboratory can be challenging because of busy work schedules, advanced age, illness, or transportation issues. To make healthcare more convenient, Shyam Budget Friendly Labs offers doorstep blood sample collection throughout Kalka and surrounding areas. Our trained phlebotomists visit your home at a scheduled time, collect samples using sterile equipment, follow strict hygiene standards, and safely transport specimens to our laboratory for analysis. This service is especially helpful for senior citizens, children, pregnant women, and patients recovering from illness who prefer testing from the comfort of their homes.
+For many patients, visiting a laboratory can be challenging because of busy work schedules, advanced age, illness, or transportation issues. To make healthcare more convenient, Shyam Budget Friendly Labs offers doorstep blood sample collection throughout Kalka and surrounding areas. Our trained phlebotomists visit your home at a scheduled time, collect samples using sterile equipment, follow strict hygiene standards, and safely transport specimens under controlled temperature conditions to our partner laboratory for analysis. This service is especially helpful for senior citizens, children, pregnant women, and patients recovering from illness who prefer testing from the comfort of their homes.
 
 Preventive healthcare is becoming increasingly important because lifestyle-related diseases often develop silently. Conditions like diabetes, hypertension, thyroid disorders, high cholesterol, fatty liver disease, and vitamin deficiencies may not show noticeable symptoms during their early stages. Regular blood testing helps identify these conditions before they become serious, enabling doctors to recommend lifestyle changes or medical treatment at the right time. Annual health screening is one of the simplest ways to maintain long-term wellness for individuals of all age groups.
 
 Our preventive health packages are carefully designed to meet the needs of working professionals, senior citizens, families, corporate employees, students, and individuals looking for complete wellness assessments. These packages combine multiple diagnostic investigations into a single affordable health checkup, providing a comprehensive overview of your overall health. Regular monitoring also helps patients with existing medical conditions track treatment progress and make informed healthcare decisions with their physicians.
 
-Accuracy and reliability remain at the heart of every pathology investigation we perform. Our laboratory follows standardized operating procedures, maintains strict quality assurance protocols, and uses modern diagnostic technology to produce reports that healthcare professionals can confidently rely upon. Every sample is handled carefully from collection to reporting, ensuring consistency, precision, and patient safety throughout the testing process.
+Accuracy and reliability remain at the heart of every pathology investigation we perform. Our diagnostic collection service follows standardized operating procedures, maintains strict quality assurance protocols, and uses modern diagnostic technology to produce reports that healthcare professionals can confidently rely upon. Every sample is handled carefully from collection to reporting, ensuring consistency, precision, and patient safety throughout the testing process.
 
 In addition to quality diagnostics, we believe healthcare should be simple and stress-free. Patients can conveniently schedule appointments, choose home sample collection when required, and receive reports digitally through WhatsApp, email, or secure online access. This allows doctors to review results quickly and begin treatment without unnecessary delays while patients enjoy a hassle-free diagnostic experience.
 
@@ -3161,7 +3161,7 @@ By combining experienced healthcare professionals, modern laboratory practices, 
       title: "Convenient Home Sample Collection Across Kalka",
       content: [
         "Visiting a diagnostic laboratory is not always convenient, especially for senior citizens, working professionals, pregnant women, young children, and patients recovering from illness. Our doorstep blood sample collection service allows patients to undergo testing from the comfort of their homes without compromising quality or safety.",
-        "Our trained phlebotomists arrive at your preferred location with sterile equipment, follow strict hygiene protocols, and safely transport every sample to our laboratory under controlled conditions. Patients can schedule appointments at a convenient time and receive digital pathology reports through WhatsApp, email, or secure online access, making healthcare more accessible than ever."
+        "Our trained phlebotomists arrive at your preferred location with sterile equipment, follow strict hygiene protocols, and safely transport every sample to our partner laboratory under controlled temperature conditions. Patients can schedule appointments at a convenient time and receive digital pathology reports through WhatsApp, email, or secure online access, making healthcare more accessible than ever."
       ]
     },
 
@@ -3185,7 +3185,7 @@ By combining experienced healthcare professionals, modern laboratory practices, 
       title: "Why Families Across Kalka Choose Shyam Budget Friendly Labs",
       content: [
         "Thousands of patients prefer Shyam Budget Friendly Labs because we combine affordability, convenience, professional service, and reliable diagnostic reporting under one roof. From the moment you book your appointment until you receive your pathology report, our team works to provide a smooth and hassle-free experience. Transparent pricing, responsive customer support, and convenient home sample collection make healthcare easier for busy families and working professionals.",
-        "Our laboratory serves students, corporate employees, senior citizens, children, and patients managing long-term medical conditions by offering dependable pathology services without unnecessary waiting or complicated booking procedures. Every patient receives personalized attention, timely report delivery, and professional assistance whenever required."
+        "Our collection centre serves students, corporate employees, senior citizens, children, and patients managing long-term medical conditions by offering dependable pathology services without unnecessary waiting or complicated booking procedures. Every patient receives personalized attention, timely report delivery, and professional assistance whenever required."
       ]
     },
 
@@ -3428,7 +3428,7 @@ By combining experienced healthcare professionals, modern laboratory practices, 
 
       "We offer a comprehensive range of pathology services including Complete Blood Count (CBC), Blood Sugar Test, HbA1c Diabetes Test, Thyroid Profile (T3, T4 & TSH), Lipid Profile, Kidney Function Test (KFT), Liver Function Test (LFT), Vitamin D Test, Vitamin B12 Test, Urine Routine Examination, Dengue Test, Typhoid Test, Malaria Test, Pregnancy Tests, Infection Screening, Allergy Testing, and comprehensive Full Body Health Checkup Packages. Every investigation follows strict quality control standards to provide reliable reports that healthcare professionals can confidently use for diagnosis and treatment.",
 
-      "Many residents prefer home sample collection because it saves travel time and offers greater convenience. Our trained phlebotomists visit your home at the scheduled time, collect blood samples using sterile equipment, maintain proper hygiene protocols, and safely transport specimens to our laboratory for analysis. This service is especially beneficial for senior citizens, children, pregnant women, busy professionals, and patients recovering from illness.",
+      "Many residents prefer home sample collection because it saves travel time and offers greater convenience. Our trained phlebotomists visit your home at the scheduled time, collect blood samples using sterile equipment, maintain proper hygiene protocols, and safely transport specimens under controlled temperature conditions to our partner laboratory for analysis. This service is especially beneficial for senior citizens, children, pregnant women, busy professionals, and patients recovering from illness.",
 
       "Lifestyle-related diseases such as diabetes, hypertension, thyroid disorders, high cholesterol, fatty liver disease, and vitamin deficiencies often develop silently without noticeable symptoms. Routine blood investigations play a crucial role in identifying these conditions at an early stage, allowing doctors to recommend lifestyle changes or medical treatment before complications arise. Annual health screening is therefore recommended for individuals of all age groups.",
 
@@ -3735,7 +3735,7 @@ CBC testing can help assess parameters such as hemoglobin, red blood cells, whit
 
       content: [
         "Affordable pricing, convenient sample collection, and digital reporting make Shyam Labs a convenient option for CBC testing across Chandigarh and the Tricity.",
-        "Our laboratory is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
+        "Our collection centre is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
       ],
     },
   ],
@@ -4017,7 +4017,7 @@ Thyroid testing evaluates TSH, T3, and T4 levels, giving doctors useful informat
       title: "Why Choose Shyam Labs for Thyroid Testing?",
       content: [
         "Affordable pricing, convenient sample collection, and digital reporting make Shyam Labs a convenient option for thyroid testing across Chandigarh and the Tricity.",
-        "Our laboratory is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
+        "Our collection centre is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
       ],
     },
   ],
@@ -4258,7 +4258,7 @@ Lipid profile testing evaluates Total Cholesterol, LDL, HDL, Triglycerides, and 
       title: "Why Choose Shyam Labs for Lipid Profile Testing?",
       content: [
         "Affordable pricing, convenient sample collection, and digital reporting make Shyam Labs a convenient option for cholesterol testing across Chandigarh and the Tricity.",
-        "Our laboratory is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
+        "Our collection centre is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
       ],
     },
   ],
@@ -4500,7 +4500,7 @@ A liver function test evaluates enzymes such as SGOT and SGPT, along with ALP, b
       title: "Why Choose Shyam Labs for Liver Function Testing?",
       content: [
         "Affordable pricing, convenient sample collection, and digital reporting make Shyam Labs a convenient option for LFT across Chandigarh and the Tricity.",
-        "Our laboratory is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
+        "Our collection centre is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
       ],
     },
   ],
@@ -4741,7 +4741,7 @@ The test measures 25-hydroxy vitamin D, giving doctors a clear picture of whethe
       title: "Why Choose Shyam Labs for Vitamin D Testing?",
       content: [
         "Affordable pricing, convenient sample collection, and digital reporting make Shyam Labs a convenient option for vitamin D testing across Chandigarh and the Tricity.",
-        "Our laboratory is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
+        "Our collection centre is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
       ],
     },
   ],
@@ -4980,7 +4980,7 @@ The dengue test looks for NS1 antigen, IgM, and IgG, which together show whether
       title: "Why Choose Shyam Labs for Dengue Testing?",
       content: [
         "Affordable pricing, convenient sample collection, and digital reporting make Shyam Labs a convenient option for dengue testing across Chandigarh and the Tricity.",
-        "Our laboratory is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
+        "Our collection centre is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
       ],
     },
   ],
@@ -5219,7 +5219,7 @@ We offer both the Widal test and the Typhidot IgM and IgG test. Typhidot can tur
       title: "Why Choose Shyam Labs for Typhoid Testing?",
       content: [
         "Affordable pricing, convenient sample collection, and digital reporting make Shyam Labs a convenient option for typhoid testing across Chandigarh and the Tricity.",
-        "Our laboratory is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
+        "Our collection centre is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
       ],
     },
   ],
@@ -5458,7 +5458,7 @@ The test shows your average blood sugar over the past 2-3 months, giving doctors
       title: "Why Choose Shyam Labs for HbA1c Testing?",
       content: [
         "Affordable pricing, convenient sample collection, and digital reporting make Shyam Labs a convenient option for HbA1c testing across Chandigarh and the Tricity.",
-        "Our laboratory is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
+        "Our collection centre is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
       ],
     },
   ],
@@ -5698,7 +5698,7 @@ The test measures serum vitamin B12, helping doctors decide whether you are defi
       title: "Why Choose Shyam Labs for Vitamin B12 Testing?",
       content: [
         "Affordable pricing, convenient sample collection, and digital reporting make Shyam Labs a convenient option for vitamin B12 testing across Chandigarh and the Tricity.",
-        "Our laboratory is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
+        "Our collection centre is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
       ],
     },
   ],
@@ -5942,7 +5942,7 @@ The KFT evaluates creatinine, urea, uric acid, eGFR, and electrolytes, giving do
       title: "Why Choose Shyam Labs for Kidney Function Testing?",
       content: [
         "Affordable pricing, convenient sample collection, and digital reporting make Shyam Labs a convenient option for KFT across Chandigarh and the Tricity.",
-        "Our laboratory is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
+        "Our collection centre is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
       ],
     },
   ],
@@ -6185,7 +6185,7 @@ The malaria antigen (MP) test checks for Plasmodium vivax and falciparum antigen
       title: "Why Choose Shyam Labs for Malaria Testing?",
       content: [
         "Affordable pricing, convenient sample collection, and digital reporting make Shyam Labs a convenient option for malaria testing across Chandigarh and the Tricity.",
-        "Our laboratory is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
+        "Our collection centre is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
       ],
     },
   ],
@@ -6429,7 +6429,7 @@ We offer fasting, post-prandial, and random blood sugar tests, and many people a
       title: "Why Choose Shyam Labs for Blood Sugar Testing?",
       content: [
         "Affordable pricing, convenient sample collection, and digital reporting make Shyam Labs a convenient option for blood sugar testing across Chandigarh and the Tricity.",
-        "Our laboratory is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
+        "Our collection centre is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
       ],
     },
   ],
@@ -6673,7 +6673,7 @@ The test checks 18 parameters, including colour, protein, sugar, ketones, blood,
       title: "Why Choose Shyam Labs for Urine Testing?",
       content: [
         "Affordable pricing, simple sample collection, and digital reporting make Shyam Labs a convenient option for urine testing across Chandigarh and the Tricity.",
-        "Our laboratory is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
+        "Our collection centre is located at Booth No. 199, Sector 21, Panchkula, Haryana, providing a convenient Tricity location for customers in Chandigarh and nearby areas.",
       ],
     },
   ],

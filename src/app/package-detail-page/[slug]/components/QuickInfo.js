@@ -9,6 +9,7 @@ import {
   FiDroplet,
   FiCalendar,
 } from "react-icons/fi";
+import { SITE_CONFIG } from "@/app/siteConfig";
 
 export default function QuickInfo({ pkg }) {
   const items = [
@@ -50,7 +51,7 @@ export default function QuickInfo({ pkg }) {
     {
       icon: FiShield,
       title: "Quality",
-      value: "NABL Standards",
+      value: SITE_CONFIG?.trustFlags?.nablStatus ? "NABL Standards" : "Quality Standards",
       bg: "from-cyan-100 to-sky-100",
       iconColor: "text-cyan-700",
     },

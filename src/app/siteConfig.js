@@ -6,13 +6,14 @@ export const SITE_CONFIG = {
   fullName: "Shyam Budget Friendly Labs",
   legalName: "Shyam Budget Friendly Labs",
   tagline: "Quality Healthcare, Budget Friendly Prices",
-  description: "Book blood tests, full body checkups, and diagnostic packages with Shyam Budget Friendly Labs in Panchkula. High quality standards, affordable rates, and reliable reports.",
+  description:
+    "Book blood tests, full body checkups, and diagnostic packages with Shyam Budget Friendly Labs in Panchkula. High quality standards, affordable rates, and reliable reports.",
   url: "https://www.shyambudgetfriendlylabs.com",
   domain: "www.shyambudgetfriendlylabs.com",
   logo: "/logo.png",
   ogImage: "/og-image.png",
   favicon: "/favicon.ico",
- hours: "08:00-17:00",
+  hours: "08:00-20:00",
   phone: "+919914899300",
   whatsapp: "+919914899300",
   email: "Shyambudgetfriendlylabs@gmail.com",
@@ -23,13 +24,85 @@ export const SITE_CONFIG = {
     state: "Haryana",
     postalCode: "134117",
     country: "India",
-    full: "booth no. 199 sector 21 panchkula near doon public school 134117"
+    full: "Booth No. 199, Sector 21, Panchkula, Near Doon Public School, 134117",
   },
   map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3431.5109284091914!2d76.8636953!3d30.675897600000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390f9500032dbeaf%3A0xab7c836a1163472b!2sShyam%20buget%20Friendly%20labs!5e0!3m2!1sen!2sin!4v1781007086450!5m2!1sen!2sin",
 
   social: {
     instagram: "https://www.instagram.com/shyambudgetfriendlylabs?utm_source=qr",
-    facebook: "https://facebook.com/...",
+    facebook: "",
+  },
+
+  // Trust & Verification Flags (All default to null/false)
+  trustFlags: {
+    nablStatus: false,
+    nablCertNumber: null,
+    partnerLabName: null,
+    partnerLabAccreditation: null,
+    medicalReviewerName: null,
+    medicalReviewerRegNo: null,
+    reportTimeText: "Reports typically within 24 hours, depending on the test",
+    packageNameRightsConfirmed: false,
+    testimonialsVerified: false,
+    googleReviewsUrl: null, // Set to Google Maps review link once verified
+  },
+
+  // Safe fallback copy
+  safeCopy: {
+    labDescription:
+      "Sample collection by trained phlebotomists. Tests are processed at a partner laboratory (details on request).",
+    nablBadgeText: "Partner Lab Processing",
+    facilityNotice:
+      "Diagnostic collection centre based in Sector 21, Panchkula. Tests are processed at a partner laboratory.",
+    reportDisclaimer:
+      "Diagnostic test results are for screening purposes. Please consult your physician for clinical diagnosis and treatment guidance.",
+    reportTime: "Reports typically within 24 hours, depending on the test",
+  },
+
+  // Package Names Rights Flags (Rights to be confirmed by the client)
+  packageRights: {
+    swasthyaMitra: {
+      status: "client decision needed",
+      rightsConfirmed: false,
+      packages: [
+        "swasthya-mitra-premium-package",
+        "swasthya-mitra-basic",
+        "swasthya-mitra-advance",
+        "swasthya-mitra-super",
+      ],
+    },
+    aarogyam: {
+      status: "client decision needed",
+      rightsConfirmed: false,
+      packages: [
+        "aarogyam-a-pro",
+        "aarogyam-b-pro",
+        "aarogyam-c-pro",
+        "aarogyam-d-pro",
+        "aarogyam-e-pro",
+        "aarogyam-xl-pro",
+        "aarogyam-x-pro-utsh",
+        "aarogyam-tax-saver-basic-utsh",
+        "aarogyam-tax-saver-advanced-utsh",
+      ],
+    },
+    jaanch: {
+      status: "client decision needed",
+      rightsConfirmed: false,
+      packages: [
+        "jaanch-heart-screening",
+        "jaanch-heart-advanced",
+        "jaanch-heart-comprehensive",
+        "jaanch-thyroid-profile-advanced",
+        "jaanch-heat-shield-basic",
+        "jaanch-heat-shield-advanced",
+      ],
+    },
+    paleo: {
+      status: "client decision needed",
+      rightsConfirmed: false,
+      packages: ["paleo-profile-basic-new"],
+    },
   },
 };
 

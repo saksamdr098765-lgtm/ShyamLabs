@@ -26,7 +26,7 @@ export default function BlogHero({ blog }) {
         <div className="mt-5 flex flex-wrap gap-2 sm:mt-6 sm:gap-3">
           {(blog.cta?.features?.length > 0
             ? blog.cta.features
-            : ["Experienced Lab", "100+ Tests", "Fast Reports", "Experienced Staff"]
+            : ["Tricity Phlebotomy", "100+ Tests", "Fast Reports", "Experienced Staff"]
           ).map((feature, index) => (
             <span
               key={index}

@@ -6,7 +6,7 @@ import Location from "./footer/Location";
 const packages = [
   {
     name: "Lipid Profile Test",
-    path: "/package-detail-page/lipid-profile-test",
+    path: "/tests/lipid-profile",
   },
   {
     name: "Arthritis Checkup",
@@ -22,7 +22,7 @@ const packages = [
   },
   {
     name: "Fasting Blood Sugar",
-    path: "/package-detail-page/fasting-blood-sugar",
+    path: "/tests/blood-sugar-test",
   },
 ];
  const links = [

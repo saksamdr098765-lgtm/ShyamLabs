@@ -84,7 +84,7 @@ export default async function TestSlugPage({ params }) {
       <TestDetails testDetails={test.testDetails} />
       <Preparation preparation={test.preparation} />
       <BookingProcess bookingProcess={test.bookingProcess} />
-      <PricePreview pricePreview={test.pricePreview} slug={slug} />
+      <PricePreview test={test} pricePreview={test.pricePreview} slug={slug} />
       <RelatedTests relatedTests={test.relatedTests} />
       <FAQ faq={test.faq} />
       <CTA cta={test.cta} slug={slug} testName={test.name} />

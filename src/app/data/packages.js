@@ -1892,7 +1892,7 @@ preparation: [
     "Professional doorstep blood sample collection by trained phlebotomists with safe, hygienic procedures and digital reporting.",
 
   description:
-    "Our Home Sample Collection service allows you to get laboratory tests done from the comfort of your home. Trained phlebotomists visit your preferred location, collect samples using sterile equipment, and ensure safe transportation to our laboratory for accurate testing and timely report delivery.",
+    "Our Home Sample Collection service allows you to get laboratory tests done from the comfort of your home. Trained phlebotomists visit your preferred location, collect samples using sterile equipment, and ensure safe transportation to our partner laboratory for accurate testing and timely report delivery.",
 
   tags: [
     "home-collection",

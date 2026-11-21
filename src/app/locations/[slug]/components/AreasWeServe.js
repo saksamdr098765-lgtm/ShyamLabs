@@ -56,7 +56,7 @@ export default function AreasWeServe({ location }) {
             </h3>
 
             <p className="mt-2 text-xs leading-5 text-slate-600 sm:text-sm">
-              Whether you live in central {location.city || "Panchkula"} or nearby areas, our laboratory provides dependable diagnostic services with timely reporting and compassionate patient care.
+              Whether you live in central {location.city || "Panchkula"} or nearby areas, our diagnostic collection services provide dependable health screening with timely reporting and compassionate patient care.
             </p>
 
             <div className="mt-4">

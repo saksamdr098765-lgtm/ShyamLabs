@@ -108,7 +108,9 @@ export default function PackageCard({ pkg, featured = false }) {
           <div className="mt-2.5 rounded-xl bg-slate-50 border border-slate-100 p-2 text-[11px]">
             <p className="text-[10px] font-bold text-[#0A4F8A] uppercase tracking-wider mb-1 flex items-center justify-between">
               <span>Included Tests</span>
-              <span className="text-[#78BE43]">✓ NABL Standard</span>
+              <span className="text-[#78BE43]">
+                {SITE_CONFIG.trustFlags?.nablStatus ? "✓ NABL Standard" : "✓ Quality Standard"}
+              </span>
             </p>
             <p className="text-slate-600 line-clamp-2 leading-relaxed text-[11px] font-medium">
               {includedTestsList.slice(0, 4).join(" • ")}
@@ -120,17 +122,25 @@ export default function PackageCard({ pkg, featured = false }) {
         {/* Compact Price & Savings Row */}
         <div className="mt-2.5 flex items-baseline justify-between rounded-xl bg-blue-50/50 border border-blue-100/60 px-3 py-2">
           <div className="flex items-baseline gap-1.5">
-            <span className="text-xl font-black text-[#0A4F8A]">
-              ₹{pkg.price}
-            </span>
-            {pkg.originalPrice && (
-              <span className="text-xs text-slate-400 line-through">
-                ₹{pkg.originalPrice}
+            {pkg.price && Number(pkg.price) > 0 ? (
+              <>
+                <span className="text-xl font-black text-[#0A4F8A]">
+                  ₹{pkg.price}
+                </span>
+                {pkg.originalPrice && (
+                  <span className="text-xs text-slate-400 line-through">
+                    ₹{pkg.originalPrice}
+                  </span>
+                )}
+              </>
+            ) : (
+              <span className="text-xs font-bold text-[#0A4F8A]">
+                Price on Request
               </span>
             )}
           </div>
 
-          {savings > 0 && (
+          {savings > 0 && Number(pkg.price) > 0 && (
             <span className="rounded-md bg-emerald-100 px-2 py-0.5 text-[10px] font-extrabold text-emerald-800">
               Save ₹{savings}
             </span>

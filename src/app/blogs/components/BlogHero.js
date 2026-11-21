@@ -32,7 +32,7 @@ export default function BlogHero({ totalBlogs }) {
           <div className="mt-5 flex flex-wrap justify-center items-center gap-2 sm:gap-3">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-50 border border-blue-100 px-3.5 py-1.5 text-xs sm:text-sm font-semibold text-[#0A4F8A] shadow-2xs">
               <FiAward className="h-4 w-4 text-[#78BE43]" />
-              Experienced Lab
+              Tricity Phlebotomy
             </span>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 border border-emerald-100 px-3.5 py-1.5 text-xs sm:text-sm font-semibold text-emerald-800 shadow-2xs">
               <FiActivity className="h-4 w-4 text-emerald-600" />
