@@ -41,6 +41,9 @@ export const metadata = {
     locale: "en_IN",
     type: "website",
   },
+  alternates: {
+    canonical: "https://www.shyambudgetfriendlylabs.com/",
+  },
 };
 export default function Home() {
   return (

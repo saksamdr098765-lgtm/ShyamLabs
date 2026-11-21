@@ -24,6 +24,9 @@ export const metadata = {
   description:
     "Affordable and accurate pathology lab services. Blood tests, health packages, home sample collection.",
   metadataBase: new URL("https://www.shyambudgetfriendlylabs.com/"),
+  alternates: {
+    canonical: "https://www.shyambudgetfriendlylabs.com/",
+  },
   keywords: [
     "pathology lab",
     "blood test",
