@@ -2,6 +2,7 @@ import Image from "next/image";
 import TrackingLink from "@/app/components/TrackingLink";
 import TrackedPhoneLink from "@/app/components/TrackedPhoneLink";
 import TrackedWhatsappLink from "@/app/components/TrackedWhatsappLink";
+import Breadcrumb from "./Breadcrumb";
 import SITE_CONFIG from "@/app/siteConfig";
 import {
   FiArrowRight,
@@ -20,6 +21,8 @@ export default function Hero({ hero, slug, testName }) {
       <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:gap-12 lg:px-8">
         {/* Left - Mobile-first order-2 */}
         <div className="order-2 lg:order-1">
+          <Breadcrumb testName={testName || hero.title} />
+
           {hero.badge && (
             <span className="inline-flex items-center rounded-full bg-blue-100 px-4 py-2 text-sm font-semibold text-[#0A4F8A]">
               {hero.badge}

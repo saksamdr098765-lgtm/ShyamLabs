@@ -25,21 +25,39 @@ export async function generateMetadata({ params }) {
   if (!priceData) return {};
 
   const url = `${SITE_CONFIG.url}${priceData.seo?.canonical || `/prices/${priceData.slug}`}`;
+  const rawTitle = priceData.seo?.title || priceData.hero?.title;
+  const cleanTitle = rawTitle
+    .replace(/\s*\|\s*(Shyam Labs|Shyam Budget Friendly Labs|Shyam Pathology Lab)\s*$/i, "")
+    .trim();
+  const description = priceData.seo?.description || priceData.hero?.subtitle;
 
   return {
-    title: priceData.seo?.title || priceData.hero?.title,
-    description: priceData.seo?.description || priceData.hero?.subtitle,
-    keywords: priceData.seo?.keywords || [],
+    title: cleanTitle,
+    description,
     alternates: {
       canonical: url,
     },
     openGraph: {
-      title: priceData.seo?.title,
-      description: priceData.seo?.description,
+      title: cleanTitle,
+      description,
       url,
       siteName: SITE_CONFIG.name,
       locale: "en_IN",
       type: "website",
+      images: [
+        {
+          url: "/og-default.jpg",
+          width: 1200,
+          height: 630,
+          alt: cleanTitle,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: cleanTitle,
+      description,
+      images: ["/og-default.jpg"],
     },
   };
 }

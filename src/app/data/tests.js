@@ -41,7 +41,7 @@ export const tests = [
 
   seo: {
     // 52 characters
-    title: "Malaria Test Price in Panchkula & Chandigarh - MP Antigen | Shyam Labs",
+    title: "Malaria Test Price in Panchkula & Chandigarh - MP Antigen",
     // 121 characters
     description:
       "Book rapid malaria MP antigen test in Panchkula & Chandigarh with doorstep sample collection. Check test price, results, and same-day reports.",
@@ -390,7 +390,7 @@ export const tests = [
 
   seo: {
     // 51 characters
-    title: "Vitamin D Test Price in Panchkula & Chandigarh - 25-OH Range | Shyam Labs",
+    title: "Vitamin D Test Price in Panchkula & Chandigarh - 25-OH Range",
     // 121 characters
     description:
       "Book Vitamin D (25-OH) test in Panchkula & Chandigarh with home sample collection. Check Vitamin D price, deficiency levels, and report time.",
@@ -684,7 +684,7 @@ export const tests = [
 
   seo: {
     // 52 characters
-    title: "Vitamin B12 Test Price in Panchkula & Chandigarh - Normal Range | Shyam Labs",
+    title: "Vitamin B12 Test Price in Panchkula & Chandigarh - Normal Range",
     // 120 characters
     description:
       "Book Vitamin B12 test in Panchkula & Chandigarh with doorstep sample collection. Check B12 test price, normal range, and deficiency levels.",
@@ -981,7 +981,7 @@ export const tests = [
 
   seo: {
     // 52 characters
-    title: "Thyroid Test Price in Panchkula & Chandigarh - T3, T4, TSH | Shyam Labs",
+    title: "Thyroid Test Price in Panchkula & Chandigarh - T3, T4, TSH",
     // 131 characters
     description:
       "Book thyroid profile test (T3, T4, TSH) in Panchkula & Chandigarh with home sample collection from Shyam Labs. Check thyroid price & report time.",
@@ -1276,7 +1276,7 @@ export const tests = [
   status: "published",
 
   seo: {
-    title: "CBC Test Price in Panchkula & Chandigarh - Complete Blood Count | Shyam Labs",
+    title: "CBC Test Price in Panchkula & Chandigarh - Complete Blood Count",
 
     description:
       "Book CBC test in Panchkula & Chandigarh with doorstep sample collection. Check CBC test price, normal range, platelet count, and digital reports.",
@@ -1674,7 +1674,7 @@ export const tests = [
 
   seo: {
     // 53 characters
-    title: "Blood Sugar Test Price in Panchkula & Chandigarh - FBS & PPBS | Shyam Labs",
+    title: "Blood Sugar Test Price in Panchkula & Chandigarh - FBS & PPBS",
     // 126 characters
     description:
       "Book blood sugar test (fasting FBS, PPBS, or random) in Panchkula & Chandigarh with home sample collection. Affordable ₹49 test with quick reports.",
@@ -1976,7 +1976,7 @@ export const tests = [
 
   seo: {
     // 51 characters
-    title: "KFT Kidney Function Test Price in Panchkula & Chandigarh | Shyam Labs",
+    title: "KFT Kidney Function Test Price in Panchkula & Chandigarh",
     // 124 characters
     description:
       "Book Kidney Function Test (KFT / RFT) in Panchkula & Chandigarh with home sample collection. Check KFT price, creatinine, urea, and report time.",
@@ -2397,7 +2397,7 @@ export const tests = [
  
   seo: {
     // 55 characters
-    title: "Lipid Profile Test Price in Panchkula & Chandigarh - Cholesterol | Shyam Labs",
+    title: "Lipid Profile Test Price in Panchkula & Chandigarh - Cholesterol",
     // 134 characters
     description:
       "Book lipid profile cholesterol test in Panchkula & Chandigarh with doorstep sample collection. Check price, LDL, HDL, triglycerides, and normal range.",
@@ -2790,7 +2790,7 @@ export const tests = [
 
   seo: {
     // 56 characters
-    title: "Liver Function Test Price in Panchkula & Chandigarh - LFT | Shyam Labs",
+    title: "Liver Function Test Price in Panchkula & Chandigarh - LFT",
     // 128 characters
     description:
       "Book LFT (Liver Function Test) in Panchkula & Chandigarh with home sample collection. Check LFT price, SGOT, SGPT, bilirubin, and normal values.",
@@ -3214,7 +3214,7 @@ export const tests = [
 
   seo: {
     // 55 characters
-    title: "Widal Typhoid Test Price in Panchkula & Chandigarh - Titre Meaning | Shyam Labs",
+    title: "Widal Typhoid Test Price in Panchkula & Chandigarh - Titre Meaning",
     // 128 characters
     description:
       "Book Widal test in Panchkula & Chandigarh with doorstep sample collection. Check Widal test price, slide agglutination, titre chart, and report time.",
@@ -3509,7 +3509,7 @@ export const tests = [
 
   seo: {
     // 53 characters
-    title: "Typhidot Test Price in Panchkula & Chandigarh - IgM & IgG | Shyam Labs",
+    title: "Typhidot Test Price in Panchkula & Chandigarh - IgM & IgG",
     // 114 characters
     description:
       "Book Typhidot rapid antibody test in Panchkula & Chandigarh with doorstep sample collection. Check Typhidot price, IgM IgG meaning, and quick reports.",
@@ -3929,7 +3929,7 @@ export const tests = [
 
   seo: {
     // 47 characters
-    title: "HbA1c Test Price in Panchkula & Chandigarh - Glycated Hemoglobin | Shyam Labs",
+    title: "HbA1c Test Price in Panchkula & Chandigarh - Glycated Hemoglobin",
     // 120 characters
     description:
       "Book HbA1c test in Panchkula & Chandigarh with doorstep collection. No fasting required. Check 3-month sugar average price, normal range, and reports.",
@@ -4476,7 +4476,7 @@ export const tests = [
 
   seo: {
     // 49 characters
-    title: "Dengue Test Price in Panchkula & Chandigarh - NS1, IgM, IgG | Shyam Labs",
+    title: "Dengue Test Price in Panchkula & Chandigarh - NS1, IgM, IgG",
     // 114 characters
     description:
       "Book dengue test (NS1 antigen, IgM, IgG antibodies) in Panchkula & Chandigarh with urgent home sample collection. Check dengue price and reports.",
@@ -4800,7 +4800,7 @@ export const tests = [
 
   seo: {
     // 55 characters
-    title: "Urine Routine Test Price in Panchkula & Chandigarh - Urine R/M | Shyam Labs",
+    title: "Urine Routine Test Price in Panchkula & Chandigarh - Urine R/M",
     // 121 characters
     description:
       "Book urine routine and microscopy test (R/M) in Panchkula & Chandigarh with doorstep sample collection. Check urine test price and normal values.",

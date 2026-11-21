@@ -28,23 +28,28 @@ export async function generateMetadata({ params }) {
 
   if (!location) {
     return {
-      title: `Location Not Found | ${SITE_CONFIG.name}`,
+      title: "Location Not Found",
       description: "The requested location page could not be found.",
     };
   }
 
   const url = `${SITE_CONFIG.url}/locations/${location.slug}`;
-  const image = `${SITE_CONFIG.url}${location.coverImage || "/logo.png"}`;
+  const rawTitle = location.seo?.title || location.title;
+  const cleanTitle = rawTitle
+    .replace(/\s*\|\s*(Shyam Labs|Shyam Budget Friendly Labs|Shyam Pathology Lab)\s*$/i, "")
+    .trim();
+  const image = location.coverImage
+    ? `${SITE_CONFIG.url}${location.coverImage}`
+    : `${SITE_CONFIG.url}/og-default.jpg`;
 
   return {
-    title: location.seo?.title || location.title,
+    title: cleanTitle,
     description: location.seo?.description || location.shortDescription,
-    keywords: location.seo?.keywords,
     alternates: {
       canonical: url,
     },
     openGraph: {
-      title: location.seo?.title || location.title,
+      title: cleanTitle,
       description: location.seo?.description || location.shortDescription,
       url,
       siteName: SITE_CONFIG.name,
@@ -61,7 +66,7 @@ export async function generateMetadata({ params }) {
     },
     twitter: {
       card: "summary_large_image",
-      title: location.seo?.title || location.title,
+      title: cleanTitle,
       description: location.seo?.description || location.shortDescription,
       images: [image],
     },

@@ -4,20 +4,9 @@ import { healthAssessmentSchema } from "@/schema/healthAssessmentSchema";
 import SITE_CONFIG from "@/app/siteConfig";
 
 export const metadata = {
-  title: `Health Assessment | Find the Right Blood Test | ${SITE_CONFIG.name}`,
+  title: "Health Assessment & Blood Test Recommendations",
   description:
-    "Choose your symptoms, body part, or illness to receive personalized blood test recommendations and book your diagnostic tests online.",
-  keywords: [
-    "Health Assessment",
-    "Blood Test Finder",
-    "Diagnostic Test Recommendation",
-    "Symptoms Checker",
-    "Find Blood Test",
-    "Blood Test Recommendation",
-    "Health Packages",
-    "Pathology Lab Panchkula",
-    "Medical Test Guide",
-  ],
+    "Choose your symptoms or health concern to receive personalized blood test recommendations and book diagnostic checkups in Panchkula.",
   alternates: {
     canonical: `${SITE_CONFIG.url}/health-assesment`,
   },
@@ -26,13 +15,28 @@ export const metadata = {
     follow: true,
   },
   openGraph: {
-    title: `Health Assessment | ${SITE_CONFIG.name}`,
+    title: "Health Assessment & Blood Test Recommendations",
     description:
-      "Find the right blood tests based on your symptoms, body part, or health concern.",
+      "Find the right blood tests based on your symptoms or health concern.",
     url: `${SITE_CONFIG.url}/health-assesment`,
     siteName: SITE_CONFIG.name,
+    images: [
+      {
+        url: "/og-default.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Health Assessment - Shyam Budget Friendly Labs",
+      },
+    ],
     locale: "en_IN",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Health Assessment & Blood Test Recommendations",
+    description:
+      "Find the right blood tests based on your symptoms or health concern.",
+    images: ["/og-default.jpg"],
   },
 };
 

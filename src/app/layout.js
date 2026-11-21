@@ -18,34 +18,35 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: {
-    default: "Shyam Budget Friendly Labs",
+    default: "Shyam Labs – Diagnostic Centre & Blood Tests in Panchkula",
     template: "%s | Shyam Labs",
   },
   description:
-    "Affordable and accurate pathology lab services. Blood tests, health packages, home sample collection.",
+    "Book blood tests and home sample collection in Panchkula and Chandigarh with Shyam Labs. Convenient doorstep sample pickup and fast digital reports on WhatsApp.",
   metadataBase: new URL("https://www.shyambudgetfriendlylabs.com/"),
   alternates: {
     canonical: "https://www.shyambudgetfriendlylabs.com/",
   },
-  keywords: [
-    "pathology lab",
-    "blood test",
-    "health checkup",
-    "diagnostic center",
-  ],
   openGraph: {
     title: "Shyam Budget Friendly Labs",
-    description: "Affordable diagnostic services with fast reporting",
+    description: "Diagnostic services and home sample collection in Panchkula and Chandigarh.",
     url: "https://www.shyambudgetfriendlylabs.com/",
     siteName: "Shyam Labs",
     type: "website",
     images: [
       {
-        url: "https://www.shyambudgetfriendlylabs.com/logo.png",
+        url: "/og-default.jpg",
         width: 1200,
         height: 630,
+        alt: "Shyam Budget Friendly Labs",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Shyam Budget Friendly Labs",
+    description: "Diagnostic services and home sample collection in Panchkula and Chandigarh.",
+    images: ["/og-default.jpg"],
   },
 };
 export default function RootLayout({ children }) {

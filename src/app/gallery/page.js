@@ -1,37 +1,36 @@
 import GalleryClient from "./GalleryClient";
+
 export const metadata = {
   title: "Gallery",
   description:
-    "View our lab facilities, equipment, and environment at Shyam Budget Friendly Labs.",
-  keywords: [
-  "lab infrastructure Panchkula",
-  "pathology lab equipment",
-  "modern diagnostic lab images",
-  "clean lab facility",
-  "testing laboratory setup",
-  "Shyam Labs gallery",
-  "medical lab environment",
-],
+    "View our collection centre facilities and diagnostic services at Shyam Budget Friendly Labs in Panchkula.",
+  alternates: {
+    canonical: "https://www.shyambudgetfriendlylabs.com/gallery",
+  },
   openGraph: {
-    title: "Lab Gallery",
-    description: "Modern diagnostic lab setup and facilities",
+    title: "Lab Gallery | Shyam Labs",
+    description: "Collection centre facilities and diagnostic services in Panchkula.",
     url: "https://www.shyambudgetfriendlylabs.com/gallery",
+    siteName: "Shyam Labs",
     images: [
       {
-        url: "https://www.shyambudgetfriendlylabs.com/logo.png",
+        url: "/og-default.jpg",
         width: 1200,
         height: 630,
+        alt: "Shyam Budget Friendly Labs Gallery",
       },
     ],
+    locale: "en_IN",
+    type: "website",
   },
-    alternates: {
-      canonical: `https://www.shyambudgetfriendlylabs.com/gallery`,
-    },
+  twitter: {
+    card: "summary_large_image",
+    title: "Lab Gallery | Shyam Labs",
+    description: "Collection centre facilities and diagnostic services in Panchkula.",
+    images: ["/og-default.jpg"],
+  },
 };
 
 export default function GalleryPage() {
-
-  return (
-   <GalleryClient></GalleryClient>
-  );
+  return <GalleryClient />;
 }

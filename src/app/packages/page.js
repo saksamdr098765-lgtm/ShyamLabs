@@ -1,42 +1,38 @@
-
 import PackagesClient from "./PackagesClient";
 
-
 export const metadata = {
-  title: "Health Packages",
+  title: "Health Packages & Full Body Checkups in Panchkula",
   description:
-    "Explore affordable health checkup packages including full body test, diabetes test, and more at Shyam Labs.",
-  keywords: [
-  "health checkup packages Panchkula",
-  "full body checkup price",
-  "blood test packages",
-  "diabetes test package",
-  "liver function test package",
-  "kidney function test",
-  "thyroid test package",
-  "affordable health packages",
-  "diagnostic test packages near me",
-  "lab test offers Panchkula",
-],
+    "Explore preventive health checkup packages and full body tests in Panchkula with home sample collection. Transparent pricing with digital reports on WhatsApp.",
+  alternates: {
+    canonical: "https://www.shyambudgetfriendlylabs.com/packages",
+  },
   openGraph: {
-    title: "Affordable Health Packages",
-    description: "Best diagnostic packages at low cost",
+    title: "Health Packages & Full Body Checkups in Panchkula",
+    description:
+      "Explore preventive health checkup packages and full body tests in Panchkula with home sample collection.",
     url: "https://www.shyambudgetfriendlylabs.com/packages",
+    siteName: "Shyam Labs",
     images: [
       {
-        url: "https://www.shyambudgetfriendlylabs.com/logo.png",
+        url: "/og-default.jpg",
         width: 1200,
         height: 630,
+        alt: "Shyam Budget Friendly Labs Packages",
       },
     ],
+    locale: "en_IN",
+    type: "website",
   },
-    alternates: {
-      canonical: `https://www.shyambudgetfriendlylabs.com/packages`,
-    },
-  
+  twitter: {
+    card: "summary_large_image",
+    title: "Health Packages & Full Body Checkups in Panchkula",
+    description:
+      "Explore preventive health checkup packages and full body tests in Panchkula with home sample collection.",
+    images: ["/og-default.jpg"],
+  },
 };
+
 export default function PackagesPage() {
-  return (
-  <PackagesClient></PackagesClient>
-  );
+  return <PackagesClient />;
 }

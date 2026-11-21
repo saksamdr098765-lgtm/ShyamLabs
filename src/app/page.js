@@ -1,63 +1,62 @@
-
 import Blogs from "./components/Blogs";
 import CTA from "./components/CTA";
 import DiagnosticTechnology from "./components/DaignosticTechnology";
 import Hero from "./components/Hero";
-
+import PopularTests from "./components/PopularTests";
 import PopularPackages from "./components/PopularPackages";
-
 import TestCategories from "./components/TestCategories";
 import Testimonials from "./components/Testimonials";
 import WeekendOffers from "./components/WeekendOffers";
 import WhyShyamLabs from "./components/WhyShyamLabs";
+
 export const metadata = {
-  title: "Shyam Budget Friendly Labs | Affordable Diagnostic Tests",
+  title: {
+    absolute: "Shyam Labs – Diagnostic Centre & Blood Tests in Panchkula",
+  },
   description:
-    "Get accurate and affordable pathology tests at Shyam Budget Friendly Labs. Blood tests, full body checkups, home sample collection available.",
-  keywords: [
-  "pathology lab in Panchkula",
-  "blood test near me",
-  "diagnostic centre in Panchkula",
-  "affordable lab tests",
-  "full body checkup Panchkula",
-  "home sample collection Panchkula",
-  "health checkup packages",
-  "cheap blood test near me",
-  "accurate blood test reports",
-  "Shyam Budget Friendly Labs",
-],
+    "Book blood tests and home sample collection in Panchkula and Chandigarh with Shyam Labs. Convenient doorstep sample pickup and fast digital reports on WhatsApp.",
+  alternates: {
+    canonical: "https://www.shyambudgetfriendlylabs.com/",
+  },
   openGraph: {
-    title: "Shyam Budget Friendly Labs",
-    description: "Affordable and accurate diagnostic services",
+    title: "Shyam Labs – Diagnostic Centre & Blood Tests in Panchkula",
+    description:
+      "Book blood tests and home sample collection in Panchkula and Chandigarh with Shyam Labs. Convenient doorstep sample pickup and fast digital reports on WhatsApp.",
     url: "https://www.shyambudgetfriendlylabs.com/",
-    siteName: "Shyam Budget Friendly Labs",
+    siteName: "Shyam Labs",
     images: [
       {
-        url: "https://www.shyambudgetfriendlylabs.com/logo.png",
+        url: "/og-default.jpg",
         width: 1200,
         height: 630,
+        alt: "Shyam Budget Friendly Labs",
       },
     ],
     locale: "en_IN",
     type: "website",
   },
-  alternates: {
-    canonical: "https://www.shyambudgetfriendlylabs.com/",
+  twitter: {
+    card: "summary_large_image",
+    title: "Shyam Labs – Diagnostic Centre & Blood Tests in Panchkula",
+    description:
+      "Book blood tests and home sample collection in Panchkula and Chandigarh with Shyam Labs. Convenient doorstep sample pickup and fast digital reports on WhatsApp.",
+    images: ["/og-default.jpg"],
   },
 };
+
 export default function Home() {
   return (
-  <>
-  <Hero></Hero>
-  <WeekendOffers></WeekendOffers>
-  <Blogs></Blogs>
-  <PopularPackages></PopularPackages>
-  <TestCategories></TestCategories>
-  <WhyShyamLabs></WhyShyamLabs>
-  <DiagnosticTechnology></DiagnosticTechnology>
-
-<Testimonials></Testimonials>
-<CTA></CTA>
-  </>
+    <>
+      <Hero />
+      <PopularTests />
+      <WeekendOffers />
+      <PopularPackages />
+      <TestCategories />
+      <WhyShyamLabs />
+      <DiagnosticTechnology />
+      <Blogs />
+      <Testimonials />
+      <CTA />
+    </>
   );
 }

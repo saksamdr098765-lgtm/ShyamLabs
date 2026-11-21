@@ -1,39 +1,36 @@
-
-
 import ContactClient from "./ContactClient";
+
 export const metadata = {
   title: "Contact Us",
   description:
-    "Contact Shyam Budget Friendly Labs for booking tests, home collection, and support.",
-    keywords : [
-  "lab contact Panchkula",
-  "pathology lab contact number",
-  "book blood test at home",
-  "home sample collection booking",
-  "diagnostic centre contact",
-  "Shyam Labs contact",
-  "lab near Sector 21 Panchkula",
-  "blood test booking phone number",
-],
+    "Contact Shyam Budget Friendly Labs in Sector 21 Panchkula for test bookings, home collection, and digital reports support.",
+  alternates: {
+    canonical: "https://www.shyambudgetfriendlylabs.com/contact",
+  },
   openGraph: {
     title: "Contact Shyam Labs",
-    description: "Get in touch for test booking and support",
+    description: "Get in touch for diagnostic test booking, doorstep collection, and report support.",
     url: "https://www.shyambudgetfriendlylabs.com/contact",
+    siteName: "Shyam Labs",
     images: [
       {
-        url: "https://www.shyambudgetfriendlylabs.com/logo.png",
+        url: "/og-default.jpg",
         width: 1200,
         height: 630,
+        alt: "Contact Shyam Budget Friendly Labs",
       },
     ],
+    locale: "en_IN",
+    type: "website",
   },
-    alternates: {
-      canonical: `https://www.shyambudgetfriendlylabs.com/contact`,
-    },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact Shyam Labs",
+    description: "Get in touch for diagnostic test booking, doorstep collection, and report support.",
+    images: ["/og-default.jpg"],
+  },
 };
-export default function ContactPage() {
 
-  return (
-  <ContactClient></ContactClient>
-  );
+export default function ContactPage() {
+  return <ContactClient />;
 }

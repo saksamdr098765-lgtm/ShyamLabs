@@ -67,15 +67,20 @@ export default function Hero() {
 
             {/* Main Title */}
             <h1 className="mt-4 text-3xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-[1.12]">
-              Smart Healthcare Begins With{" "}
+              Blood Tests &amp; Home Sample Collection{" "}
               <span className="bg-gradient-to-r from-[#0A4F8A] to-[#08345c] bg-clip-text text-transparent block sm:inline">
-                Accurate Testing
+                in Panchkula
               </span>
             </h1>
 
+            {/* Subline */}
+            <p className="mt-2 text-base sm:text-lg font-bold text-[#0A4F8A]">
+              Serving Chandigarh, Mohali and Zirakpur
+            </p>
+
             {/* Subtitle */}
-            <p className="mt-3 sm:mt-4 text-sm sm:text-base lg:text-lg text-slate-600 leading-relaxed font-medium max-w-2xl">
-              Diagnostic blood tests and health checkup packages at budget-friendly rates with <span className="font-bold text-slate-800">Home Sample Collection</span> in Panchkula. Tests are processed at a partner laboratory.
+            <p className="mt-2 sm:mt-3 text-sm sm:text-base lg:text-lg text-slate-600 leading-relaxed font-medium max-w-2xl">
+              Diagnostic blood tests and health checkup packages at budget-friendly rates with doorstep sample pickup. Tests are processed at a partner laboratory with digital reports delivered directly to your WhatsApp and email.
             </p>
 
             {/* Quick Search Chips */}

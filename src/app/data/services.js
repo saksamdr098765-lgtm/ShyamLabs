@@ -11,7 +11,7 @@ export const services = [
     coverImage: "/services/home-sample-collection-cover.webp",
     featured: true,
     seo: {
-      title: "Home Sample Collection | Blood Test at Home | Shyam Budget Friendly Labs",
+      title: "Home Sample Collection – Blood Test at Home in Panchkula",
       description:
         "Book home sample collection with Shyam Budget Friendly Labs. Safe blood sample collection at home, experienced professionals, accurate reports, and convenient healthcare services.",
       keywords: [

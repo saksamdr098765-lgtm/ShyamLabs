@@ -1,13 +1,13 @@
-
-
 import { notFound } from "next/navigation";
 import PackageDetailPage from "./packagedetailpageClient";
 import packagesData from "@/app/packagesData";
+
 export async function generateStaticParams() {
   return packagesData.map((pac) => ({
     slug: pac.slug,
   }));
 }
+
 export async function generateMetadata({ params }) {
   const { slug } = await params;
 
@@ -21,33 +21,32 @@ export async function generateMetadata({ params }) {
     };
   }
 
+  const rawTitle = packageData.seo?.title || packageData.name;
+  const cleanTitle = rawTitle
+    .replace(/\s*\|\s*(Shyam Labs|Shyam Budget Friendly Labs|Shyam Pathology Lab)\s*$/i, "")
+    .trim();
+
+  const description =
+    packageData.shortDescription ||
+    packageData.description ||
+    `Book ${packageData.name} with home sample collection in Panchkula from Shyam Labs. Digital reports delivered on WhatsApp.`;
+
+  const url = `https://www.shyambudgetfriendlylabs.com/package-detail-page/${slug}`;
+
   return {
-    title: `${packageData.name} | Shyam Budget Friendly Labs`,
-    description:
-      packageData.description ||
-      `Book ${packageData.name} at affordable prices. Fast reports, accurate diagnostics, and trusted pathology services.`,
-
-    keywords: [
-      packageData.name,
-      "pathology lab",
-      "diagnostic tests",
-      "health checkup",
-      "blood test",
-      "Shyam Budget Friendly Labs",
-    ],
-
+    title: cleanTitle,
+    description,
+    alternates: {
+      canonical: url,
+    },
     openGraph: {
-      title: packageData.name,
-      description:
-        packageData.description ||
-        `Book ${packageData.name} online.`,
-      url: `https://www.shyambudgetfriendlylabs.com/package-detail-page/${slug}`,
-      siteName: "Shyam Budget Friendly Labs",
+      title: cleanTitle,
+      description,
+      url,
+      siteName: "Shyam Labs",
       images: [
         {
-          url:
-           
-            "https://www.shyambudgetfriendlylabs.com/logo.png",
+          url: "/og-default.jpg",
           width: 1200,
           height: 630,
           alt: packageData.name,
@@ -56,66 +55,57 @@ export async function generateMetadata({ params }) {
       locale: "en_IN",
       type: "website",
     },
-
     twitter: {
       card: "summary_large_image",
-      title: packageData.name,
-      description:
-        packageData.description ||
-        `Book ${packageData.name} online.`,
-      images: [
-          "https://www.shyambudgetfriendlylabs.com/og-image.jpg",
-      ],
-    },
-
-    alternates: {
-      canonical: `https://www.shyambudgetfriendlylabs.com/package-detail-page/${slug}`,
+      title: cleanTitle,
+      description,
+      images: ["/og-default.jpg"],
     },
   };
 }
+
 export default async function Page({ params }) {
- const {slug}=await params;
+  const { slug } = await params;
   const packageData = packagesData.find(
     (pkg) => pkg.slug === slug
   );
 
   if (!packageData) {
-  
     notFound();
   }
 
-  return(
-   <>
-   <script
-  type="application/ld+json"
-  dangerouslySetInnerHTML={{
-    __html: JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://www.shyambudgetfriendlylabs.com",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Health Packages",
-          item: "https://www.shyambudgetfriendlylabs.com/package-detail-page",
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: packageData.name,
-          item: `https://www.shyambudgetfriendlylabs.com/package-detail-page/${packageData.slug}`,
-        },
-      ],
-    }),
-  }}
-/>
-   <PackageDetailPage packageData={packageData}></PackageDetailPage>
-   </> 
-  )
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              {
+                "@type": "ListItem",
+                position: 1,
+                name: "Home",
+                item: "https://www.shyambudgetfriendlylabs.com/",
+              },
+              {
+                "@type": "ListItem",
+                position: 2,
+                name: "Health Packages",
+                item: "https://www.shyambudgetfriendlylabs.com/packages",
+              },
+              {
+                "@type": "ListItem",
+                position: 3,
+                name: packageData.name,
+                item: `https://www.shyambudgetfriendlylabs.com/package-detail-page/${packageData.slug}`,
+              },
+            ],
+          }),
+        }}
+      />
+      <PackageDetailPage packageData={packageData} />
+    </>
+  );
 }

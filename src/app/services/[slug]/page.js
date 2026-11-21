@@ -33,11 +33,17 @@ export async function generateMetadata({ params }) {
   }
 
   const url = `${SITE_CONFIG.url}/services/${service.slug}`;
+  const rawTitle = service.seo?.title || service.title;
+  const cleanTitle = rawTitle
+    .replace(/\s*\|\s*(Shyam Labs|Shyam Budget Friendly Labs|Shyam Pathology Lab)\s*$/i, "")
+    .trim();
+  const image = service.coverImage
+    ? `${SITE_CONFIG.url}${service.coverImage}`
+    : `${SITE_CONFIG.url}/og-default.jpg`;
 
   return {
-    title: service.seo?.title || service.title,
+    title: cleanTitle,
     description: service.seo?.description || service.shortDescription,
-    keywords: service.seo?.keywords,
     alternates: {
       canonical: url,
     },
@@ -46,7 +52,7 @@ export async function generateMetadata({ params }) {
       follow: true,
     },
     openGraph: {
-      title: service.seo?.title || service.title,
+      title: cleanTitle,
       description: service.seo?.description || service.shortDescription,
       url,
       siteName: SITE_CONFIG.name,
@@ -54,7 +60,7 @@ export async function generateMetadata({ params }) {
       locale: "en_IN",
       images: [
         {
-          url: `${SITE_CONFIG.url}${service.coverImage || "/logo.png"}`,
+          url: image,
           width: 1200,
           height: 630,
           alt: service.title,
@@ -63,9 +69,9 @@ export async function generateMetadata({ params }) {
     },
     twitter: {
       card: "summary_large_image",
-      title: service.seo?.title || service.title,
+      title: cleanTitle,
       description: service.seo?.description || service.shortDescription,
-      images: [`${SITE_CONFIG.url}${service.coverImage || "/logo.png"}`],
+      images: [image],
     },
   };
 }

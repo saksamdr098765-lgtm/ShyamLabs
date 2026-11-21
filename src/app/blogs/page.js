@@ -5,33 +5,21 @@ import { FaArrowRight } from "react-icons/fa";
 import SITE_CONFIG from "@/app/siteConfig";
 
 export const metadata = {
-  title: `Health Blogs & Diagnostic Insights | ${SITE_CONFIG.name}`,
+  title: "Health Blogs & Diagnostic Insights",
   description:
-    "Read expert articles on blood tests, pathology diagnostics, preventive healthcare, wellness tips, and medical test awareness from Shyam Budget Friendly Labs.",
-  keywords: [
-    "health blogs",
-    "pathology blog",
-    "diagnostic tests",
-    "blood test guide",
-    "CBC test",
-    "Vitamin D test",
-    "health checkup",
-    "medical tests",
-    "pathology lab",
-    "Shyam Budget Friendly Labs",
-  ],
+    "Read helpful guides on blood tests, normal ranges, preventive healthcare, and diagnostic test awareness from Shyam Budget Friendly Labs.",
   alternates: {
     canonical: `${SITE_CONFIG.url}/blogs`,
   },
   openGraph: {
-    title: `Health Blogs & Diagnostic Insights | ${SITE_CONFIG.name}`,
+    title: "Health Blogs & Diagnostic Insights",
     description:
-      "Expert healthcare articles, pathology insights, blood test guides, and wellness information.",
+      "Helpful articles on blood tests, normal ranges, preventive healthcare, and wellness.",
     url: `${SITE_CONFIG.url}/blogs`,
     siteName: SITE_CONFIG.name,
     images: [
       {
-        url: `${SITE_CONFIG.url}/logo.png`,
+        url: "/og-default.jpg",
         width: 1200,
         height: 630,
         alt: "Shyam Budget Friendly Labs Blog",
@@ -44,8 +32,8 @@ export const metadata = {
     card: "summary_large_image",
     title: "Health Blogs & Diagnostic Insights",
     description:
-      "Expert articles on pathology, blood tests, preventive healthcare, and wellness.",
-    images: [`${SITE_CONFIG.url}/logo.png`],
+      "Helpful articles on blood tests, normal ranges, preventive healthcare, and wellness.",
+    images: ["/og-default.jpg"],
   },
 };
 
@@ -91,7 +79,7 @@ export default function BlogPage() {
               <div>
                 <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-50 flex items-center justify-center p-2">
                   <Image
-                    src={blog.coverImage || blog.image || "/logo.png"}
+                    src={blog.coverImage || blog.image || "/og-default.jpg"}
                     alt={blog.title}
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
