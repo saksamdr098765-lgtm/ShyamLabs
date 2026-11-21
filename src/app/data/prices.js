@@ -15,7 +15,7 @@ export const prices = [
       ],
     },
     hero: {
-      badge: "Certified Quality Standards",
+      badge: "Partner Lab Processing",
       title: "Blood Test Price in Panchkula",
       subtitle:
         "Compare prices on 100+ blood tests in Panchkula with high-accuracy automated testing and doorstep home sample collection.",
@@ -65,7 +65,7 @@ export const prices = [
       },
       {
         question: "Is home sample collection available in Panchkula?",
-        answer: "Yes, our trained phlebotomists provide doorstep home sample collection across Panchkula at no extra charge.",
+        answer: "Yes, doorstep home sample collection is provided across Panchkula at no extra charge.",
       },
     ],
     relatedTests: [

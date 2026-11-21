@@ -255,7 +255,7 @@ export default function PackagesClient() {
               <FiShield size={14} />{" "}
               {SITE_CONFIG.trustFlags?.nablStatus
                 ? "NABL Verified Lab Services"
-                : "Quality Verified Lab Services"}
+                : "Diagnostic Lab Services"}
             </span>
 
             {/* Mobile First Heading */}

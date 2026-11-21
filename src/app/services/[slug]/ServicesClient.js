@@ -35,7 +35,7 @@ const whyChooseShyamLabs = [
   {
     title: "Experienced Team",
     description:
-      "Trained phlebotomists and diagnostic professionals."
+      "Phlebotomy staff and customer support."
   },
   {
     title: "Easy Booking",

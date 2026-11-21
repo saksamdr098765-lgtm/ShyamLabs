@@ -25,7 +25,7 @@ export default function CTA({ pkg }) {
     {
       icon: FiShield,
       title: "Trusted Laboratory",
-      description: "Reliable testing with strict quality standards.",
+      description: "Convenient home sample collection and digital reports.",
     },
   ];
 

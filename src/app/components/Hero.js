@@ -61,7 +61,7 @@ export default function Hero() {
               <span>
                 {SITE_CONFIG.trustFlags?.nablStatus
                   ? "NABL Quality Assured • Budget Friendly Pathology"
-                  : "Quality Standard Testing • Budget Friendly Pathology"}
+                  : "Home Sample Collection • Budget Friendly Pathology"}
               </span>
             </div>
 
@@ -75,7 +75,7 @@ export default function Hero() {
 
             {/* Subtitle */}
             <p className="mt-3 sm:mt-4 text-sm sm:text-base lg:text-lg text-slate-600 leading-relaxed font-medium max-w-2xl">
-              Standardized diagnostic quality protocols & calibrated testing at transparent, budget-friendly rates with <span className="font-bold text-slate-800">Free Doorstep Sample Collection</span> across Panchkula, Chandigarh, Mohali & Zirakpur.
+              Diagnostic blood tests and health checkup packages at budget-friendly rates with <span className="font-bold text-slate-800">Home Sample Collection</span> in Panchkula. Tests are processed at a partner laboratory.
             </p>
 
             {/* Quick Search Chips */}
@@ -153,9 +153,9 @@ export default function Hero() {
                 </div>
                 <div>
                   <div className="text-xs font-bold text-slate-800">
-                    {SITE_CONFIG.trustFlags?.nablStatus ? "NABL Standard" : "Quality Standard"}
+                    {SITE_CONFIG.trustFlags?.nablStatus ? "NABL Standard" : "Partner Lab"}
                   </div>
-                  <div className="text-[10px] text-slate-500 hidden sm:block">Calibrated Testing</div>
+                  <div className="text-[10px] text-slate-500 hidden sm:block">Diagnostic Testing</div>
                 </div>
               </div>
             </div>

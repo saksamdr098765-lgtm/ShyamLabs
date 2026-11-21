@@ -116,7 +116,7 @@ preparation: [
   {
     title: "Relax During Collection",
     description:
-      "Our trained phlebotomists follow safe and hygienic procedures to ensure a comfortable sample collection experience.",
+      "Our phlebotomy staff follow safe and hygienic procedures to ensure a comfortable sample collection experience.",
   },
 ],
   testsCount: 12,
@@ -1558,7 +1558,7 @@ preparation: [
     {
       title: "Convenient Home Collection",
       description:
-        "Safe home sample collection by trained phlebotomists.",
+        "Safe home sample collection by phlebotomy staff.",
     },
   ],
 
@@ -1889,10 +1889,10 @@ preparation: [
   name: "Home Sample Collection",
 
   shortDescription:
-    "Professional doorstep blood sample collection by trained phlebotomists with safe, hygienic procedures and digital reporting.",
+    "Professional doorstep blood sample collection by phlebotomy staff with safe, hygienic procedures and digital reporting.",
 
   description:
-    "Our Home Sample Collection service allows you to get laboratory tests done from the comfort of your home. Trained phlebotomists visit your preferred location, collect samples using sterile equipment, and ensure safe transportation to our partner laboratory for accurate testing and timely report delivery.",
+    "Our Home Sample Collection service allows you to get laboratory tests done from the comfort of your home. Phlebotomy staff visit your preferred location, collect samples using standard collection materials, and ensure safe transportation to a partner laboratory for diagnostic testing and timely report delivery.",
 
   tags: [
     "home-collection",
@@ -1967,7 +1967,7 @@ preparation: [
     {
       title: "Relax During Collection",
       description:
-        "Our trained phlebotomists use sterile equipment and follow hygienic procedures for a comfortable experience.",
+        "Samples are collected following hygienic procedures for a comfortable experience.",
     },
   ],
 
@@ -5487,7 +5487,7 @@ preparation: [
     {
       title: "Relax During Collection",
       description:
-        "Our trained phlebotomists ensure safe, hygienic, and comfortable blood sample collection.",
+        "Our phlebotomy staff ensure safe, hygienic, and comfortable blood sample collection.",
     },
   ],
 
@@ -7907,7 +7907,7 @@ preparation: [
       "This package provides a complete overview of your health by evaluating blood, vitamins, thyroid, cholesterol, liver, kidneys, and urine health.",
 
     homeCollection:
-      "Convenient home sample collection with trained phlebotomists and secure online reports within 24–48 hours.",
+      "Convenient home sample collection with phlebotomy staff and secure online reports within 24–48 hours.",
 
     conclusion:
       "The Mega Health Checkup Camp Premium Package is an excellent choice for individuals seeking a complete preventive health screening with added vitamin assessment.",
@@ -8288,7 +8288,7 @@ preparation: [
     {
       title: "Relax During Sample Collection",
       description:
-        "Our trained phlebotomists ensure safe, hygienic, and comfortable blood sample collection.",
+        "Our phlebotomy staff ensure safe, hygienic, and comfortable blood sample collection.",
     },
   ],
 
@@ -8612,7 +8612,7 @@ preparation: [
       "This package provides a detailed overview of your metabolic health, blood health, cardiovascular risk, and major organ functions.",
 
     homeCollection:
-      "Convenient home sample collection is available with trained phlebotomists and secure online reports delivered within 24–48 hours.",
+      "Convenient home sample collection is available with phlebotomy staff and secure online reports delivered within 24–48 hours.",
 
     conclusion:
       "The Aarogyam B Pro Package is an excellent choice for individuals seeking an advanced preventive health checkup with comprehensive metabolic and cardiovascular assessment.",

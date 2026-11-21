@@ -26,7 +26,7 @@ export default function Process({ pkg }) {
       icon: FiDroplet,
       title: "Home Sample Collection",
       description:
-        "A trained phlebotomist visits your location and safely collects your sample using sterile equipment.",
+        "Doorstep visit to collect your sample at your scheduled time slot.",
     },
     {
       icon: FiFileText,

@@ -163,7 +163,7 @@ normalRanges: [
     {
       title: "Home Sample Collection Available",
       content: [
-        "Our trained phlebotomists collect blood samples safely from your home, ensuring comfort and convenience.",
+        "Blood samples are collected from your home, ensuring comfort and convenience.",
         "Home collection services are available across multiple locations with timely report delivery.",
       ],
     },
@@ -386,7 +386,7 @@ related: [
     {
       title: "Thyroid Test in Panchkula with Home Collection",
       content: [
-        "Shyam Budget Friendly Labs provides affordable and accurate Thyroid Tests in Panchkula with convenient home sample collection services. Our trained phlebotomists ensure a comfortable sample collection experience from your home.",
+        "Shyam Budget Friendly Labs provides affordable and accurate Thyroid Tests in Panchkula with convenient home sample collection services. Our phlebotomy staff ensure a comfortable sample collection experience from your home.",
         "We serve patients across Panchkula, Chandigarh, Mohali, Zirakpur, and nearby areas with reliable diagnostic services and timely reporting."
       ],
     },
@@ -1626,7 +1626,7 @@ keywords: [
 
   procedure: [
     "Book your malaria test online or by phone.",
-    "A trained phlebotomist collects a blood sample at the laboratory or your home.",
+    "A phlebotomist collects a blood sample at the laboratory or your home.",
     "The blood sample is transported safely to our diagnostic laboratory.",
     "The sample is analyzed using Rapid Malaria Antigen Testing and/or Peripheral Blood Smear Examination.",
     "Experienced laboratory professionals verify the results.",
@@ -1777,7 +1777,7 @@ keywords: [
       title: "Home Sample Collection Available",
       content: [
         "Shyam Budget Friendly Labs provides convenient home blood sample collection for Malaria Testing across Panchkula, Chandigarh, Mohali, Zirakpur, Pinjore, Kalka, and nearby locations.",
-        "Our trained phlebotomists follow strict safety and hygiene protocols while collecting blood samples from your home, ensuring a comfortable and hassle-free experience for children, elderly patients, working professionals, and individuals who are unwell.",
+        "Our phlebotomy staff follow strict safety and hygiene protocols while collecting blood samples from your home, ensuring a comfortable and hassle-free experience for children, elderly patients, working professionals, and individuals who are unwell.",
         "Once the sample is collected, it is transported safely to our partner laboratory for analysis using standardized diagnostic procedures. Reports are delivered quickly through online and offline channels, allowing doctors to begin treatment without unnecessary delays."
       ]
     },
@@ -1785,7 +1785,7 @@ keywords: [
       title: "How Is a Malaria Test Performed?",
       content: [
         "A Malaria Test is a simple blood investigation that helps identify malaria parasites or malaria-specific antigens in the bloodstream. The procedure is quick, safe, and usually takes only a few minutes to complete.",
-        "During sample collection, a trained healthcare professional cleans the skin and collects a small blood sample from a vein in your arm using sterile equipment. The sample is then transported to our partner laboratory under controlled conditions for analysis.",
+        "During sample collection, a healthcare professional cleans the skin and collects a small blood sample from a vein in your arm using sterile equipment. The sample is then transported to our partner laboratory under controlled conditions for analysis.",
         "Depending on your doctor's recommendation, the laboratory may perform a Rapid Malaria Antigen Test, Peripheral Blood Smear Examination, or both. In many cases, a Complete Blood Count (CBC) is also advised because malaria commonly causes low platelet counts, anemia, and changes in white blood cell levels.",
         "Once the analysis is complete, experienced laboratory professionals carefully verify the results before issuing the report. Most routine malaria reports are available on the same day, allowing doctors to begin treatment without unnecessary delays."
       ]
@@ -2235,7 +2235,7 @@ keywords: [
     "Safe, Convenient & Professional Home Blood Sample Collection with Fast Digital Reports",
 
   description:
-    "Book home sample collection in Panchkula with Shyam Budget Friendly Labs. Our trained phlebotomists collect blood and urine samples from your home using sterile equipment. Get accurate pathology testing, affordable pricing, same-day collection, and fast digital reports without visiting a laboratory.",
+    "Book home sample collection in Panchkula with Shyam Budget Friendly Labs. Our phlebotomy staff collect blood and urine samples from your home using sterile equipment. Get accurate pathology testing, affordable pricing, same-day collection, and fast digital reports without visiting a laboratory.",
 
   image: "/services/home-sample-collection.webp",
 
@@ -2275,7 +2275,7 @@ keywords: [
   procedure: [
     "Book your appointment online or by phone.",
     "Choose your preferred date and collection time.",
-    "Our trained phlebotomist visits your home.",
+    "Our phlebotomist visits your home.",
     "Samples are collected using sterile disposable equipment.",
     "Samples are transported safely under controlled conditions to our partner laboratory.",
     "Reports are shared digitally via WhatsApp, Email, or Online Portal."
@@ -2306,7 +2306,7 @@ keywords: [
     "No need to visit the laboratory",
     "Comfortable sample collection at home",
     "Ideal for elderly and bedridden patients",
-    "Professional trained phlebotomists",
+    "Professional phlebotomy staff",
     "Safe sterile collection procedure",
     "Saves travel time",
     "Fast digital report delivery",
@@ -2401,7 +2401,7 @@ keywords: [
     {
       question: "What is Home Sample Collection?",
       answer:
-        "Home Sample Collection is a service where a trained phlebotomist visits your home to collect blood, urine, or other laboratory samples, eliminating the need to visit a diagnostic center."
+        "Home Sample Collection is a service where a phlebotomist visits your home to collect blood, urine, or other laboratory samples, eliminating the need to visit a diagnostic center."
     },
     {
       question: "Which tests are available through Home Sample Collection?",
@@ -2411,7 +2411,7 @@ keywords: [
     {
       question: "Is Home Sample Collection safe?",
       answer:
-        "Yes. Our trained phlebotomists use sterile disposable collection equipment, follow strict hygiene protocols, and safely transport samples to the laboratory for analysis."
+        "Yes. Our phlebotomy staff use sterile disposable collection equipment, follow strict hygiene protocols, and safely transport samples to the laboratory for analysis."
     },
     {
       question: "Can I book early morning fasting sample collection?",

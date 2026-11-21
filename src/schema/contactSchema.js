@@ -4,12 +4,12 @@ const faqs = [
   {
     question: "How can I book a blood test?",
     answer:
-      "You can book online through our website, call our laboratory directly, or request a home sample collection at your preferred time.",
+      "You can book online through our website, call our collection centre directly, or request a home sample collection at your preferred time.",
   },
   {
     question: "Do you provide home sample collection?",
     answer:
-      "Yes. Our trained phlebotomists collect samples safely from your home across our service areas.",
+      "Yes. Samples are collected from your home across our service areas.",
   },
   {
     question: "When will I receive my reports?",

@@ -66,7 +66,7 @@ export default function BlogPage() {
       <section className="pt-28 pb-12 sm:pt-32 sm:pb-16 lg:pt-36 relative">
         <div className="max-w-7xl mx-auto px-5">
           <span className="text-xs font-bold uppercase tracking-wider text-[#78BE43]">
-            SHYAM PATHOLOGY LAB
+            SHYAM LABS
           </span>
 
           <h1 className="mt-3 text-3xl sm:text-4xl md:text-6xl font-black text-slate-900 max-w-4xl">

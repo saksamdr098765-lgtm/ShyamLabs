@@ -29,24 +29,24 @@ const values = [
   },
   {
     icon: FaMicroscope,
-    title: "Modern Technology",
+    title: "Partner Lab Testing",
     description:
-      "Modern testing platforms at our certified partner laboratory ensure precision and speed in every test result.",
+      "Diagnostic tests are processed at a partner laboratory with digital reports delivered promptly.",
   },
 ];
 
 const stats = [
   {
-    number: "100+",
-    label: "Diagnostic Tests",
+    number: "Panchkula",
+    label: "Collection Centre",
   },
   {
-    number: "100%",
-    label: "Calibrated Quality",
+    number: "Partner Lab",
+    label: "Test Processing",
   },
   {
-    number: "Tricity",
-    label: "Doorstep Phlebotomy",
+    number: "Doorstep",
+    label: "Sample Collection",
   },
   {
     number: "24 Hours",
@@ -229,18 +229,18 @@ export default function AboutClient() {
               Why Patients Trust Us
             </h2>
             <p className="mt-2 text-xs sm:text-sm text-slate-600 font-medium">
-              Every blood test &amp; screening package follows standardized quality control protocols with certified partner laboratory processing.
+              Diagnostic blood tests and health screening packages with partner laboratory processing and home sample collection.
             </p>
           </div>
 
           <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
-              "Certified Testing Procedures",
-              "Modern Testing Platforms",
+              "Partner Laboratory Processing",
+              "Home Sample Collection",
               "Affordable Health Checkup Packages",
-              "Free Doorstep Sample Collection",
+              "Doorstep Phlebotomy in Panchkula",
               "Fast Digital Reports via WhatsApp",
-              "Experienced Phlebotomists &amp; Staff",
+              "Dedicated Customer Support",
             ].map((item) => (
               <div
                 key={item}

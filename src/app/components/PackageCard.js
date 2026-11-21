@@ -109,7 +109,7 @@ export default function PackageCard({ pkg, featured = false }) {
             <p className="text-[10px] font-bold text-[#0A4F8A] uppercase tracking-wider mb-1 flex items-center justify-between">
               <span>Included Tests</span>
               <span className="text-[#78BE43]">
-                {SITE_CONFIG.trustFlags?.nablStatus ? "✓ NABL Standard" : "✓ Quality Standard"}
+                {SITE_CONFIG.trustFlags?.nablStatus ? "✓ NABL Standard" : "✓ Partner Lab"}
               </span>
             </p>
             <p className="text-slate-600 line-clamp-2 leading-relaxed text-[11px] font-medium">
@@ -135,7 +135,7 @@ export default function PackageCard({ pkg, featured = false }) {
               </>
             ) : (
               <span className="text-xs font-bold text-[#0A4F8A]">
-                Price on Request
+                Contact for Details
               </span>
             )}
           </div>

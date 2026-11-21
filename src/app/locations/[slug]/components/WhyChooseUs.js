@@ -22,7 +22,7 @@ export default function WhyChooseUs({ location }) {
   const featuresList = location.whyChoose?.features || [
     { title: "Standardized Testing Protocols", description: "Samples processed on modern diagnostic platforms at partner laboratories.", icon: "shield" },
     { title: "Same Day Fast Reports", description: "Receive digital reports on WhatsApp & Email within 24 Hours.", icon: "clock" },
-    { title: "Doorstep Home Collection", description: "Free doorstep collection by trained phlebotomists.", icon: "check" },
+    { title: "Doorstep Home Collection", description: "Doorstep sample collection at your scheduled time.", icon: "check" },
   ];
 
   return (

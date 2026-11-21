@@ -139,7 +139,7 @@ Thank you.`;
                     Quality
                   </p>
                   <p className="font-semibold text-slate-900">
-                    {SITE_CONFIG?.trustFlags?.nablStatus ? "NABL Standard" : "Quality Standard"}
+                    {SITE_CONFIG?.trustFlags?.nablStatus ? "NABL Standard" : "Partner Lab"}
                   </p>
                 </div>
 

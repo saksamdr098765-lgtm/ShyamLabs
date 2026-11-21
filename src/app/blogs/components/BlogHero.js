@@ -36,7 +36,7 @@ export default function BlogHero({ totalBlogs }) {
             </span>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 border border-emerald-100 px-3.5 py-1.5 text-xs sm:text-sm font-semibold text-emerald-800 shadow-2xs">
               <FiActivity className="h-4 w-4 text-emerald-600" />
-              100+ Tests
+              Diagnostic Tests
             </span>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 border border-amber-100 px-3.5 py-1.5 text-xs sm:text-sm font-semibold text-amber-800 shadow-2xs">
               <FiClock className="h-4 w-4 text-amber-600" />

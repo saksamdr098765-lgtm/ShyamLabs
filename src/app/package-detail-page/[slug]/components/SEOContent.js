@@ -159,14 +159,13 @@ export default function SEOContent({ pkg }) {
               families.
             </p>
 
-            <h3>Why Choose Bhangal Clinical Laboratory?</h3>
+            <h3>Why Choose Shyam Labs?</h3>
 
             <p>
-              At Bhangal Clinical Laboratory, we combine experienced
-              professionals, quality-focused laboratory practices, and
-              modern diagnostic technology to deliver reliable reports
-              with patient-focused care. Our goal is to make diagnostic
-              services accessible, accurate, and convenient through
+              At Shyam Budget Friendly Labs, we combine experienced
+              professionals, patient-focused care, and standardized
+              procedures to deliver dependable reports. Our goal is to make
+              diagnostic services accessible, convenient, and affordable through
               digital reporting and home sample collection.
             </p>
 

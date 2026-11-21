@@ -19,19 +19,13 @@ const workflow = [
   {
     title: "Partner Lab Processing",
     description:
-      "Samples processed using modern diagnostic platforms and calibrated workflows.",
+      "Diagnostic samples are transported and processed at a partner laboratory.",
     icon: FaMicroscope,
-  },
-  {
-    title: "Quality Control Checks",
-    description:
-      "Standard multi-step quality checks conducted during laboratory analysis.",
-    icon: FaShieldAlt,
   },
   {
     title: "Digital Reporting",
     description:
-      "Secure reports delivered quickly and accessible online.",
+      "Secure reports delivered directly via WhatsApp and email.",
     icon: FaChartLine,
   },
 ];
@@ -82,10 +76,10 @@ export default function DiagnosticTechnology() {
             {/* Trust Points */}
             <div className="mt-8 space-y-4">
               {[
-                "Modern Testing Platforms",
-                "Standardized Quality Checks",
-                "Fast Digital Reports",
+                "Partner Lab Processing",
+                "Digital Reports on WhatsApp",
                 "Home Sample Collection",
+                "Budget-Friendly Pricing",
               ].map((item) => (
                 <div
                   key={item}

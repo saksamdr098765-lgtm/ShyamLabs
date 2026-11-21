@@ -29,9 +29,9 @@ const points = [
   },
   {
     icon: FiCheckCircle,
-    title: "Trusted Laboratory",
+    title: "Partner Lab Processing",
     description:
-      "Accurate reports using modern equipment and strict quality standards.",
+      "Tests are processed at a partner laboratory with digital reports delivered promptly.",
   },
 ];
 

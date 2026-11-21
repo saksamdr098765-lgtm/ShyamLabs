@@ -15,8 +15,8 @@ export const symptoms = [
       "vitamin-d-b12-combo",
     ],
     packages: [
-      "bhangal-basic-profile",
-      "bhangal-master-health-screen",
+      "swasthya-mitra-basic",
+      "swasthya-mitra-premium-package",
     ],
     priority: 5,
   },
@@ -33,8 +33,8 @@ export const symptoms = [
       "vitamin-d-b12-combo",
     ],
     packages: [
-      "bhangal-basic-profile",
-      "bhangal-master-health-screen",
+      "swasthya-mitra-basic",
+      "swasthya-mitra-premium-package",
     ],
     priority: 5,
   },
@@ -51,7 +51,7 @@ export const symptoms = [
       "vitamin-d-b12-combo",
     ],
     packages: [
-      "bhangal-master-health-screen",
+      "swasthya-mitra-premium-package",
     ],
     priority: 5,
   },
@@ -65,7 +65,7 @@ export const symptoms = [
       "thyroid-profile",
     ],
     packages: [
-      "bhangal-basic-profile",
+      "swasthya-mitra-basic",
     ],
     priority: 2,
   },
@@ -80,7 +80,7 @@ export const symptoms = [
       "blood-sugar-test",
     ],
     packages: [
-      "bhangal-basic-profile",
+      "swasthya-mitra-basic",
     ],
     priority: 4,
   },
@@ -97,7 +97,7 @@ export const symptoms = [
       "kidney-function-test",
     ],
     packages: [
-      "bhangal-master-health-screen",
+      "swasthya-mitra-premium-package",
     ],
     priority: 5,
   },
@@ -112,7 +112,7 @@ export const symptoms = [
       "lipid-profile",
     ],
     packages: [
-      "bhangal-master-health-screen",
+      "swasthya-mitra-premium-package",
     ],
     priority: 5,
   },
@@ -127,7 +127,7 @@ export const symptoms = [
       "kidney-function-test",
     ],
     packages: [
-      "bhangal-master-health-screen",
+      "swasthya-mitra-premium-package",
     ],
     priority: 5,
   },
@@ -141,7 +141,7 @@ export const symptoms = [
       "glucose-tolerance-test",
     ],
     packages: [
-      "bhangal-master-health-screen",
+      "swasthya-mitra-premium-package",
     ],
     priority: 4,
   },
@@ -165,7 +165,7 @@ export const symptoms = [
     ],
     packages: [
       "heat-shield-basic",
-      "bhangal-basic-profile",
+      "swasthya-mitra-basic",
     ],
     priority: 5,
   },
@@ -201,7 +201,7 @@ export const symptoms = [
       "chikungunya-igm-test",
     ],
     packages: [
-      "bhangal-basic-profile",
+      "swasthya-mitra-basic",
     ],
     priority: 4,
   },
@@ -217,7 +217,7 @@ export const symptoms = [
       "mantoux-test",
     ],
     packages: [
-      "bhangal-basic-profile",
+      "swasthya-mitra-basic",
     ],
     priority: 4,
   },
@@ -234,7 +234,7 @@ export const symptoms = [
       "esr-test",
     ],
     packages: [
-      "bhangal-master-health-screen",
+      "swasthya-mitra-premium-package",
     ],
     priority: 5,
   },
@@ -253,7 +253,7 @@ export const symptoms = [
       "blood-sugar-test",
     ],
     packages: [
-      "bhangal-basic-profile",
+      "swasthya-mitra-basic",
     ],
     priority: 3,
   },
@@ -268,7 +268,7 @@ export const symptoms = [
       "blood-sugar-test",
     ],
     packages: [
-      "bhangal-basic-profile",
+      "swasthya-mitra-basic",
     ],
     priority: 3,
   },
@@ -284,7 +284,7 @@ export const symptoms = [
       "thyroid-profile",
     ],
     packages: [
-      "bhangal-master-health-screen",
+      "swasthya-mitra-premium-package",
     ],
     priority: 4,
   },
@@ -299,7 +299,7 @@ export const symptoms = [
       "thyroid-profile",
     ],
     packages: [
-      "bhangal-master-health-screen",
+      "swasthya-mitra-premium-package",
     ],
     priority: 4,
   },
@@ -313,7 +313,7 @@ export const symptoms = [
       "thyroid-profile",
     ],
     packages: [
-      "bhangal-basic-profile",
+      "swasthya-mitra-basic",
     ],
     priority: 3,
   },
@@ -329,7 +329,7 @@ export const symptoms = [
       "thyroid-profile",
     ],
     packages: [
-      "bhangal-master-health-screen",
+      "swasthya-mitra-premium-package",
     ],
     priority: 5,
   },
@@ -349,7 +349,7 @@ export const symptoms = [
       "hemoglobin-test",
     ],
     packages: [
-      "bhangal-basic-profile",
+      "swasthya-mitra-basic",
     ],
     priority: 5,
   },
@@ -363,7 +363,7 @@ export const symptoms = [
       "vitamin-d-b12-combo",
     ],
     packages: [
-      "bhangal-basic-profile",
+      "swasthya-mitra-basic",
     ],
     priority: 4,
   },
@@ -377,7 +377,7 @@ export const symptoms = [
       "vitamin-d-b12-combo",
     ],
     packages: [
-      "bhangal-basic-profile",
+      "swasthya-mitra-basic",
     ],
     priority: 3,
   },
@@ -391,7 +391,7 @@ export const symptoms = [
       "vitamin-d-b12-combo",
     ],
     packages: [
-      "bhangal-basic-profile",
+      "swasthya-mitra-basic",
     ],
     priority: 3,
   },
@@ -407,7 +407,7 @@ export const symptoms = [
       "vitamin-d-b12-combo",
     ],
     packages: [
-      "bhangal-basic-profile",
+      "swasthya-mitra-basic",
     ],
     priority: 3,
   },
@@ -422,7 +422,7 @@ export const symptoms = [
       "vitamin-d-b12-combo",
     ],
     packages: [
-      "bhangal-basic-profile",
+      "swasthya-mitra-basic",
     ],
     priority: 5,
   },
@@ -437,7 +437,7 @@ export const symptoms = [
       "peripheral-blood-film",
     ],
     packages: [
-      "bhangal-basic-profile",
+      "swasthya-mitra-basic",
     ],
     priority: 5,
   },
@@ -456,7 +456,7 @@ export const symptoms = [
     "electrolyte-profile",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -472,7 +472,7 @@ export const symptoms = [
     "thyroid-profile",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -488,7 +488,7 @@ export const symptoms = [
     "lipid-profile",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -504,7 +504,7 @@ export const symptoms = [
     "serum-sodium",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -520,7 +520,7 @@ export const symptoms = [
     "cbc-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -536,7 +536,7 @@ export const symptoms = [
     "troponin-t-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -549,7 +549,7 @@ export const symptoms = [
     "lipid-profile",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 4,
 },
@@ -565,7 +565,7 @@ export const symptoms = [
     "electrolyte-profile",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -581,7 +581,7 @@ export const symptoms = [
     "troponin-t-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -601,7 +601,7 @@ export const symptoms = [
     "gram-stain-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 5,
 },
@@ -615,7 +615,7 @@ export const symptoms = [
     "crp-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 3,
 },
@@ -631,7 +631,7 @@ export const symptoms = [
     "sputum-afb-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -647,7 +647,7 @@ export const symptoms = [
     "electrolyte-profile",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -663,7 +663,7 @@ export const symptoms = [
     "hemoglobin-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -677,7 +677,7 @@ export const symptoms = [
     "crp-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -692,7 +692,7 @@ export const symptoms = [
     "cbc-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -708,7 +708,7 @@ export const symptoms = [
     "mantoux-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -725,7 +725,7 @@ export const symptoms = [
     "mantoux-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -744,7 +744,7 @@ export const symptoms = [
     "esr-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -760,7 +760,7 @@ export const symptoms = [
     "crp-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -774,7 +774,7 @@ export const symptoms = [
     "cbc-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 2,
 },
@@ -788,7 +788,7 @@ export const symptoms = [
     "cbc-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 2,
 },
@@ -802,7 +802,7 @@ export const symptoms = [
     "stool-examination",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 3,
 },
@@ -817,7 +817,7 @@ export const symptoms = [
     "stool-examination",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -832,7 +832,7 @@ export const symptoms = [
     "stool-examination",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -848,7 +848,7 @@ export const symptoms = [
     "crp-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 5,
 },
@@ -862,7 +862,7 @@ export const symptoms = [
     "electrolyte-profile",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 3,
 },
@@ -876,7 +876,7 @@ export const symptoms = [
     "liver-function-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 3,
 },
@@ -889,7 +889,7 @@ export const symptoms = [
     "stool-examination",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 2,
 },
@@ -905,7 +905,7 @@ export const symptoms = [
     "esr-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -920,7 +920,7 @@ export const symptoms = [
     "stool-examination",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -934,7 +934,7 @@ export const symptoms = [
     "crp-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -956,7 +956,7 @@ export const symptoms = [
     "hcv-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -972,7 +972,7 @@ export const symptoms = [
     "liver-function-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -987,7 +987,7 @@ export const symptoms = [
     "liver-function-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1002,7 +1002,7 @@ export const symptoms = [
     "alkaline-phosphatase-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 4,
 },
@@ -1018,7 +1018,7 @@ export const symptoms = [
     "globulin-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1035,7 +1035,7 @@ export const symptoms = [
     "blood-sugar-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1054,7 +1054,7 @@ export const symptoms = [
     "globulin-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1073,7 +1073,7 @@ export const symptoms = [
     "cbc-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 5,
 },
@@ -1089,8 +1089,8 @@ export const symptoms = [
     "serum-creatinine",
   ],
   packages: [
-    "bhangal-basic-profile",
-    "bhangal-master-health-screen",
+    "swasthya-mitra-basic",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1106,7 +1106,7 @@ export const symptoms = [
     "kidney-function-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1122,7 +1122,7 @@ export const symptoms = [
     "blood-urea",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1137,7 +1137,7 @@ export const symptoms = [
     "gram-stain-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -1151,7 +1151,7 @@ export const symptoms = [
     "urine-culture-sensitivity",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -1167,7 +1167,7 @@ export const symptoms = [
     "urine-examination",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1183,7 +1183,7 @@ export const symptoms = [
     "urine-examination",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1199,7 +1199,7 @@ export const symptoms = [
     "electrolyte-profile",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1214,7 +1214,7 @@ export const symptoms = [
     "kidney-function-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -1230,7 +1230,7 @@ export const symptoms = [
     "electrolyte-profile",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1246,7 +1246,7 @@ export const symptoms = [
     "electrolyte-profile",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1262,7 +1262,7 @@ export const symptoms = [
     "urine-examination",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1278,7 +1278,7 @@ export const symptoms = [
     "serum-creatinine",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1295,7 +1295,7 @@ export const symptoms = [
     "crp-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 5,
 },
@@ -1312,7 +1312,7 @@ export const symptoms = [
     "blood-sugar-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1329,7 +1329,7 @@ export const symptoms = [
     "kidney-function-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -1346,7 +1346,7 @@ export const symptoms = [
     "serum-calcium",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1366,7 +1366,7 @@ export const symptoms = [
     "cbc-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1382,7 +1382,7 @@ export const symptoms = [
     "esr-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1398,7 +1398,7 @@ export const symptoms = [
     "esr-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1413,7 +1413,7 @@ export const symptoms = [
     "esr-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1430,7 +1430,7 @@ export const symptoms = [
     "esr-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1445,7 +1445,7 @@ export const symptoms = [
     "cbc-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -1460,7 +1460,7 @@ export const symptoms = [
     "esr-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 3,
 },
@@ -1474,7 +1474,7 @@ export const symptoms = [
     "esr-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 3,
 },
@@ -1490,7 +1490,7 @@ export const symptoms = [
     "serum-calcium",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -1506,7 +1506,7 @@ export const symptoms = [
     "thyroid-profile",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1522,7 +1522,7 @@ export const symptoms = [
     "serum-sodium",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -1538,7 +1538,7 @@ export const symptoms = [
     "vitamin-d-b12-combo",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -1554,7 +1554,7 @@ export const symptoms = [
     "serum-calcium",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1568,7 +1568,7 @@ export const symptoms = [
     "vitamin-d-b12-combo",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1582,7 +1582,7 @@ export const symptoms = [
     "vitamin-d-b12-combo",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 4,
 },
@@ -1597,7 +1597,7 @@ export const symptoms = [
     "esr-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1612,7 +1612,7 @@ export const symptoms = [
     "esr-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
  priority: 4,
 },
@@ -1627,7 +1627,7 @@ export const symptoms = [
     "crp-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 3,
 },
@@ -1642,7 +1642,7 @@ export const symptoms = [
     "ra-factor-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 3,
 },
@@ -1658,7 +1658,7 @@ export const symptoms = [
     "serum-calcium",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 4,
 },
@@ -1678,8 +1678,8 @@ export const symptoms = [
     "vitamin-d-b12-combo",
   ],
   packages: [
-    "bhangal-basic-profile",
-    "bhangal-master-health-screen",
+    "swasthya-mitra-basic",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1695,7 +1695,7 @@ export const symptoms = [
     "peripheral-blood-film",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 5,
 },
@@ -1711,7 +1711,7 @@ export const symptoms = [
     "clotting-time-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -1727,7 +1727,7 @@ export const symptoms = [
     "cbc-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -1743,7 +1743,7 @@ export const symptoms = [
     "cbc-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -1758,7 +1758,7 @@ export const symptoms = [
     "crp-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1774,7 +1774,7 @@ export const symptoms = [
     "cbc-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1789,7 +1789,7 @@ export const symptoms = [
     "glucose-challenge-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1803,7 +1803,7 @@ export const symptoms = [
     "glucose-tolerance-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -1817,7 +1817,7 @@ export const symptoms = [
     "glucose-tolerance-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -1831,7 +1831,7 @@ export const symptoms = [
     "glucose-tolerance-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 4,
 },
@@ -1848,7 +1848,7 @@ export const symptoms = [
     "thyroid-profile",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 5,
 },
@@ -1861,7 +1861,7 @@ export const symptoms = [
     "thyroid-profile",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 5,
 },
@@ -1874,7 +1874,7 @@ export const symptoms = [
     "thyroid-profile",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -1889,7 +1889,7 @@ export const symptoms = [
     "hemoglobin-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -1902,7 +1902,7 @@ export const symptoms = [
     "thyroid-profile",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 3,
 },
@@ -1916,7 +1916,7 @@ export const symptoms = [
     "lipid-profile",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 4,
 },
@@ -1929,7 +1929,7 @@ export const symptoms = [
     "thyroid-profile",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 5,
 },
@@ -1942,7 +1942,7 @@ export const symptoms = [
     "thyroid-profile",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 3,
 },
@@ -1956,7 +1956,7 @@ export const symptoms = [
     "vitamin-d-b12-combo",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 3,
 },
@@ -1970,7 +1970,7 @@ export const symptoms = [
     "vitamin-d-b12-combo",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 3,
 },
@@ -1985,7 +1985,7 @@ export const symptoms = [
     "cbc-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 4,
 },
@@ -2000,7 +2000,7 @@ export const symptoms = [
     "vitamin-d-b12-combo",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 4,
 },
@@ -2018,8 +2018,8 @@ export const symptoms = [
     "thyroid-profile",
   ],
   packages: [
-    "bhangal-basic-profile",
-    "bhangal-master-health-screen",
+    "swasthya-mitra-basic",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -2036,7 +2036,7 @@ export const symptoms = [
     "clotting-time-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -2050,7 +2050,7 @@ export const symptoms = [
     "thyroid-profile",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 5,
 },
@@ -2065,7 +2065,7 @@ export const symptoms = [
     "esr-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -2080,7 +2080,7 @@ export const symptoms = [
     "cbc-test",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -2096,7 +2096,7 @@ export const symptoms = [
     "urine-examination",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -2134,7 +2134,7 @@ export const symptoms = [
     "blood-group-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -2153,7 +2153,7 @@ export const symptoms = [
     "kidney-function-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -2168,7 +2168,7 @@ export const symptoms = [
     "psa-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -2182,7 +2182,7 @@ export const symptoms = [
     "psa-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 4,
 },
@@ -2197,7 +2197,7 @@ export const symptoms = [
     "psa-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 5,
 },
@@ -2219,9 +2219,9 @@ export const symptoms = [
     "lipid-profile",
   ],
   packages: [
-    "bhangal-basic-profile",
-    "bhangal-master-health-screen",
-    "bhangal-advance-full-body-checkup",
+    "swasthya-mitra-basic",
+    "swasthya-mitra-premium-package",
+    "swasthya-mitra-advance",
   ],
   priority: 3,
 },
@@ -2240,7 +2240,7 @@ export const symptoms = [
     "urine-examination",
   ],
   packages: [
-    "bhangal-senior-citizen-profile",
+    "swasthya-mitra-super",
   ],
   priority: 4,
 },
@@ -2256,7 +2256,7 @@ export const symptoms = [
     "urine-examination",
   ],
   packages: [
-    "bhangal-diabetic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 5,
 },
@@ -2269,7 +2269,7 @@ export const symptoms = [
     "thyroid-profile",
   ],
   packages: [
-    "bhangal-basic-profile",
+    "swasthya-mitra-basic",
   ],
   priority: 4,
 },
@@ -2285,7 +2285,7 @@ export const symptoms = [
     "electrolyte-profile",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 4,
 },
@@ -2301,7 +2301,7 @@ export const symptoms = [
     "sgpt-test",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 4,
 },
@@ -2317,7 +2317,7 @@ export const symptoms = [
     "urine-examination",
   ],
   packages: [
-    "bhangal-master-health-screen",
+    "swasthya-mitra-premium-package",
   ],
   priority: 4,
 },

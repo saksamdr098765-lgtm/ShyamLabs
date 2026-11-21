@@ -13,7 +13,7 @@ import { FaWhatsapp } from "react-icons/fa";
 export default function HomeCollection({ location }) {
   const benefits = [
     "Convenient Home Visits",
-    "Trained Phlebotomists",
+    "Doorstep Collection",
     "Sterile Collection",
     "Fast Digital Reports",
     "Affordable Pricing",
@@ -59,7 +59,7 @@ export default function HomeCollection({ location }) {
             </h2>
 
             <p className="mt-3 text-xs leading-5 text-slate-600 sm:text-base sm:leading-7">
-              Skip the hassle of visiting the lab. Our trained phlebotomists collect blood samples safely from your home with strict hygiene standards.
+              Skip the hassle of visiting the lab. Blood samples are collected safely from your home with strict hygiene standards.
             </p>
 
             {/* Benefits */}

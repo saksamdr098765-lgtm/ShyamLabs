@@ -35,8 +35,8 @@ export default function CTA({ cta, slug, testTitle }) {
                 {(cta.highlights || [
                   "Home Sample Collection",
                   "Digital Reports",
-                  "Quality Standards",
-                  "Doctor Support",
+                  "Partner Lab Testing",
+                  "Budget Friendly",
                 ]).map((item) => (
                   <div key={item} className="flex items-center gap-1.5 text-white">
                     <FiCheckCircle className="text-[#78BE43] text-xs shrink-0" />

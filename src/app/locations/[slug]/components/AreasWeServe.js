@@ -77,7 +77,7 @@ export default function AreasWeServe({ location }) {
             </h3>
 
             <p className="mt-2 text-xs leading-5 text-green-100 sm:text-sm">
-              Trained phlebotomists safely collect blood samples from your doorstep across {location.city || "Panchkula"} and surrounding areas.
+              Blood samples are safely collected from your doorstep across {location.city || "Panchkula"} and surrounding areas.
             </p>
 
             <div className="mt-4 flex items-center justify-between gap-4">

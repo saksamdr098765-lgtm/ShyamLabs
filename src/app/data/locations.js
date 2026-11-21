@@ -2292,7 +2292,7 @@ At Shyam Budget Friendly Labs, our goal is to provide accurate diagnostics, affo
       {
         title: "Sample Collection",
         description:
-          "Trained phlebotomists follow appropriate safety and hygiene standards during every home sample collection visit."
+          "Phlebotomy staff follow appropriate safety and hygiene standards during every home sample collection visit."
       },
       {
         title: "Receive Digital Reports",
@@ -2986,7 +2986,7 @@ Shyam Budget Friendly Labs is committed to making reliable diagnostic services e
 
 We offer a comprehensive range of pathology services including Complete Blood Count (CBC), Blood Sugar Tests, HbA1c Diabetes Monitoring, Thyroid Profile (T3, T4 & TSH), Lipid Profile, Liver Function Test (LFT), Kidney Function Test (KFT), Vitamin D Test, Vitamin B12 Test, Urine Routine Examination, Dengue Test, Malaria Test, Typhoid Test, Pregnancy Tests, Allergy Testing, Infection Screening, and comprehensive Full Body Health Checkup Packages. Every investigation is performed following strict quality control procedures to ensure dependable and clinically accurate results.
 
-For many patients, visiting a laboratory can be challenging because of busy work schedules, advanced age, illness, or transportation issues. To make healthcare more convenient, Shyam Budget Friendly Labs offers doorstep blood sample collection throughout Kalka and surrounding areas. Our trained phlebotomists visit your home at a scheduled time, collect samples using sterile equipment, follow strict hygiene standards, and safely transport specimens under controlled temperature conditions to our partner laboratory for analysis. This service is especially helpful for senior citizens, children, pregnant women, and patients recovering from illness who prefer testing from the comfort of their homes.
+For many patients, visiting a laboratory can be challenging because of busy work schedules, advanced age, illness, or transportation issues. To make healthcare more convenient, Shyam Budget Friendly Labs offers doorstep blood sample collection throughout Kalka and surrounding areas. Our phlebotomy staff visit your home at a scheduled time, collect samples using sterile equipment, follow strict hygiene standards, and safely transport specimens under controlled temperature conditions to our partner laboratory for analysis. This service is especially helpful for senior citizens, children, pregnant women, and patients recovering from illness who prefer testing from the comfort of their homes.
 
 Preventive healthcare is becoming increasingly important because lifestyle-related diseases often develop silently. Conditions like diabetes, hypertension, thyroid disorders, high cholesterol, fatty liver disease, and vitamin deficiencies may not show noticeable symptoms during their early stages. Regular blood testing helps identify these conditions before they become serious, enabling doctors to recommend lifestyle changes or medical treatment at the right time. Annual health screening is one of the simplest ways to maintain long-term wellness for individuals of all age groups.
 
@@ -3062,7 +3062,7 @@ By combining experienced healthcare professionals, modern laboratory practices, 
       {
         title: "Sample Collection",
         description:
-          "Our trained phlebotomists collect your sample safely using sterile equipment and strict hygiene protocols."
+          "Our phlebotomy staff collect your sample safely using sterile equipment and strict hygiene protocols."
       },
       {
         title: "Receive Digital Reports",
@@ -3161,7 +3161,7 @@ By combining experienced healthcare professionals, modern laboratory practices, 
       title: "Convenient Home Sample Collection Across Kalka",
       content: [
         "Visiting a diagnostic laboratory is not always convenient, especially for senior citizens, working professionals, pregnant women, young children, and patients recovering from illness. Our doorstep blood sample collection service allows patients to undergo testing from the comfort of their homes without compromising quality or safety.",
-        "Our trained phlebotomists arrive at your preferred location with sterile equipment, follow strict hygiene protocols, and safely transport every sample to our partner laboratory under controlled temperature conditions. Patients can schedule appointments at a convenient time and receive digital pathology reports through WhatsApp, email, or secure online access, making healthcare more accessible than ever."
+        "Our phlebotomy staff arrive at your preferred location with sterile equipment, follow strict hygiene protocols, and safely transport every sample to our partner laboratory under controlled temperature conditions. Patients can schedule appointments at a convenient time and receive digital pathology reports through WhatsApp, email, or secure online access, making healthcare more accessible than ever."
       ]
     },
 
@@ -3416,7 +3416,7 @@ By combining experienced healthcare professionals, modern laboratory practices, 
 
       "As New Chandigarh continues to grow, preventive healthcare has become increasingly important for residents. Routine pathology investigations help detect diabetes, thyroid disorders, anemia, vitamin deficiencies, kidney disease, liver disorders, infections, and heart-related risk factors before symptoms become severe.",
 
-      "Shyam Budget Friendly Labs proudly provides reliable pathology services throughout New Chandigarh (Mullanpur) with affordable blood tests, professional home sample collection, accurate laboratory analysis, and fast digital reports. Our trained phlebotomists collect samples from your home while maintaining strict hygiene and safety standards, ensuring a comfortable testing experience.",
+      "Shyam Budget Friendly Labs proudly provides reliable pathology services throughout New Chandigarh (Mullanpur) with affordable blood tests, professional home sample collection, accurate laboratory analysis, and fast digital reports. Our phlebotomy staff collect samples from your home while maintaining strict hygiene and safety standards, ensuring a comfortable testing experience.",
 
       "Whether you require routine blood investigations, preventive health packages, chronic disease monitoring, or doctor-prescribed laboratory tests, we are committed to delivering dependable diagnostic services with transparent pricing, modern laboratory standards, and patient-focused care.",
 
@@ -3428,7 +3428,7 @@ By combining experienced healthcare professionals, modern laboratory practices, 
 
       "We offer a comprehensive range of pathology services including Complete Blood Count (CBC), Blood Sugar Test, HbA1c Diabetes Test, Thyroid Profile (T3, T4 & TSH), Lipid Profile, Kidney Function Test (KFT), Liver Function Test (LFT), Vitamin D Test, Vitamin B12 Test, Urine Routine Examination, Dengue Test, Typhoid Test, Malaria Test, Pregnancy Tests, Infection Screening, Allergy Testing, and comprehensive Full Body Health Checkup Packages. Every investigation follows strict quality control standards to provide reliable reports that healthcare professionals can confidently use for diagnosis and treatment.",
 
-      "Many residents prefer home sample collection because it saves travel time and offers greater convenience. Our trained phlebotomists visit your home at the scheduled time, collect blood samples using sterile equipment, maintain proper hygiene protocols, and safely transport specimens under controlled temperature conditions to our partner laboratory for analysis. This service is especially beneficial for senior citizens, children, pregnant women, busy professionals, and patients recovering from illness.",
+      "Many residents prefer home sample collection because it saves travel time and offers greater convenience. Our phlebotomy staff visit your home at the scheduled time, collect blood samples using sterile equipment, maintain proper hygiene protocols, and safely transport specimens under controlled temperature conditions to our partner laboratory for analysis. This service is especially beneficial for senior citizens, children, pregnant women, busy professionals, and patients recovering from illness.",
 
       "Lifestyle-related diseases such as diabetes, hypertension, thyroid disorders, high cholesterol, fatty liver disease, and vitamin deficiencies often develop silently without noticeable symptoms. Routine blood investigations play a crucial role in identifying these conditions at an early stage, allowing doctors to recommend lifestyle changes or medical treatment before complications arise. Annual health screening is therefore recommended for individuals of all age groups.",
 
@@ -3508,7 +3508,7 @@ By combining experienced healthcare professionals, modern laboratory practices, 
       {
         title: "Sample Collection",
         description:
-          "Our trained phlebotomists collect your sample safely using sterile equipment and strict hygiene protocols."
+          "Our phlebotomy staff collect your sample safely using sterile equipment and strict hygiene protocols."
       },
       {
         title: "Receive Digital Reports",
@@ -3612,7 +3612,7 @@ By combining experienced healthcare professionals, modern laboratory practices, 
 
 Shyam Budget Friendly Labs is based at Booth No. 199, Sector 21, Panchkula, Haryana, and provides convenient diagnostic testing and home sample collection services for Chandigarh and nearby Tricity areas, subject to service availability.`,
 
-      `For people living or working in Chandigarh, home sample collection can make routine blood testing more convenient. Instead of travelling to a diagnostic centre, you can schedule a collection at a suitable time and have your sample collected by a trained phlebotomist.
+      `For people living or working in Chandigarh, home sample collection can make routine blood testing more convenient. Instead of travelling to a diagnostic centre, you can schedule a collection at a suitable time and have your sample collected by a phlebotomist.
 
 CBC testing can help assess parameters such as hemoglobin, red blood cells, white blood cells, platelets, and hematocrit. The results can provide useful information for doctors when evaluating conditions such as anemia, infection, and other blood-related concerns.`,
 
@@ -3673,7 +3673,7 @@ CBC testing can help assess parameters such as hemoglobin, red blood cells, whit
         title: "Sample Collection",
 
         description:
-          "A trained phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
+          "A phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
       },
       {
         title: "Receive Digital Report",
@@ -3726,7 +3726,7 @@ CBC testing can help assess parameters such as hemoglobin, red blood cells, whit
 
       content: [
         "Our home sample collection service lets you schedule a CBC test from home without waiting at a diagnostic centre.",
-        "Trained phlebotomists follow appropriate safety and hygiene procedures during every collection visit.",
+        "Phlebotomy staff follow appropriate safety and hygiene procedures during every collection visit.",
       ],
     },
 
@@ -3904,7 +3904,7 @@ CBC testing can help assess parameters such as hemoglobin, red blood cells, whit
 
 Shyam Budget Friendly Labs is based at Booth No. 199, Sector 21, Panchkula, Haryana, and provides convenient diagnostic testing and home sample collection services for Chandigarh and nearby Tricity areas, subject to service availability.`,
 
-      `For people living or working in Chandigarh, home sample collection makes routine thyroid testing more convenient — schedule a collection at a suitable time and have your sample collected by a trained phlebotomist instead of visiting a diagnostic centre.
+      `For people living or working in Chandigarh, home sample collection makes routine thyroid testing more convenient — schedule a collection at a suitable time and have your sample collected by a phlebotomist instead of visiting a diagnostic centre.
 
 Thyroid testing evaluates TSH, T3, and T4 levels, giving doctors useful information when assessing symptoms like fatigue, weight changes, hair loss, and mood or menstrual irregularities.`,
 
@@ -3961,7 +3961,7 @@ Thyroid testing evaluates TSH, T3, and T4 levels, giving doctors useful informat
       {
         title: "Sample Collection",
         description:
-          "A trained phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
+          "A phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
       },
       {
         title: "Receive Digital Report",
@@ -4010,7 +4010,7 @@ Thyroid testing evaluates TSH, T3, and T4 levels, giving doctors useful informat
       title: "Doorstep Blood Collection in Chandigarh",
       content: [
         "Our home sample collection service lets you schedule a thyroid test from home without waiting at a diagnostic centre.",
-        "Trained phlebotomists follow appropriate safety and hygiene procedures during every collection visit.",
+        "Phlebotomy staff follow appropriate safety and hygiene procedures during every collection visit.",
       ],
     },
     {
@@ -4145,7 +4145,7 @@ Thyroid testing evaluates TSH, T3, and T4 levels, giving doctors useful informat
  
 Shyam Budget Friendly Labs is based at Booth No. 199, Sector 21, Panchkula, Haryana, and provides convenient diagnostic testing and home sample collection services for Chandigarh and nearby Tricity areas, subject to service availability.`,
  
-      `For people living or working in Chandigarh, home sample collection makes routine cholesterol testing more convenient — schedule a collection at a suitable time and have your sample collected by a trained phlebotomist instead of visiting a diagnostic centre.
+      `For people living or working in Chandigarh, home sample collection makes routine cholesterol testing more convenient — schedule a collection at a suitable time and have your sample collected by a phlebotomist instead of visiting a diagnostic centre.
  
 Lipid profile testing evaluates Total Cholesterol, LDL, HDL, Triglycerides, and VLDL, giving doctors useful information when assessing cardiovascular risk, especially for people with diabetes, high blood pressure, or a family history of heart disease.`,
  
@@ -4202,7 +4202,7 @@ Lipid profile testing evaluates Total Cholesterol, LDL, HDL, Triglycerides, and 
       {
         title: "Sample Collection",
         description:
-          "A trained phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
+          "A phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
       },
       {
         title: "Receive Digital Report",
@@ -4251,7 +4251,7 @@ Lipid profile testing evaluates Total Cholesterol, LDL, HDL, Triglycerides, and 
       title: "Doorstep Blood Collection in Chandigarh",
       content: [
         "Our home sample collection service lets you schedule a lipid profile test from home without waiting at a diagnostic centre.",
-        "Trained phlebotomists follow appropriate safety and hygiene procedures during every collection visit, including guidance on fasting timing.",
+        "Phlebotomy staff follow appropriate safety and hygiene procedures during every collection visit, including guidance on fasting timing.",
       ],
     },
     {
@@ -4387,7 +4387,7 @@ Lipid profile testing evaluates Total Cholesterol, LDL, HDL, Triglycerides, and 
 
 Shyam Budget Friendly Labs is based at Booth No. 199, Sector 21, Panchkula, Haryana, and provides convenient diagnostic testing and home sample collection services for Chandigarh and nearby Tricity areas, subject to service availability.`,
 
-      `For people living or working in Chandigarh, home sample collection makes routine liver testing more convenient — schedule a collection at a suitable time and have your sample collected by a trained phlebotomist instead of visiting a diagnostic centre.
+      `For people living or working in Chandigarh, home sample collection makes routine liver testing more convenient — schedule a collection at a suitable time and have your sample collected by a phlebotomist instead of visiting a diagnostic centre.
 
 A liver function test evaluates enzymes such as SGOT and SGPT, along with ALP, bilirubin, and proteins like albumin, giving doctors useful information when assessing liver health, medication effects, and alcohol or fatty-liver concerns.`,
 
@@ -4444,7 +4444,7 @@ A liver function test evaluates enzymes such as SGOT and SGPT, along with ALP, b
       {
         title: "Sample Collection",
         description:
-          "A trained phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
+          "A phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
       },
       {
         title: "Receive Digital Report",
@@ -4493,7 +4493,7 @@ A liver function test evaluates enzymes such as SGOT and SGPT, along with ALP, b
       title: "Doorstep Blood Collection in Chandigarh",
       content: [
         "Our home sample collection service lets you schedule a liver function test from home without waiting at a diagnostic centre.",
-        "Trained phlebotomists follow appropriate safety and hygiene procedures during every collection visit.",
+        "Phlebotomy staff follow appropriate safety and hygiene procedures during every collection visit.",
       ],
     },
     {
@@ -4628,7 +4628,7 @@ A liver function test evaluates enzymes such as SGOT and SGPT, along with ALP, b
 
 Shyam Budget Friendly Labs is based at Booth No. 199, Sector 21, Panchkula, Haryana, and provides convenient diagnostic testing and home sample collection services for Chandigarh and nearby Tricity areas, subject to service availability.`,
 
-      `Low vitamin D is common even in sunny regions, particularly among people who work indoors, cover most of their skin outdoors, or follow a mostly vegetarian diet. Home sample collection makes testing more convenient — schedule a collection at a suitable time, with no fasting needed, and have your sample collected by a trained phlebotomist instead of visiting a diagnostic centre.
+      `Low vitamin D is common even in sunny regions, particularly among people who work indoors, cover most of their skin outdoors, or follow a mostly vegetarian diet. Home sample collection makes testing more convenient — schedule a collection at a suitable time, with no fasting needed, and have your sample collected by a phlebotomist instead of visiting a diagnostic centre.
 
 The test measures 25-hydroxy vitamin D, giving doctors a clear picture of whether your level is deficient, insufficient, or sufficient before they advise a supplement dose.`,
 
@@ -4685,7 +4685,7 @@ The test measures 25-hydroxy vitamin D, giving doctors a clear picture of whethe
       {
         title: "Sample Collection",
         description:
-          "A trained phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
+          "A phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
       },
       {
         title: "Receive Digital Report",
@@ -4734,7 +4734,7 @@ The test measures 25-hydroxy vitamin D, giving doctors a clear picture of whethe
       title: "Doorstep Blood Collection in Chandigarh",
       content: [
         "Our home sample collection service lets you schedule a vitamin D test from home without waiting at a diagnostic centre.",
-        "Trained phlebotomists follow appropriate safety and hygiene procedures during every collection visit.",
+        "Phlebotomy staff follow appropriate safety and hygiene procedures during every collection visit.",
       ],
     },
     {
@@ -4869,7 +4869,7 @@ The test measures 25-hydroxy vitamin D, giving doctors a clear picture of whethe
 
 Shyam Budget Friendly Labs is based at Booth No. 199, Sector 21, Panchkula, Haryana, and provides convenient diagnostic testing and home sample collection services for Chandigarh and nearby Tricity areas, subject to service availability.`,
 
-      `For people living or working in Chandigarh, home sample collection makes testing easier when you are unwell — schedule a collection at a suitable time and have your sample collected by a trained phlebotomist instead of travelling to a diagnostic centre with a fever.
+      `For people living or working in Chandigarh, home sample collection makes testing easier when you are unwell — schedule a collection at a suitable time and have your sample collected by a phlebotomist instead of travelling to a diagnostic centre with a fever.
 
 The dengue test looks for NS1 antigen, IgM, and IgG, which together show whether a fever is due to a current, recent, or past dengue infection. Doctors often add a CBC and platelet count to monitor the illness.`,
 
@@ -4924,7 +4924,7 @@ The dengue test looks for NS1 antigen, IgM, and IgG, which together show whether
       {
         title: "Sample Collection",
         description:
-          "A trained phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
+          "A phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
       },
       {
         title: "Receive Digital Report",
@@ -4973,7 +4973,7 @@ The dengue test looks for NS1 antigen, IgM, and IgG, which together show whether
       title: "Doorstep Blood Collection in Chandigarh",
       content: [
         "Our home sample collection service lets you schedule a dengue test from home without travelling to a diagnostic centre while you have a fever.",
-        "Trained phlebotomists follow appropriate safety and hygiene procedures during every collection visit.",
+        "Phlebotomy staff follow appropriate safety and hygiene procedures during every collection visit.",
       ],
     },
     {
@@ -5108,7 +5108,7 @@ The dengue test looks for NS1 antigen, IgM, and IgG, which together show whether
 
 Shyam Budget Friendly Labs is based at Booth No. 199, Sector 21, Panchkula, Haryana, and provides convenient diagnostic testing and home sample collection services for Chandigarh and nearby Tricity areas, subject to service availability.`,
 
-      `For people living or working in Chandigarh, home sample collection makes testing easier when you are unwell — schedule a collection at a suitable time and have your sample collected by a trained phlebotomist instead of travelling to a diagnostic centre with a fever.
+      `For people living or working in Chandigarh, home sample collection makes testing easier when you are unwell — schedule a collection at a suitable time and have your sample collected by a phlebotomist instead of travelling to a diagnostic centre with a fever.
 
 We offer both the Widal test and the Typhidot IgM and IgG test. Typhidot can turn positive earlier in the illness, while Widal is more useful after the first week, so your doctor can choose the right one based on how many days of fever you have had.`,
 
@@ -5163,7 +5163,7 @@ We offer both the Widal test and the Typhidot IgM and IgG test. Typhidot can tur
       {
         title: "Sample Collection",
         description:
-          "A trained phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
+          "A phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
       },
       {
         title: "Receive Digital Report",
@@ -5212,7 +5212,7 @@ We offer both the Widal test and the Typhidot IgM and IgG test. Typhidot can tur
       title: "Doorstep Blood Collection in Chandigarh",
       content: [
         "Our home sample collection service lets you schedule a typhoid test from home without travelling to a diagnostic centre while you have a fever.",
-        "Trained phlebotomists follow appropriate safety and hygiene procedures during every collection visit.",
+        "Phlebotomy staff follow appropriate safety and hygiene procedures during every collection visit.",
       ],
     },
     {
@@ -5345,7 +5345,7 @@ We offer both the Widal test and the Typhidot IgM and IgG test. Typhidot can tur
 
 Shyam Budget Friendly Labs is based at Booth No. 199, Sector 21, Panchkula, Haryana, and provides convenient diagnostic testing and home sample collection services for Chandigarh and nearby Tricity areas, subject to service availability.`,
 
-      `For people living or working in Chandigarh, home sample collection makes regular diabetes monitoring easier — and because HbA1c needs no fasting, you can schedule a collection at any time that suits you, with a trained phlebotomist visiting instead of you travelling to a diagnostic centre.
+      `For people living or working in Chandigarh, home sample collection makes regular diabetes monitoring easier — and because HbA1c needs no fasting, you can schedule a collection at any time that suits you, with a phlebotomist visiting instead of you travelling to a diagnostic centre.
 
 The test shows your average blood sugar over the past 2-3 months, giving doctors a reliable picture of whether your diabetes treatment is working or whether prediabetes is progressing.`,
 
@@ -5402,7 +5402,7 @@ The test shows your average blood sugar over the past 2-3 months, giving doctors
       {
         title: "Sample Collection",
         description:
-          "A trained phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
+          "A phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
       },
       {
         title: "Receive Digital Report",
@@ -5451,7 +5451,7 @@ The test shows your average blood sugar over the past 2-3 months, giving doctors
       title: "Doorstep Blood Collection in Chandigarh",
       content: [
         "Our home sample collection service lets you schedule an HbA1c test from home without waiting at a diagnostic centre.",
-        "Trained phlebotomists follow appropriate safety and hygiene procedures during every collection visit.",
+        "Phlebotomy staff follow appropriate safety and hygiene procedures during every collection visit.",
       ],
     },
     {
@@ -5585,7 +5585,7 @@ The test shows your average blood sugar over the past 2-3 months, giving doctors
 
 Shyam Budget Friendly Labs is based at Booth No. 199, Sector 21, Panchkula, Haryana, and provides convenient diagnostic testing and home sample collection services for Chandigarh and nearby Tricity areas, subject to service availability.`,
 
-      `Low B12 is common in a region with many vegetarian households, because B12 comes only from animal foods and fortified foods. Home sample collection makes testing easier — schedule a collection at a suitable time and have your sample collected by a trained phlebotomist instead of visiting a diagnostic centre.
+      `Low B12 is common in a region with many vegetarian households, because B12 comes only from animal foods and fortified foods. Home sample collection makes testing easier — schedule a collection at a suitable time and have your sample collected by a phlebotomist instead of visiting a diagnostic centre.
 
 The test measures serum vitamin B12, helping doctors decide whether you are deficient, borderline, or normal before advising tablets or injections. It is often booked together with vitamin D, which has overlapping symptoms.`,
 
@@ -5642,7 +5642,7 @@ The test measures serum vitamin B12, helping doctors decide whether you are defi
       {
         title: "Sample Collection",
         description:
-          "A trained phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
+          "A phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
       },
       {
         title: "Receive Digital Report",
@@ -5691,7 +5691,7 @@ The test measures serum vitamin B12, helping doctors decide whether you are defi
       title: "Doorstep Blood Collection in Chandigarh",
       content: [
         "Our home sample collection service lets you schedule a vitamin B12 test from home without waiting at a diagnostic centre.",
-        "Trained phlebotomists follow appropriate safety and hygiene procedures during every collection visit.",
+        "Phlebotomy staff follow appropriate safety and hygiene procedures during every collection visit.",
       ],
     },
     {
@@ -5829,7 +5829,7 @@ The test measures serum vitamin B12, helping doctors decide whether you are defi
 
 Shyam Budget Friendly Labs is based at Booth No. 199, Sector 21, Panchkula, Haryana, and provides convenient diagnostic testing and home sample collection services for Chandigarh and nearby Tricity areas, subject to service availability.`,
 
-      `For people living or working in Chandigarh, home sample collection makes regular kidney monitoring more convenient — schedule a collection at a suitable time and have your sample collected by a trained phlebotomist instead of visiting a diagnostic centre.
+      `For people living or working in Chandigarh, home sample collection makes regular kidney monitoring more convenient — schedule a collection at a suitable time and have your sample collected by a phlebotomist instead of visiting a diagnostic centre.
 
 The KFT evaluates creatinine, urea, uric acid, eGFR, and electrolytes, giving doctors useful information when assessing kidney health, medication safety, and the effects of diabetes or high blood pressure on the kidneys.`,
 
@@ -5886,7 +5886,7 @@ The KFT evaluates creatinine, urea, uric acid, eGFR, and electrolytes, giving do
       {
         title: "Sample Collection",
         description:
-          "A trained phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
+          "A phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
       },
       {
         title: "Receive Digital Report",
@@ -5935,7 +5935,7 @@ The KFT evaluates creatinine, urea, uric acid, eGFR, and electrolytes, giving do
       title: "Doorstep Blood Collection in Chandigarh",
       content: [
         "Our home sample collection service lets you schedule a kidney function test from home without waiting at a diagnostic centre.",
-        "Trained phlebotomists follow appropriate safety and hygiene procedures during every collection visit.",
+        "Phlebotomy staff follow appropriate safety and hygiene procedures during every collection visit.",
       ],
     },
     {
@@ -6074,7 +6074,7 @@ The KFT evaluates creatinine, urea, uric acid, eGFR, and electrolytes, giving do
 
 Shyam Budget Friendly Labs is based at Booth No. 199, Sector 21, Panchkula, Haryana, and provides convenient diagnostic testing and home sample collection services for Chandigarh and nearby Tricity areas, subject to service availability.`,
 
-      `For people living or working in Chandigarh, home sample collection makes testing easier when you are unwell — schedule a collection at a suitable time and have your sample collected by a trained phlebotomist instead of travelling to a diagnostic centre with a fever.
+      `For people living or working in Chandigarh, home sample collection makes testing easier when you are unwell — schedule a collection at a suitable time and have your sample collected by a phlebotomist instead of travelling to a diagnostic centre with a fever.
 
 The malaria antigen (MP) test checks for Plasmodium vivax and falciparum antigens and gives a quick positive or negative answer. Doctors often add a CBC and platelet count, and may combine it with dengue and typhoid tests when the cause of fever is unclear.`,
 
@@ -6129,7 +6129,7 @@ The malaria antigen (MP) test checks for Plasmodium vivax and falciparum antigen
       {
         title: "Sample Collection",
         description:
-          "A trained phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
+          "A phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
       },
       {
         title: "Receive Digital Report",
@@ -6178,7 +6178,7 @@ The malaria antigen (MP) test checks for Plasmodium vivax and falciparum antigen
       title: "Doorstep Blood Collection in Chandigarh",
       content: [
         "Our home sample collection service lets you schedule a malaria test from home without travelling to a diagnostic centre while you have a fever.",
-        "Trained phlebotomists follow appropriate safety and hygiene procedures during every collection visit.",
+        "Phlebotomy staff follow appropriate safety and hygiene procedures during every collection visit.",
       ],
     },
     {
@@ -6316,7 +6316,7 @@ The malaria antigen (MP) test checks for Plasmodium vivax and falciparum antigen
 
 Shyam Budget Friendly Labs is based at Booth No. 199, Sector 21, Panchkula, Haryana, and provides convenient diagnostic testing and home sample collection services for Chandigarh and nearby Tricity areas, subject to service availability.`,
 
-      `For people living or working in Chandigarh, home sample collection makes regular sugar checks more convenient — schedule an early-morning slot for fasting sugar, or a visit 2 hours after your meal for the post-meal test, and have your sample collected by a trained phlebotomist instead of visiting a diagnostic centre.
+      `For people living or working in Chandigarh, home sample collection makes regular sugar checks more convenient — schedule an early-morning slot for fasting sugar, or a visit 2 hours after your meal for the post-meal test, and have your sample collected by a phlebotomist instead of visiting a diagnostic centre.
 
 We offer fasting, post-prandial, and random blood sugar tests, and many people add an HbA1c to see their 2-3 month average alongside the single-moment sugar reading.`,
 
@@ -6373,7 +6373,7 @@ We offer fasting, post-prandial, and random blood sugar tests, and many people a
       {
         title: "Sample Collection",
         description:
-          "A trained phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
+          "A phlebotomist follows appropriate safety and hygiene procedures during the collection visit.",
       },
       {
         title: "Receive Digital Report",
@@ -6422,7 +6422,7 @@ We offer fasting, post-prandial, and random blood sugar tests, and many people a
       title: "Doorstep Blood Collection in Chandigarh",
       content: [
         "Our home sample collection service lets you schedule a blood sugar test from home without waiting at a diagnostic centre.",
-        "Trained phlebotomists follow appropriate safety and hygiene procedures during every collection visit.",
+        "Phlebotomy staff follow appropriate safety and hygiene procedures during every collection visit.",
       ],
     },
     {

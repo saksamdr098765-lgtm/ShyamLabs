@@ -120,10 +120,10 @@ export default function Testimonials() {
                 <FaShieldAlt size={22} />
               </div>
               <h3 className="mt-4 text-lg font-bold text-slate-900">
-                Trained Phlebotomists
+                Doorstep Sample Collection
               </h3>
               <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Experienced phlebotomy staff ensure gentle, hygienic doorstep blood and sample collection using sterile, single-use vacuum collection tubes.
+                Hygienic sample collection arranged at your doorstep in Panchkula at your preferred time slot.
               </p>
             </motion.div>
 
@@ -138,10 +138,10 @@ export default function Testimonials() {
                 <FaClock size={22} />
               </div>
               <h3 className="mt-4 text-lg font-bold text-slate-900">
-                Timely Digital Reports
+                Digital Reports
               </h3>
               <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Standard reporting typically within 24 hours depending on the investigation, delivered conveniently via WhatsApp and Email.
+                Standard reporting typically within 24 hours depending on the test, delivered directly via WhatsApp and Email.
               </p>
             </motion.div>
 
@@ -159,7 +159,7 @@ export default function Testimonials() {
                 Budget-Friendly Pricing
               </h3>
               <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Affordable diagnostic rates without hidden convenience fees or doorstep surcharges across Panchkula and surrounding Tricity areas.
+                Affordable diagnostic rates for individual blood tests and health checkup packages.
               </p>
             </motion.div>
           </div>
@@ -167,10 +167,10 @@ export default function Testimonials() {
           {/* Bottom Trust Strip */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-10">
             {[
-              "Trained Phlebotomists",
-              "Partner Lab Quality",
+              "Home Collection",
+              "Partner Lab Testing",
               "Digital Reports",
-              "Doorstep Collection",
+              "Panchkula Centre",
             ].map((item) => (
               <div
                 key={item}

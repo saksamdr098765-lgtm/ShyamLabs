@@ -109,7 +109,7 @@ export default function CTA() {
               <span>
                 {SITE_CONFIG.trustFlags?.nablStatus
                   ? "NABL Standard Quality"
-                  : "Certified Testing Standards"}
+                  : "Partner Lab Processing"}
               </span>
             </div>
           </div>

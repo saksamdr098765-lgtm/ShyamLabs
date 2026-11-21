@@ -6,7 +6,7 @@ export const services = [
     shortDescription:
       "Convenient home blood sample collection by trained professionals with safe handling, accurate laboratory testing, and timely report delivery.",
     description:
-      "Book reliable home sample collection from Shyam Budget Friendly Labs. Our trained phlebotomists collect blood samples from your home using strict hygiene protocols, ensuring safe collection, accurate laboratory analysis, and timely report delivery.",
+      "Book reliable home sample collection from Shyam Budget Friendly Labs. Blood samples are collected from your home using strict hygiene protocols, ensuring safe collection, accurate laboratory analysis, and timely report delivery.",
     category: "Diagnostic Services",
     coverImage: "/services/home-sample-collection-cover.webp",
     featured: true,
@@ -26,7 +26,7 @@ export const services = [
     overview: {
       heading: "What is Home Sample Collection?",
       paragraphs: [
-        "Home Sample Collection is a convenient diagnostic service that allows patients to have blood or other laboratory samples collected from the comfort of their home. Instead of visiting the laboratory, a trained phlebotomist visits your location at the scheduled time, follows strict hygiene protocols, and safely transports the collected sample for testing.",
+        "Home Sample Collection is a convenient diagnostic service that allows patients to have blood or other laboratory samples collected from the comfort of their home. Instead of visiting the laboratory, a phlebotomist visits your location at the scheduled time, follows strict hygiene protocols, and safely transports the collected sample for testing.",
         "This service is particularly beneficial for senior citizens, busy professionals, pregnant women, children, and individuals recovering from illness or surgery.",
       ],
       benefits: [

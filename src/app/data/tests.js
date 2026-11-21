@@ -757,7 +757,7 @@ export const tests = [
       {
         title: "Standardised Testing Process",
         description:
-          "Your B12 sample is analysed on calibrated equipment following standard laboratory protocols.",
+          "Your B12 sample is processed at a partner laboratory following standard laboratory procedures.",
       },
       {
         title: "Fast Digital Reports",
@@ -1054,7 +1054,7 @@ export const tests = [
       {
         title: "Standardised Testing Process",
         description:
-          "Your thyroid sample is analysed on calibrated equipment following standard laboratory protocols.",
+          "Your thyroid sample is processed at a partner laboratory following standard laboratory procedures.",
       },
       {
         title: "Fast Digital Reports",
@@ -1353,7 +1353,7 @@ export const tests = [
       {
         title: "Standardised Testing Process",
         description:
-          "Your CBC sample is analysed on calibrated equipment following standard laboratory protocols.",
+          "Your CBC sample is processed at a partner laboratory following standard laboratory procedures.",
       },
       {
         title: "Fast Digital Reports",
@@ -1747,7 +1747,7 @@ export const tests = [
       {
         title: "Standardised Testing Process",
         description:
-          "Your sugar sample is analysed on calibrated equipment following standard laboratory protocols.",
+          "Your sugar sample is processed at a partner laboratory following standard laboratory procedures.",
       },
       {
         title: "Fast Digital Reports",
@@ -2049,7 +2049,7 @@ export const tests = [
       {
         title: "Standardised Testing Process",
         description:
-          "Your KFT sample is analysed on calibrated equipment following standard laboratory protocols.",
+          "Your KFT sample is processed at a partner laboratory following standard laboratory procedures.",
       },
       {
         title: "Fast Digital Reports",
@@ -2470,7 +2470,7 @@ export const tests = [
       {
         title: "Standardised Testing Process",
         description:
-          "Your lipid sample is analysed on calibrated equipment following standard laboratory protocols.",
+          "Your lipid sample is processed at a partner laboratory following standard laboratory procedures.",
       },
       {
         title: "Fast Digital Reports",
@@ -2863,7 +2863,7 @@ export const tests = [
       {
         title: "Standardised Testing Process",
         description:
-          "Your LFT sample is analysed on calibrated equipment following standard laboratory protocols.",
+          "Your LFT sample is processed at a partner laboratory following standard laboratory procedures.",
       },
       {
         title: "Fast Digital Reports",
@@ -4002,7 +4002,7 @@ export const tests = [
       {
         title: "Standardised Testing Process",
         description:
-          "Your HbA1c sample is analysed on calibrated equipment following standard laboratory protocols.",
+          "Your HbA1c sample is processed at a partner laboratory following standard laboratory procedures.",
       },
       {
         title: "Fast Digital Reports",

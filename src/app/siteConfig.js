@@ -7,16 +7,23 @@ export const SITE_CONFIG = {
   legalName: "Shyam Budget Friendly Labs",
   tagline: "Quality Healthcare, Budget Friendly Prices",
   description:
-    "Book blood tests, full body checkups, and diagnostic packages with Shyam Budget Friendly Labs in Panchkula. High quality standards, affordable rates, and reliable reports.",
+    "Book blood tests, full body checkups, and diagnostic packages with Shyam Labs in Panchkula and Chandigarh. Home sample collection and fast digital reports on WhatsApp.",
   url: "https://www.shyambudgetfriendlylabs.com",
   domain: "www.shyambudgetfriendlylabs.com",
   logo: "/logo.png",
-  ogImage: "/og-image.png",
+  ogImage: "/og-default.jpg",
   favicon: "/favicon.ico",
   hours: "08:00-20:00",
   phone: "+919914899300",
   whatsapp: "+919914899300",
   email: "Shyambudgetfriendlylabs@gmail.com",
+
+  // Service Area Configuration (default only Panchkula confirmed)
+  confirmedServiceAreas: ["Panchkula"],
+  sublineServiceAreas: "Serving Panchkula, Chandigarh, Mohali and Zirakpur",
+
+  // Fee Policy (null until client confirms no-surcharge policy)
+  feePolicyText: null,
 
   address: {
     line1: "Booth No. 199, Sector 21",
@@ -45,18 +52,24 @@ export const SITE_CONFIG = {
     packageNameRightsConfirmed: false,
     testimonialsVerified: false,
     googleReviewsUrl: null, // Set to Google Maps review link once verified
+    trainedPhlebotomistsClaim: false,
+    equipmentClaim: null,
+    qualityControlClaim: null,
   },
 
-  // Safe fallback copy
+  // Safe factual fallback copy
   safeCopy: {
     labDescription:
-      "Sample collection by trained phlebotomists. Tests are processed at a partner laboratory (details on request).",
+      "Home sample collection for diagnostic tests. Tests are processed at a partner laboratory.",
     nablBadgeText: "Partner Lab Processing",
     facilityNotice:
-      "Diagnostic collection centre based in Sector 21, Panchkula. Tests are processed at a partner laboratory.",
+      "Diagnostic collection centre based at Booth 199, Sector 21, Panchkula. Tests are processed at a partner laboratory.",
     reportDisclaimer:
       "Diagnostic test results are for screening purposes. Please consult your physician for clinical diagnosis and treatment guidance.",
     reportTime: "Reports typically within 24 hours, depending on the test",
+    doorstepCoverageText: "Home sample collection available in Panchkula.",
+    generalPrepNote:
+      "Follow instructions given at booking and on your lab slip; fasting requirements vary by test.",
   },
 
   // Package Names Rights Flags (Rights to be confirmed by the client)

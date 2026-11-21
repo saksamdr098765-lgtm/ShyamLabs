@@ -1,94 +1,83 @@
 import Link from "next/link";
 import TrackedWhatsappLink from "@/app/components/TrackedWhatsappLink";
 import TrackedPhoneLink from "@/app/components/TrackedPhoneLink";
-import { FiArrowRight, FiTag, FiMapPin, FiClock, FiPhoneCall } from "react-icons/fi";
+import { FiTag, FiMapPin, FiClock, FiPhoneCall } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { SITE_CONFIG } from "@/app/siteConfig";
 
+const generalPrepGuidance =
+  "Follow the instructions given at booking and on your lab slip; fasting requirements vary by lab.";
+
 const testSpecificLocalInfo = {
   "mp-antigen-test": {
-    heading: "Malaria MP Antigen Test Price in Panchkula & Chandigarh",
+    heading: "Malaria MP Antigen Test Price in Panchkula",
     localDesc:
-      "Get rapid malaria antigen testing (Plasmodium vivax & falciparum) with doorstep blood collection across Panchkula and Chandigarh. Same-day digital reports delivered directly to your WhatsApp.",
-    prepNote: "No fasting required. Phlebotomist arrives at your doorstep in under 15 minutes.",
+      "Rapid malaria antigen test for Plasmodium parasite detection with home sample collection in Panchkula. Reports typically within 24 hours.",
   },
   "vitamin-d-test": {
-    heading: "Vitamin D Test Price in Panchkula & Chandigarh",
+    heading: "Vitamin D Test Price in Panchkula",
     localDesc:
-      "Affordable 25-OH Vitamin D screening across Chandigarh, Panchkula, Mohali, and Zirakpur. Check bone health, fatigue, and deficiency levels without visiting a physical lab.",
-    prepNote: "Fasting not mandatory. Morning sample collection slots available 7 days a week.",
+      "25-OH Vitamin D screening with home sample collection in Panchkula. Reports typically within 24 hours.",
   },
   "vitamin-b12-test": {
-    heading: "Vitamin B12 Test Price in Panchkula & Chandigarh",
+    heading: "Vitamin B12 Test Price in Panchkula",
     localDesc:
-      "Accurate Serum Cobalamin (Vitamin B12) testing in Panchkula and Chandigarh for nerve health, memory, and red blood cell production.",
-    prepNote: "Overnight fasting of 8-10 hours recommended for optimal baseline measurement.",
+      "Serum Cobalamin (Vitamin B12) test with home sample collection in Panchkula. Reports typically within 24 hours.",
   },
   "thyroid-profile-test": {
-    heading: "Thyroid Profile Test Price in Panchkula & Chandigarh",
+    heading: "Thyroid Profile Test Price in Panchkula",
     localDesc:
-      "Complete T3, T4, and TSH thyroid profile with home phlebotomy across Chandigarh Sectors 1-63 and Panchkula Sectors 1-28.",
-    prepNote: "Morning fasting blood sample recommended before taking daily thyroid medication.",
+      "Thyroid profile test (T3, T4, TSH) with home sample collection in Panchkula. Reports typically within 24 hours.",
   },
   "cbc-test": {
-    heading: "CBC Blood Test Price in Panchkula & Chandigarh",
+    heading: "CBC Blood Test Price in Panchkula",
     localDesc:
-      "Complete Blood Count (CBC) with 24+ hemogram parameters including Platelet count, Hemoglobin, TLC, and DLC. Fast same-day reporting across Tricity.",
-    prepNote: "No fasting required. Hygienic sample collection using sterile vacuum collection tubes.",
+      "Complete Blood Count (CBC) test with home sample collection in Panchkula. Reports typically within 24 hours.",
   },
   "blood-sugar-test": {
-    heading: "Blood Sugar Test Price in Panchkula & Chandigarh",
+    heading: "Blood Sugar Test Price in Panchkula",
     localDesc:
-      "Fasting (FBS), Postprandial (PPBS), or Random Blood Sugar (RBS) glucose checks with doorstep pickup in Panchkula, Chandigarh, and Mohali.",
-    prepNote: "For FBS, 8-10 hours fasting needed; for PPBS, sample taken exactly 2 hours after a meal.",
+      "Blood sugar test (fasting, PP or random) with home sample collection in Panchkula. Reports typically within 24 hours.",
   },
   "kidney-function-test": {
-    heading: "Kidney Function Test (KFT) Price in Panchkula & Chandigarh",
+    heading: "Kidney Function Test (KFT) Price in Panchkula",
     localDesc:
-      "Comprehensive renal panel evaluating Serum Creatinine, Blood Urea, Uric Acid, and BUN with home sample collection throughout Panchkula and Chandigarh.",
-    prepNote: "Fasting of 8-10 hours preferred. Digital report delivered within 24 hours.",
+      "Kidney Function Test (KFT / RFT) with home sample collection in Panchkula. Reports typically within 24 hours.",
   },
   "lipid-profile": {
-    heading: "Lipid Profile Test Price in Panchkula & Chandigarh",
+    heading: "Lipid Profile Test Price in Panchkula",
     localDesc:
-      "Complete cholesterol and cardiovascular risk screening (Total Cholesterol, HDL, LDL, VLDL, Triglycerides) across Chandigarh and Panchkula.",
-    prepNote: "10-12 hours strict fasting required (water permitted) for accurate lipid fraction measurements.",
+      "Lipid Profile cholesterol test with home sample collection in Panchkula. Reports typically within 24 hours.",
   },
   "liver-function-test": {
-    heading: "Liver Function Test (LFT) Price in Panchkula & Chandigarh",
+    heading: "Liver Function Test (LFT) Price in Panchkula",
     localDesc:
-      "Evaluate liver enzymes (SGOT, SGPT, Bilirubin Direct/Indirect, Alkaline Phosphatase) with convenient doorstep collection across Panchkula and Chandigarh.",
-    prepNote: "Overnight fasting of 8-10 hours recommended. Reports typically within 24 hours.",
+      "Liver Function Test (LFT) with home sample collection in Panchkula. Reports typically within 24 hours.",
   },
   "widal-test": {
-    heading: "Widal Typhoid Test Price in Panchkula & Chandigarh",
+    heading: "Widal Typhoid Test Price in Panchkula",
     localDesc:
-      "Slide and tube agglutination test for Salmonella typhi enteric fever antibodies with doorstep blood draw across Panchkula and Chandigarh.",
-    prepNote: "No fasting required. Same-day digital report on WhatsApp for prompt doctor consultation.",
+      "Widal test for typhoid fever screening with home sample collection in Panchkula. Reports typically within 24 hours.",
   },
   "typhidot-test": {
-    heading: "Typhidot Test (IgM & IgG) Price in Panchkula & Chandigarh",
+    heading: "Typhidot Test Price in Panchkula",
     localDesc:
-      "Early enteric fever detection with Typhidot IgM and IgG rapid antibody test, providing quick fever screening in Panchkula, Chandigarh, and Mohali.",
-    prepNote: "No fasting required. Rapid results shared digitally within standard turnaround time.",
+      "Typhidot IgM & IgG rapid antibody test with home sample collection in Panchkula. Reports typically within 24 hours.",
   },
   "hba1c-test": {
-    heading: "HbA1c Test Price in Panchkula & Chandigarh",
+    heading: "HbA1c Test Price in Panchkula",
     localDesc:
-      "Glycated Hemoglobin 3-month average blood glucose monitoring with doorstep phlebotomy in Panchkula, Chandigarh, Mohali, and Zirakpur.",
-    prepNote: "No fasting needed. Can be booked at any convenient time of the day.",
+      "HbA1c glycated hemoglobin 3-month sugar test with home sample collection in Panchkula. Reports typically within 24 hours.",
   },
   "dengue-test": {
-    heading: "Dengue Test (NS1, IgM, IgG) Price in Panchkula & Chandigarh",
+    heading: "Dengue Test Price in Panchkula",
     localDesc:
-      "Urgent dengue fever antigen and antibody testing with priority doorstep sample pickup in Panchkula, Chandigarh, and Zirakpur.",
-    prepNote: "No fasting required. Timely digital reports to monitor platelet and infection levels.",
+      "Dengue antigen and antibody test with home sample collection in Panchkula. Reports typically within 24 hours.",
   },
   "urine-examination": {
-    heading: "Urine Routine Test Price in Panchkula & Chandigarh",
+    heading: "Urine Routine Test Price in Panchkula",
     localDesc:
-      "Routine and microscopic urine analysis (Urine R/M) for UTI detection, kidney screening, and pus cells in Panchkula and Chandigarh.",
-    prepNote: "Sterile container provided. First morning mid-stream urine sample recommended.",
+      "Urine Routine & Microscopy (Urine R/M) test with home sample collection in Panchkula. Reports typically within 24 hours.",
   },
 };
 
@@ -96,15 +85,15 @@ export default function PricePreview({ pricePreview, slug, test }) {
   if (!pricePreview && !test) return null;
 
   const testInfo = testSpecificLocalInfo[slug] || {
-    heading: `${test?.shortName || test?.name || pricePreview?.title || "Diagnostic Test"} Price in Panchkula & Chandigarh`,
+    heading: `${test?.shortName || test?.name || pricePreview?.title || "Diagnostic Test"} Price in Panchkula`,
     localDesc:
       pricePreview?.description ||
-      `Check the latest ${test?.name || "test"} price in Panchkula & Chandigarh and book convenient doorstep sample collection.`,
-    prepNote: "Standard sample collection by trained phlebotomists. Reports typically within 24 hours.",
+      `Check the latest ${test?.name || "test"} price and book home sample collection.`,
   };
 
-  const displayPrice = test?.price || pricePreview?.price || "On Request";
+  const displayPrice = test?.price || pricePreview?.price || null;
   const phone = SITE_CONFIG?.phone || "+919914899300";
+  const confirmedAreas = SITE_CONFIG?.confirmedServiceAreas || ["Panchkula"];
 
   return (
     <section className="bg-gradient-to-b from-blue-50/70 to-slate-50 py-10 lg:py-16">
@@ -117,7 +106,7 @@ export default function PricePreview({ pricePreview, slug, test }) {
               <div className="flex items-center gap-2 text-[#0A4F8A]">
                 <FiTag />
                 <span className="font-semibold text-xs uppercase tracking-wider">
-                  Test Price &amp; Local Booking
+                  Test Price &amp; Home Booking
                 </span>
               </div>
 
@@ -129,12 +118,10 @@ export default function PricePreview({ pricePreview, slug, test }) {
                 {testInfo.localDesc}
               </p>
 
-              {testInfo.prepNote && (
-                <div className="mt-3 flex items-center gap-2 text-xs font-medium text-emerald-800 bg-emerald-50 border border-emerald-200/80 rounded-xl px-3 py-1.5 w-fit">
-                  <FiClock className="text-emerald-600 shrink-0" />
-                  <span>{testInfo.prepNote}</span>
-                </div>
-              )}
+              <div className="mt-3 flex items-center gap-2 text-xs font-medium text-slate-700 bg-slate-50 border border-slate-200 rounded-xl px-3 py-1.5 w-fit">
+                <FiClock className="text-[#0A4F8A] shrink-0" />
+                <span>{generalPrepGuidance}</span>
+              </div>
             </div>
 
             {/* Right Price & CTAs */}
@@ -142,12 +129,12 @@ export default function PricePreview({ pricePreview, slug, test }) {
               <p className="text-xs text-slate-500 font-medium">Starting From</p>
 
               <p className="mt-1 text-4xl font-extrabold text-[#0A4F8A] sm:text-5xl">
-                {typeof displayPrice === "number" ? `₹${displayPrice}` : displayPrice}
+                {typeof displayPrice === "number" ? `₹${displayPrice}` : displayPrice ? `₹${displayPrice}` : "Contact for Price"}
               </p>
 
               <div className="mt-4 flex flex-wrap gap-2.5 items-center justify-start lg:justify-end">
                 <TrackedWhatsappLink
-                  text={`Hi, I want to book the ${test?.name || "test"} at ₹${displayPrice} in Panchkula / Chandigarh.`}
+                  text={`Hi, I want to book the ${test?.name || "test"} ${displayPrice ? `at ₹${displayPrice}` : ""} with home collection.`}
                   location={`test-price-preview-whatsapp-${slug}`}
                   className="inline-flex items-center gap-2 rounded-xl bg-green-600 px-5 py-3 text-xs font-bold text-white transition hover:bg-green-700 sm:text-sm shadow-2xs"
                 >
@@ -161,7 +148,7 @@ export default function PricePreview({ pricePreview, slug, test }) {
                   className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-xs font-bold text-slate-700 hover:bg-slate-100 transition sm:text-sm"
                 >
                   <FiPhoneCall className="text-base text-[#0A4F8A]" />
-                  Call Lab Support
+                  Call Support
                 </TrackedPhoneLink>
               </div>
             </div>
@@ -173,16 +160,16 @@ export default function PricePreview({ pricePreview, slug, test }) {
               <div>
                 <p className="text-xs font-bold text-slate-800 flex items-center gap-1.5">
                   <FiMapPin className="text-[#0A4F8A]" />
-                  <span>Doorstep Collection Areas:</span>
+                  <span>Home Sample Collection Areas:</span>
                 </p>
                 <p className="mt-1 text-xs text-slate-500">
-                  Panchkula (Sectors 1–28, MDC, Pinjore, Kalka), Chandigarh (Sectors 1–63, Manimajra), Mohali (Phases 1–11, Sectors 67–82), and Zirakpur.
+                  Home sample collection available in {confirmedAreas.join(", ")}.
                 </p>
               </div>
 
               {/* City Link Pills */}
               <div className="flex flex-wrap items-center gap-2 text-xs">
-                <span className="font-semibold text-slate-500">Nearest City Hubs:</span>
+                <span className="font-semibold text-slate-500">Service Locations:</span>
                 <Link
                   href="/locations/panchkula"
                   className="rounded-lg bg-blue-50 border border-blue-200 px-2.5 py-1 font-bold text-[#0A4F8A] hover:bg-blue-100 transition"

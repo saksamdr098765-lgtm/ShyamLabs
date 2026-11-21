@@ -13,23 +13,23 @@ export default function WhyShyamLabs() {
   const features = [
     {
       icon: FaHome,
-      title: "Doorstep Home Collection",
-      desc: "Trained phlebotomists for safe and painless sample collection at your preferred time slot.",
+      title: "Home Sample Collection",
+      desc: "Convenient doorstep sample collection at your preferred time slot.",
     },
     {
       icon: FaClock,
-      title: "24-Hour Digital Reports",
-      desc: "Fast, accurate laboratory reports delivered directly on WhatsApp & Email within 24 hours.",
+      title: "Digital Reports",
+      desc: "Laboratory reports delivered directly on WhatsApp & Email typically within 24 hours, depending on the test.",
     },
     {
       icon: FaMicroscope,
       title: "Partner Lab Processing",
-      desc: "Diagnostic samples are processed on modern testing platforms at certified partner laboratories.",
+      desc: "Diagnostic samples are collected and processed at a partner laboratory.",
     },
     {
       icon: FaFlask,
-      title: "Trusted Tricity Service",
-      desc: "Serving families across Panchkula, Chandigarh, Mohali & Zirakpur with budget-friendly healthcare.",
+      title: "Budget-Friendly Care",
+      desc: "Affordable diagnostic blood tests and preventive health packages in Panchkula.",
     },
   ];
 
@@ -70,7 +70,7 @@ export default function WhyShyamLabs() {
           </h2>
 
           <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed font-medium">
-            Every diagnostic test follows standardized sample handling protocols, partner laboratory testing, and patient-first care.
+            Diagnostic blood tests, partner laboratory processing, and digital reporting delivered to your phone.
           </p>
         </motion.div>
 
@@ -87,16 +87,16 @@ export default function WhyShyamLabs() {
               <FaShieldAlt size={32} />
             </div>
 
-            <div className="mt-6 text-3xl sm:text-4xl font-black text-white tracking-tight uppercase">
-              Calibrated
+            <div className="mt-6 text-2xl sm:text-3xl font-black text-white tracking-tight uppercase">
+              Digital Reports
             </div>
 
             <p className="mt-2 text-base font-bold text-emerald-300">
-              Standardized Testing Protocols
+              WhatsApp &amp; Email Delivery
             </p>
 
             <p className="mt-3 text-xs text-white/80 leading-relaxed max-w-sm mx-auto font-medium">
-              Diagnostic samples are collected by trained phlebotomists and processed under strict laboratory quality protocols.
+              Reports typically within 24 hours, depending on the test. Tests are processed at a partner laboratory.
             </p>
           </motion.div>
 
@@ -133,10 +133,10 @@ export default function WhyShyamLabs() {
         {/* Bottom Quick Stats Row */}
         <div className="mt-10 sm:mt-14 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
           {[
-            ["100+", "Diagnostic Tests"],
-            ["24 Hours", "Report Turnaround"],
-            ["Verified", "Quality Protocols"],
-            ["7 Days", "Home Sample Collection"],
+            ["Panchkula", "Collection Centre"],
+            ["24 Hours", "Typical Turnaround"],
+            ["WhatsApp", "Digital Reports"],
+            ["Doorstep", "Sample Collection"],
           ].map(([val, label]) => (
             <div
               key={label}

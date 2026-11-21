@@ -119,29 +119,29 @@ export default function GalleryClient() {
           <div className="rounded-[40px] border border-slate-100 bg-gradient-to-r from-green-50 via-white to-blue-50 p-10 md:p-16">
             <div className="grid md:grid-cols-3 gap-8 text-center">
               <div>
-                <h3 className="text-5xl font-black text-[#0A4F8A]">
-                  100+
+                <h3 className="text-4xl font-black text-[#0A4F8A]">
+                  Panchkula
                 </h3>
                 <p className="mt-2 text-slate-600">
-                  Tests &amp; Profiles
+                  Collection Centre
                 </p>
               </div>
 
               <div>
-                <h3 className="text-5xl font-black text-[#0A4F8A]">
-                  100%
+                <h3 className="text-4xl font-black text-[#0A4F8A]">
+                  Partner Lab
                 </h3>
                 <p className="mt-2 text-slate-600">
-                  Quality Verified Protocols
+                  Diagnostic Processing
                 </p>
               </div>
 
               <div>
-                <h3 className="text-5xl font-black text-[#0A4F8A]">
+                <h3 className="text-4xl font-black text-[#0A4F8A]">
                   24H
                 </h3>
                 <p className="mt-2 text-slate-600">
-                  Standard Turnaround
+                  Typical Turnaround
                 </p>
               </div>
             </div>
