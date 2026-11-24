@@ -281,7 +281,7 @@ export const blogs = [
       title: "CBC Test Price",
       description:
         "Check the latest CBC test price and available home sample collection options.",
-      href: "/tests/cbc-test",
+      href: "/prices/cbc-test-price-chandigarh",
     },
     {
       title: "CBC Test Details",
@@ -308,7 +308,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "CBC test with home sample collection.",
-          href: "/tests/cbc-test",
+          href: "/locations/cbc-test-in-chandigarh",
         },
         {
           title: "Mohali",
@@ -682,7 +682,7 @@ export const blogs = [
           title: "Thyroid Test Price",
           description:
             "Check the latest thyroid test price and available home sample collection options.",
-          href: "/tests/thyroid-profile-test",
+          href: "/prices/thyroid-test-price-chandigarh",
         },
         {
           title: "Thyroid Test Details",
@@ -710,7 +710,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Thyroid test with home sample collection.",
-          href: "/tests/thyroid-profile-test",
+          href: "/locations/thyroid-test-in-chandigarh",
         },
         {
           title: "Mohali",
@@ -1163,7 +1163,7 @@ export const blogs = [
           title: "Lipid Profile Test Price",
           description:
             "Check the latest lipid profile test price and available home sample collection options.",
-          href: "/tests/lipid-profile",
+          href: "/prices/lipid-profile-test-price-chandigarh",
         },
         {
           title: "Lipid Profile Test Details",
@@ -1191,7 +1191,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Lipid profile test with home sample collection.",
-          href: "/tests/lipid-profile",
+          href: "/locations/lipid-profile-test-in-chandigarh",
         },
         {
           title: "Mohali",
@@ -1691,7 +1691,7 @@ export const blogs = [
           title: "Liver Function Test Price",
           description:
             "Check the latest LFT price and available home sample collection options.",
-          href: "/tests/liver-function-test",
+          href: "/prices/liver-function-test-price-chandigarh",
         },
         {
           title: "Liver Function Test Details",
@@ -1719,7 +1719,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Liver function test with home sample collection.",
-          href: "/tests/liver-function-test",
+          href: "/locations/liver-function-test-in-chandigarh",
         },
         {
           title: "Mohali",
@@ -2182,7 +2182,7 @@ export const blogs = [
           title: "Vitamin D Test Price",
           description:
             "Check the latest vitamin D test price and available home sample collection options.",
-          href: "/tests/vitamin-d-test",
+          href: "/prices/vitamin-d-test-price-chandigarh",
         },
         {
           title: "Vitamin D Test Details",
@@ -2210,7 +2210,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Vitamin D test with home sample collection.",
-          href: "/tests/vitamin-d-test",
+          href: "/locations/vitamin-d-test-in-chandigarh",
         },
         {
           title: "Mohali",
@@ -2714,7 +2714,7 @@ export const blogs = [
           title: "Dengue Test Price",
           description:
             "Check the latest dengue test price and available home sample collection options.",
-          href: "/tests/dengue-test",
+          href: "/prices/dengue-test-price-chandigarh",
         },
         {
           title: "Dengue Test Details",
@@ -2742,7 +2742,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Dengue test with home sample collection.",
-          href: "/tests/dengue-test",
+          href: "/locations/dengue-test-in-chandigarh",
         },
         {
           title: "Mohali",
@@ -3281,7 +3281,7 @@ export const blogs = [
           title: "Typhoid Test Price",
           description:
             "Check the latest Widal and Typhidot prices and home sample collection options.",
-          href: "/tests/widal-test",
+          href: "/prices/typhoid-test-price-chandigarh",
         },
         {
           title: "Widal Test Details",
@@ -3315,7 +3315,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Typhoid test with home sample collection.",
-          href: "/tests/widal-test",
+          href: "/locations/typhoid-test-in-chandigarh",
         },
         {
           title: "Mohali",
@@ -3852,7 +3852,7 @@ export const blogs = [
           title: "HbA1c Test Price",
           description:
             "Check the latest HbA1c test price and available home sample collection options.",
-          href: "/tests/hba1c-test",
+          href: "/prices/hba1c-test-price-chandigarh",
         },
         {
           title: "HbA1c Test Details",
@@ -3880,7 +3880,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "HbA1c test with home sample collection.",
-          href: "/tests/hba1c-test",
+          href: "/locations/hba1c-test-in-chandigarh",
         },
         {
           title: "Mohali",
@@ -4388,7 +4388,7 @@ export const blogs = [
           title: "Vitamin B12 Test Price",
           description:
             "Check the latest vitamin B12 test price and available home sample collection options.",
-          href: "/tests/vitamin-b12-test",
+          href: "/prices/vitamin-b12-test-price-chandigarh",
         },
         {
           title: "Vitamin B12 Test Details",
@@ -4416,7 +4416,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Vitamin B12 test with home sample collection.",
-          href: "/tests/vitamin-b12-test",
+          href: "/locations/vitamin-b12-test-in-chandigarh",
         },
         {
           title: "Mohali",
@@ -4945,7 +4945,7 @@ export const blogs = [
           title: "KFT Test Price",
           description:
             "Check the latest KFT price and available home sample collection options.",
-          href: "/tests/kidney-function-test",
+          href: "/prices/kidney-function-test-price-chandigarh",
         },
         {
           title: "KFT Test Details",
@@ -4973,7 +4973,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Kidney function test with home sample collection.",
-          href: "/tests/kidney-function-test",
+          href: "/locations/kidney-function-test-in-chandigarh",
         },
         {
           title: "Mohali",
@@ -5511,7 +5511,7 @@ export const blogs = [
           title: "Malaria Test Price",
           description:
             "Check the latest malaria test price and available home sample collection options.",
-          href: "/tests/mp-antigen-test",
+          href: "/prices/malaria-test-price-chandigarh",
         },
         {
           title: "Malaria Test Details",
@@ -5539,7 +5539,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Malaria test with home sample collection.",
-          href: "/tests/mp-antigen-test",
+          href: "/locations/malaria-test-in-chandigarh",
         },
         {
           title: "Mohali",
@@ -6083,7 +6083,7 @@ export const blogs = [
           title: "Blood Sugar Test Price",
           description:
             "Check the latest blood sugar test price and available home sample collection options.",
-          href: "/tests/blood-sugar-test",
+          href: "/prices/blood-sugar-test-price-chandigarh",
         },
         {
           title: "Blood Sugar Test Details",
@@ -6117,7 +6117,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Blood sugar test with home sample collection.",
-          href: "/tests/blood-sugar-test",
+          href: "/locations/blood-sugar-test-in-chandigarh",
         },
         {
           title: "Mohali",
@@ -6656,7 +6656,7 @@ export const blogs = [
           title: "Urine Test Price",
           description:
             "Check the latest urine routine test price and sample collection options.",
-          href: "/tests/urine-examination",
+          href: "/prices/urine-test-price-chandigarh",
         },
         {
           title: "Urine Test Details",
@@ -6684,7 +6684,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Urine routine test with convenient sample collection.",
-          href: "/tests/urine-examination",
+          href: "/locations/urine-test-in-chandigarh",
         },
         {
           title: "Mohali",
@@ -6957,13 +6957,13 @@ export const blogs = [
           title: "CBC Test Price",
           description:
             "Check the latest CBC and hemoglobin test prices with home sample collection options.",
-          href: "/tests/cbc-test",
+          href: "/prices/cbc-test-price-chandigarh",
         },
         {
           title: "CBC Test Details",
           description:
             "Learn about the complete blood count, parameters checked (Hb, RBC, WBC, Platelets), and preparation.",
-          href: "/tests/cbc-test",
+          href: "/prices/blood-test-price-panchkula",
         },
         {
           title: "Blood Test Price in Panchkula",
@@ -6991,7 +6991,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "CBC test and hemoglobin check with home sample collection.",
-          href: "/tests/cbc-test",
+          href: "/locations/cbc-test-in-chandigarh",
         },
         {
           title: "Mohali",
@@ -7147,7 +7147,7 @@ export const blogs = [
           title: "Lipid Profile Test Price",
           description:
             "Check the latest lipid profile and cholesterol test price with doorstep collection.",
-          href: "/tests/lipid-profile",
+          href: "/prices/lipid-profile-test-price-chandigarh",
         },
         {
           title: "Lipid Profile Test Details",
@@ -7159,7 +7159,7 @@ export const blogs = [
           title: "Blood Test Price in Panchkula",
           description:
             "Explore full body health checkup and cardiovascular test pricing.",
-          href: "/tests/cbc-test",
+          href: "/prices/blood-test-price-panchkula",
         },
       ],
     },
@@ -7181,7 +7181,7 @@ export const blogs = [
         {
           title: "Chandigarh",
           description: "Lipid profile and cholesterol test with doorstep sample collection.",
-          href: "/tests/lipid-profile",
+          href: "/locations/lipid-profile-test-in-chandigarh",
         },
         {
           title: "Mohali",

@@ -268,7 +268,7 @@ export const prices = [
          description:
            "Check CBC test home sample collection availability across Chandigarh and nearby Tricity areas.",
  
-         href: "/tests/cbc-test",
+         href: "/locations/cbc-test-in-chandigarh",
  
          icon: "FiMapPin",
  
@@ -300,7 +300,7 @@ export const prices = [
  
      blogUrl: "/blogs/cbc-test-full-guide",
  
-     serviceUrl: "/tests/cbc-test",
+     serviceUrl: "/locations/cbc-test-in-chandigarh",
  
      locationUrl: "/tests/cbc-test",
  
@@ -447,7 +447,7 @@ export const prices = [
         subtitle: "Location & Home Collection",
         description:
           "Check thyroid test home sample collection availability across Chandigarh and nearby Tricity areas.",
-        href: "/tests/thyroid-profile-test",
+        href: "/locations/thyroid-test-in-chandigarh",
         icon: "FiMapPin",
         badge: "Chandigarh Location",
         badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
@@ -473,7 +473,7 @@ export const prices = [
 
     blogUrl: "/blogs/thyroid-test-symptoms-guide",
 
-    serviceUrl: "/tests/thyroid-profile-test",
+    serviceUrl: "/locations/thyroid-test-in-chandigarh",
 
     locationUrl: "/tests/thyroid-profile-test",
 
@@ -614,7 +614,7 @@ export const prices = [
         subtitle: "Location & Home Collection",
         description:
           "Check lipid profile test home sample collection availability across Chandigarh and nearby Tricity areas.",
-        href: "/tests/lipid-profile",
+        href: "/locations/lipid-profile-test-in-chandigarh",
         icon: "FiMapPin",
         badge: "Chandigarh Location",
         badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
@@ -640,7 +640,7 @@ export const prices = [
  
     blogUrl: "/blogs/cholesterol-lipid-profile-test-guide",
  
-    serviceUrl: "/tests/lipid-profile",
+    serviceUrl: "/locations/lipid-profile-test-in-chandigarh",
  
     locationUrl: "/tests/lipid-profile",
  
@@ -788,7 +788,7 @@ export const prices = [
         subtitle: "Location & Home Collection",
         description:
           "Check LFT home sample collection availability across Chandigarh and nearby Tricity areas.",
-        href: "/tests/liver-function-test",
+        href: "/locations/liver-function-test-in-chandigarh",
         icon: "FiMapPin",
         badge: "Chandigarh Location",
         badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
@@ -814,7 +814,7 @@ export const prices = [
 
     blogUrl: "/blogs/liver-health-lft-test-guide",
 
-    serviceUrl: "/tests/liver-function-test",
+    serviceUrl: "/locations/liver-function-test-in-chandigarh",
 
     locationUrl: "/tests/liver-function-test",
 
@@ -960,7 +960,7 @@ export const prices = [
         subtitle: "Location & Home Collection",
         description:
           "Check vitamin D test home sample collection availability across Chandigarh and nearby Tricity areas.",
-        href: "/tests/vitamin-d-test",
+        href: "/locations/vitamin-d-test-in-chandigarh",
         icon: "FiMapPin",
         badge: "Chandigarh Location",
         badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
@@ -986,7 +986,7 @@ export const prices = [
 
     blogUrl: "/blogs/vitamin-d-test-guide",
 
-    serviceUrl: "/tests/vitamin-d-test",
+    serviceUrl: "/locations/vitamin-d-test-in-chandigarh",
 
     locationUrl: "/tests/vitamin-d-test",
 
@@ -1132,7 +1132,7 @@ export const prices = [
         subtitle: "Location & Home Collection",
         description:
           "Check dengue test home sample collection availability across Chandigarh and nearby Tricity areas.",
-        href: "/tests/dengue-test",
+        href: "/locations/dengue-test-in-chandigarh",
         icon: "FiMapPin",
         badge: "Chandigarh Location",
         badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
@@ -1158,7 +1158,7 @@ export const prices = [
 
     blogUrl: "/blogs/dengue-test-symptoms-guide",
 
-    serviceUrl: "/tests/dengue-test",
+    serviceUrl: "/locations/dengue-test-in-chandigarh",
 
     locationUrl: "/tests/dengue-test",
 
@@ -1321,7 +1321,7 @@ export const prices = [
         subtitle: "Location & Home Collection",
         description:
           "Check typhoid test home sample collection availability across Chandigarh and nearby Tricity areas.",
-        href: "/tests/widal-test",
+        href: "/locations/typhoid-test-in-chandigarh",
         icon: "FiMapPin",
         badge: "Chandigarh Location",
         badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
@@ -1347,7 +1347,7 @@ export const prices = [
 
     blogUrl: "/blogs/typhoid-test-symptoms-guide",
 
-    serviceUrl: "/tests/widal-test",
+    serviceUrl: "/locations/typhoid-test-in-chandigarh",
 
     locationUrl: "/tests/widal-test",
 
@@ -1493,7 +1493,7 @@ export const prices = [
         subtitle: "Location & Home Collection",
         description:
           "Check HbA1c test home sample collection availability across Chandigarh and nearby Tricity areas.",
-        href: "/tests/hba1c-test",
+        href: "/locations/hba1c-test-in-chandigarh",
         icon: "FiMapPin",
         badge: "Chandigarh Location",
         badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
@@ -1519,7 +1519,7 @@ export const prices = [
 
     blogUrl: "/blogs/hba1c-diabetes-test-guide",
 
-    serviceUrl: "/tests/hba1c-test",
+    serviceUrl: "/locations/hba1c-test-in-chandigarh",
 
     locationUrl: "/tests/hba1c-test",
 
@@ -1665,7 +1665,7 @@ export const prices = [
         subtitle: "Location & Home Collection",
         description:
           "Check vitamin B12 test home sample collection availability across Chandigarh and nearby Tricity areas.",
-        href: "/tests/vitamin-b12-test",
+        href: "/locations/vitamin-b12-test-in-chandigarh",
         icon: "FiMapPin",
         badge: "Chandigarh Location",
         badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
@@ -1691,7 +1691,7 @@ export const prices = [
 
     blogUrl: "/blogs/vitamin-b12-test-guide",
 
-    serviceUrl: "/tests/vitamin-b12-test",
+    serviceUrl: "/locations/vitamin-b12-test-in-chandigarh",
 
     locationUrl: "/tests/vitamin-b12-test",
 
@@ -1843,7 +1843,7 @@ export const prices = [
         subtitle: "Location & Home Collection",
         description:
           "Check KFT home sample collection availability across Chandigarh and nearby Tricity areas.",
-        href: "/tests/kidney-function-test",
+        href: "/locations/kidney-function-test-in-chandigarh",
         icon: "FiMapPin",
         badge: "Chandigarh Location",
         badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
@@ -1869,7 +1869,7 @@ export const prices = [
 
     blogUrl: "/blogs/kidney-function-test-kft-guide",
 
-    serviceUrl: "/tests/kidney-function-test",
+    serviceUrl: "/locations/kidney-function-test-in-chandigarh",
 
     locationUrl: "/tests/kidney-function-test",
 
@@ -2020,7 +2020,7 @@ export const prices = [
         subtitle: "Location & Home Collection",
         description:
           "Check malaria test home sample collection availability across Chandigarh and nearby Tricity areas.",
-        href: "/tests/mp-antigen-test",
+        href: "/locations/malaria-test-in-chandigarh",
         icon: "FiMapPin",
         badge: "Chandigarh Location",
         badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
@@ -2046,7 +2046,7 @@ export const prices = [
 
     blogUrl: "/blogs/malaria-test-symptoms-treatment-guide",
 
-    serviceUrl: "/tests/mp-antigen-test",
+    serviceUrl: "/locations/malaria-test-in-chandigarh",
 
     locationUrl: "/tests/mp-antigen-test",
 
@@ -2197,7 +2197,7 @@ export const prices = [
         subtitle: "Location & Home Collection",
         description:
           "Check blood sugar test home sample collection availability across Chandigarh and nearby Tricity areas.",
-        href: "/tests/blood-sugar-test",
+        href: "/locations/blood-sugar-test-in-chandigarh",
         icon: "FiMapPin",
         badge: "Chandigarh Location",
         badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
@@ -2223,7 +2223,7 @@ export const prices = [
 
     blogUrl: "/blogs/blood-sugar-test-guide",
 
-    serviceUrl: "/tests/blood-sugar-test",
+    serviceUrl: "/locations/blood-sugar-test-in-chandigarh",
 
     locationUrl: "/tests/blood-sugar-test",
 
@@ -2374,7 +2374,7 @@ export const prices = [
         subtitle: "Location & Sample Collection",
         description:
           "Check urine test sample collection availability across Chandigarh and nearby Tricity areas.",
-        href: "/tests/urine-examination",
+        href: "/locations/urine-test-in-chandigarh",
         icon: "FiMapPin",
         badge: "Chandigarh Location",
         badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
@@ -2400,7 +2400,7 @@ export const prices = [
 
     blogUrl: "/blogs/urine-routine-test-guide",
 
-    serviceUrl: "/tests/urine-examination",
+    serviceUrl: "/locations/urine-test-in-chandigarh",
 
     locationUrl: "/tests/urine-examination",
 
