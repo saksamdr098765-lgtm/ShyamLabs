@@ -486,7 +486,7 @@ export default function PackagesClient() {
               </h2>
 
               <p className="mt-3 text-xs sm:text-base text-white/80 leading-relaxed font-medium">
-                Schedule sample collection at your preferred time slot and receive certified digital diagnostic reports directly on WhatsApp &amp; Email.
+                Schedule sample collection at your preferred time slot and receive digital diagnostic reports directly on WhatsApp &amp; Email.
               </p>
 
               {/* Mobile CTA Buttons */}

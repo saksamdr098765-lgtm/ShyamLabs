@@ -20,7 +20,8 @@ export const SITE_CONFIG = {
 
   // Service Area Configuration (default only Panchkula confirmed)
   confirmedServiceAreas: ["Panchkula"],
-  sublineServiceAreas: "Serving Panchkula, Chandigarh, Mohali and Zirakpur",
+  sublineServiceAreas: "Home sample collection in Panchkula. Chandigarh, Mohali and Zirakpur on request.",
+  serviceAreaSubline: "Home sample collection in Panchkula. Chandigarh, Mohali and Zirakpur on request.",
 
   // Fee Policy (null until client confirms no-surcharge policy)
   feePolicyText: null,

@@ -91,6 +91,16 @@ export default function BlogContent({ content = [] }) {
               />
             );
 
+          case "answer":
+            return (
+              <InfoCard
+                key={index}
+                type="answer"
+                title={block.title}
+                text={block.text}
+              />
+            );
+
           case "warning":
             return (
               <InfoCard

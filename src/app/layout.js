@@ -22,14 +22,14 @@ export const metadata = {
     template: "%s | Shyam Labs",
   },
   description:
-    "Book blood tests and home sample collection in Panchkula and Chandigarh with Shyam Labs. Convenient doorstep sample pickup and fast digital reports on WhatsApp.",
+    "Book blood tests and health checkups with Shyam Labs. Home sample collection in Panchkula. Chandigarh, Mohali and Zirakpur on request. Fast digital reports on WhatsApp.",
   metadataBase: new URL("https://www.shyambudgetfriendlylabs.com/"),
   alternates: {
     canonical: "https://www.shyambudgetfriendlylabs.com/",
   },
   openGraph: {
     title: "Shyam Budget Friendly Labs",
-    description: "Diagnostic services and home sample collection in Panchkula and Chandigarh.",
+    description: "Diagnostic services and home sample collection in Panchkula. Chandigarh, Mohali and Zirakpur on request.",
     url: "https://www.shyambudgetfriendlylabs.com/",
     siteName: "Shyam Labs",
     type: "website",
@@ -45,7 +45,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Shyam Budget Friendly Labs",
-    description: "Diagnostic services and home sample collection in Panchkula and Chandigarh.",
+    description: "Diagnostic services and home sample collection in Panchkula. Chandigarh, Mohali and Zirakpur on request.",
     images: ["/og-default.jpg"],
   },
 };

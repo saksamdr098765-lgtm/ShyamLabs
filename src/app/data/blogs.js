@@ -846,11 +846,10 @@ export const blogs = [
   id: 3,
  
   slug: "cholesterol-lipid-profile-test-guide",
- 
-  title: "Lipid Profile Test: Full Form, Normal Range & Fasting",
- 
-  excerpt:
-    "Lipid profile test full form, how it's done, fasting hours, normal range for LDL, HDL, VLDL and triglycerides, cholesterol symptoms, and price.",
+
+  title: "LIP Test Full Form & Lipid Profile Normal Range Chart",
+
+  excerpt: "LIP test full form: Lipid Profile Test. Learn short forms (TC, TG, HDL, LDL), normal ranges, 10-12 hr fasting rules, and cholesterol test price in Panchkula.",
  
   category: "Health Tips",
  
@@ -887,10 +886,10 @@ export const blogs = [
  
   seo: {
     // 53 characters
-    title: "Lipid Profile Test: Full Form, Normal Range & Fasting",
-    // 118 characters
+    title: "LIP Test Full Form & Lipid Profile Normal Range Chart",
+    // 158 characters
     description:
-      "Lipid profile test guide: full form, fasting hours, normal range, LDL HDL VLDL, price & home collection in Chandigarh.",
+      "LIP test full form: Lipid Profile Test. Learn short forms (TC, TG, HDL, LDL), normal ranges, 10-12 hr fasting rules, and cholesterol test price in Panchkula.",
     keywords: [
       "lipid profile test",
       "lipid profile test price",
@@ -944,7 +943,24 @@ export const blogs = [
     "Same Day Report",
   ],
  
-  content: [
+    content: [
+    {
+      type: "answer",
+      title: "Direct Answer: LIP Test Full Form & Medical Meaning",
+      text: "LIP test full form in medical prescriptions is Lipid Profile Test (also called Lipid Panel or Serum Lipid Profile). It is a comprehensive blood test that checks five essential fat markers in your bloodstream: Total Cholesterol (TC, desirable <200 mg/dL), Triglycerides (TG, normal <150 mg/dL), HDL 'good' cholesterol (>40-50 mg/dL), LDL 'bad' cholesterol (<100 mg/dL), and VLDL (5-30 mg/dL). It requires 10 to 12 hours of overnight fasting."
+    },
+    {
+      type: "table",
+      title: "Lipid Profile Short Forms & Reference Range Chart (NCEP ATP III)",
+      headers: ["Parameter", "Short Form", "Desirable / Normal", "Borderline Risk", "High Risk Threshold", "Clinical Role"],
+      rows: [
+        ["Total Cholesterol", "TC", "< 200 mg/dL", "200 – 239 mg/dL", "≥ 240 mg/dL", "Total circulating cholesterol in blood"],
+        ["High-Density Lipoprotein", "HDL-C", "> 50 mg/dL (women), > 40 mg/dL (men)", "40 – 49 mg/dL (women)", "< 40 mg/dL (men), < 50 mg/dL (women)", "Good cholesterol; clears fat from blood vessels"],
+        ["Low-Density Lipoprotein", "LDL-C", "< 100 mg/dL (< 70 for cardiac risk)", "130 – 159 mg/dL", "≥ 160 mg/dL", "Bad cholesterol; can form arterial plaques"],
+        ["Triglycerides", "TG", "< 150 mg/dL", "150 – 199 mg/dL", "≥ 200 mg/dL", "Main form of stored body fat"],
+        ["Very Low-Density Lipoprotein", "VLDL-C", "5 – 30 mg/dL", "—", "> 30 mg/dL", "Carries triglycerides synthesized in the liver"]
+      ]
+    },
     {
       type: "paragraph",
       text: "Searching for a lipid profile test usually starts with one of three questions: what does it actually check, do I need to fast, and what counts as normal? This guide answers all three, plus the fasting-hours confusion, the LDL danger zone, and whether the test can actually detect a blockage.",
@@ -2889,10 +2905,9 @@ export const blogs = [
 
   slug: "typhoid-test-symptoms-guide",
 
-  title: "Typhoid Test: Widal vs Typhidot, Normal Range & Price",
+  title: "Typhoid Test Guide: Normal Range, Widal Titer & Symptoms",
 
-  excerpt:
-    "Typhoid test explained: Widal vs Typhidot, how to read titre and IgM IgG results, symptoms, stages, diet, treatment, and price.",
+  excerpt: "Learn about typhoid blood tests: Widal normal range (titers <1:160), Typhidot test, fever symptoms, blood culture diagnosis, and sample collection in Panchkula.",
 
   category: "Health Tips",
 
@@ -2926,11 +2941,11 @@ export const blogs = [
   ],
 
   seo: {
-    // 53 characters
-    title: "Typhoid Test: Widal vs Typhidot, Normal Range & Price",
-    // 126 characters
+    // 56 characters
+    title: "Typhoid Test Guide: Normal Range, Widal Titer & Symptoms",
+    // 160 characters
     description:
-      "Typhoid test guide: Widal vs Typhidot, how to read titre and IgM IgG results, symptoms, diet, treatment & price in Chandigarh.",
+      "Learn about typhoid blood tests: Widal normal range (titers <1:160), Typhidot test, fever symptoms, blood culture diagnosis, and sample collection in Panchkula.",
     keywords: [
       "typhoid test price",
       "typhoid test cost",
@@ -2980,7 +2995,12 @@ export const blogs = [
     "Same Day Report",
   ],
 
-  content: [
+    content: [
+    {
+      type: "answer",
+      title: "Direct Answer: Typhoid Blood Test Normal Range & Meaning",
+      text: "In non-endemic areas, a Widal titer below 1:80 is considered negative. In endemic regions like India, baseline titers can reach 1:80, so an S. Typhi O or H titer of 1:160 or higher is typically considered clinically significant for enteric fever. Typhidot tests detect IgM (acute infection) and IgG (past infection) antibodies. If you have fever lasting 3+ days, consult a physician. For a complete comparison, see our guide: Widal vs Typhidot Test."
+    },
     {
       type: "paragraph",
       text: "A fever that keeps climbing for several days, with weakness and stomach upset, is the classic picture that makes doctors think of typhoid. This guide explains the typhoid tests (Widal, Typhidot, and blood culture), how to read their results, and what to expect from symptoms, treatment, diet, and recovery.",
@@ -5125,10 +5145,9 @@ export const blogs = [
 
   slug: "malaria-test-symptoms-treatment-guide",
 
-  title: "Malaria Test: MP Test, Results, Symptoms & Price",
+  title: "MP Test Kya Hota Hai? Card Test Meaning & Normal Range",
 
-  excerpt:
-    "Malaria test explained: MP test full form, types of malaria test, how to read results, symptoms, warning signs, treatment, and price.",
+  excerpt: "MP test full form: Malaria Parasite test. Learn MP card test procedure, positive vs negative report meaning, normal range, and blood test price in Panchkula.",
 
   category: "Health Tips",
 
@@ -5163,11 +5182,11 @@ export const blogs = [
   ],
 
   seo: {
-    // 48 characters
-    title: "Malaria Test: MP Test, Results, Symptoms & Price",
-    // 125 characters
+    // 54 characters
+    title: "MP Test Kya Hota Hai? Card Test Meaning & Normal Range",
+    // 159 characters
     description:
-      "Malaria test guide: MP test full form, types of test, how to read results (+, ++), symptoms, treatment & price in Chandigarh.",
+      "MP test full form: Malaria Parasite test. Learn MP card test procedure, positive vs negative report meaning, normal range, and blood test price in Panchkula.",
     keywords: [
       "malaria test",
       "mp test full form",
@@ -5217,7 +5236,23 @@ export const blogs = [
     "Same Day Report",
   ],
 
-  content: [
+    content: [
+    {
+      type: "answer",
+      title: "Direct Answer: MP Test Kya Hota Hai?",
+      text: "MP test stands for Malaria Parasite test (also called Malaria MP Antigen Card test). It is a rapid diagnostic blood test that detects antigens of Plasmodium vivax and Plasmodium falciparum parasites. A Negative result means no malaria parasite antigens were detected, while a Positive result indicates active malaria infection requiring immediate medical consultation."
+    },
+    {
+      type: "table",
+      title: "Malaria MP Antigen Test Report Interpretation Matrix",
+      headers: ["Test Line / Parameter", "Result", "Clinical Interpretation", "Medical Action"],
+      rows: [
+        ["Control Line (C)", "Present", "Test procedure is valid", "Reagents working properly"],
+        ["Test Line (Pf - HRP-2)", "Positive / Reactive", "Plasmodium falciparum malaria detected", "Urgent doctor consultation for prescription antimalarial therapy"],
+        ["Test Line (Pv / Pan - pLDH)", "Positive / Reactive", "Plasmodium vivax / Pan-species malaria detected", "Consult doctor for clinical management and full course"],
+        ["Test Lines (Pf & Pv)", "Negative / Non-Reactive", "No detectable malaria parasite antigen", "If fever and chills continue, consult doctor for blood smear (PBF) or repeat testing"]
+      ]
+    },
     {
       type: "paragraph",
       text: "Fever with shaking chills and heavy sweating, especially in the monsoon months, is the classic reason to test for malaria. This guide explains the MP test, the different types of malaria test, how to read the result (including what ++ and +++ mean), and the symptoms and warning signs that need urgent care.",
@@ -5686,10 +5721,9 @@ export const blogs = [
 
   slug: "blood-sugar-test-guide",
 
-  title: "Blood Sugar Test: Normal Range Chart, FBS, PPBS & RBS",
+  title: "Blood Sugar Test Normal Range: FBS, PPBS & HbA1c Chart",
 
-  excerpt:
-    "Blood sugar test explained: FBS, PPBS and RBS full forms, normal range chart, fasting rules, dangerous levels, symptoms of high and low sugar, and price.",
+  excerpt: "Blood sugar test normal ranges: fasting (70-99 mg/dL), post-meal (<140 mg/dL), and HbA1c (<5.7%). Book home blood sugar collection at ₹49 with Shyam Labs.",
 
   category: "Health Tips",
 
@@ -5726,11 +5760,11 @@ export const blogs = [
   ],
 
   seo: {
-    // 53 characters
-    title: "Blood Sugar Test: Normal Range Chart, FBS, PPBS & RBS",
-    // 118 characters
+    // 54 characters
+    title: "Blood Sugar Test Normal Range: FBS, PPBS & HbA1c Chart",
+    // 157 characters
     description:
-      "Blood sugar test guide: normal range chart, FBS PPBS RBS full form, fasting rules, dangerous levels, symptoms & price.",
+      "Blood sugar test normal ranges: fasting (70-99 mg/dL), post-meal (<140 mg/dL), and HbA1c (<5.7%). Book home blood sugar collection at ₹49 with Shyam Labs.",
     keywords: [
       "blood sugar test",
       "blood sugar normal range chart",
@@ -5780,7 +5814,12 @@ export const blogs = [
     "Same Day Report",
   ],
 
-  content: [
+    content: [
+    {
+      type: "answer",
+      title: "Direct Answer: Blood Sugar Normal Range (FBS vs PPBS vs RBS)",
+      text: "Normal fasting blood sugar (FBS, 8-10 hour fast) is 70 to 99 mg/dL. Postprandial blood sugar (PPBS, 2 hours after meal) is less than 140 mg/dL. Random blood sugar (RBS, anytime) is under 140 mg/dL in healthy individuals. Fasting levels between 100 and 125 mg/dL indicate prediabetes, while 126 mg/dL or higher on repeat tests indicates diabetes. For an in-depth parameter comparison, see our dedicated guide: FBS, PPBS & RBS Normal Range."
+    },
     {
       type: "paragraph",
       text: "A blood sugar test is the quickest way to check for diabetes and prediabetes, and one of the cheapest tests you can do. This guide explains the three types — fasting, post-meal, and random — the normal range chart, what counts as dangerous, and how to prepare so your result is accurate.",
@@ -6269,10 +6308,9 @@ export const blogs = [
 
   slug: "urine-routine-test-guide",
 
-  title: "Urine Routine Test: Normal Range, Pus Cells & Price",
+  title: "Urine Routine Test Normal Values: Report Reading Chart",
 
-  excerpt:
-    "Urine routine test explained: normal values chart, what pus cells, protein, sugar and ketones mean, UTI signs, how to collect a sample, and price.",
+  excerpt: "Complete urine routine test normal values chart. Understand pus cells (0-5 HPF), RBCs, epithelial cells, pH, protein, sugar, and UTI diagnosis guidance.",
 
   category: "Health Tips",
 
@@ -6308,11 +6346,11 @@ export const blogs = [
   ],
 
   seo: {
-    // 51 characters
-    title: "Urine Routine Test: Normal Range, Pus Cells & Price",
-    // 120 characters
+    // 54 characters
+    title: "Urine Routine Test Normal Values: Report Reading Chart",
+    // 155 characters
     description:
-      "Urine routine test guide: normal values chart, pus cells, protein, sugar, ketones, UTI signs, sample collection & price.",
+      "Complete urine routine test normal values chart. Understand pus cells (0-5 HPF), RBCs, epithelial cells, pH, protein, sugar, and UTI diagnosis guidance.",
     keywords: [
       "urine routine test",
       "urine test",
@@ -6361,7 +6399,31 @@ export const blogs = [
     "Same Day Report",
   ],
 
-  content: [
+    content: [
+    {
+      type: "answer",
+      title: "Direct Answer: Urine Routine Test Normal Values",
+      text: "In a healthy routine urine examination (Urine R/M), normal Pus Cells (WBCs) are 0–5 per HPF, Red Blood Cells (RBCs) are 0–2 per HPF, Epithelial Cells are few (0–5 per HPF), pH ranges from 4.5 to 8.0, Specific Gravity is 1.005–1.030, and Protein, Sugar, Ketones, and Bile Salts are all Negative (Nil). A pus cell count above 5 HPF indicates possible urinary tract infection (UTI) or inflammation requiring medical evaluation."
+    },
+    {
+      type: "table",
+      title: "Urine Routine & Microscopy (Urine R/M) Reference Values (NIH MedlinePlus)",
+      headers: ["Parameter", "Examination Category", "Standard Normal Value", "Clinical Significance of Abnormalities"],
+      rows: [
+        ["Color", "Physical", "Pale Yellow to Amber", "Red/brown (hematuria), deep yellow (dehydration/jaundice)"],
+        ["Transparency / Appearance", "Physical", "Clear", "Cloudy or turbid (presence of WBCs, bacteria, crystals)"],
+        ["Specific Gravity", "Physical", "1.005 – 1.030", "Kidney concentrating ability; low in high hydration, high in dehydration"],
+        ["pH", "Chemical", "4.5 – 8.0 (Avg 5.5–6.5)", "Acidic vs alkaline balance influenced by diet and bacteria"],
+        ["Protein / Albumin", "Chemical", "Negative / Nil", "Trace to positive indicates glomerular leakage or fever"],
+        ["Glucose / Sugar", "Chemical", "Negative / Nil", "Glucosuria occurs when blood glucose exceeds renal threshold (~180 mg/dL)"],
+        ["Ketones", "Chemical", "Negative / Nil", "Present in prolonged fasting, starvation, or ketoacidosis"],
+        ["Pus Cells (WBCs)", "Microscopic", "0 – 5 / HPF", ">5 / HPF (pyuria) strongly suggests UTI or urinary tract inflammation"],
+        ["Red Blood Cells (RBCs)", "Microscopic", "0 – 2 / HPF", ">2 / HPF indicates microscopic hematuria (stones, infection, trauma)"],
+        ["Epithelial Cells", "Microscopic", "Few (0 – 5 / HPF)", "Moderate to numerous indicates urethral contamination or tubular shedding"],
+        ["Casts & Crystals", "Microscopic", "Nil to occasional normal crystals", "Granular/cellular casts suggest renal parenchymal disease"],
+        ["Bacteria", "Microscopic", "Nil", "Significant bacteria suggests active infection"]
+      ]
+    },
     {
       type: "paragraph",
       text: "A urine routine test is one of the cheapest and most informative tests there is. A single sample can hint at a urinary infection, kidney trouble, diabetes, or liver problems. This guide explains what the report contains, the normal values, what each abnormal finding can mean, and how to give a sample that won't need repeating.",
@@ -7219,6 +7281,516 @@ export const blogs = [
     serviceName: "Lipid Profile Test",
   }
 }
+,
+// ==========================================
+// WINNABLE QUERY TARGET 2: WIDAL VS TYPHIDOT
+// ==========================================
+{
+  id: 16,
+  slug: "widal-vs-typhidot-test",
+  title: "Widal vs Typhidot Test: Which Is Better & Differences",
+  excerpt:
+    "Widal vs Typhidot test: compare accuracy, testing day (Day 2 vs Day 7), Widal full form, Typhidot IgM positive meaning, and normal titers for typhoid fever.",
+  category: "Health Tips",
+  author: {
+    name: SITE_CONFIG.fullName,
+    image: SITE_CONFIG.logo,
+  },
+  publishedAt: "2026-11-30T08:00:00.000Z",
+  updatedAt: "2026-11-30T08:00:00.000Z",
+  readingTime: "11 min read",
+  coverImage: "/blogs/typhoid-test-guide.webp",
+  featured: true,
+  relatedPackages: [
+    "fever-panel-basic",
+    "fever-panel-advance",
+    "monsoon-gastro-infection-panel",
+    "health-checkup-camp",
+  ],
+  relatedTests: [
+    "widal-test",
+    "typhidot-test",
+    "cbc-test",
+    "dengue-test",
+    "mp-antigen-test",
+    "stool-examination",
+  ],
+  seo: {
+    title: "Widal vs Typhidot Test: Which Is Better & Differences",
+    description:
+      "Widal vs Typhidot test: compare accuracy, testing day (Day 2 vs Day 7), Widal full form, Typhidot IgM positive meaning, and normal titers for typhoid fever.",
+    keywords: [
+      "widal vs typhidot",
+      "widal test vs typhidot which is better",
+      "typhidot vs widal",
+      "difference between widal and typhidot",
+      "widal full form",
+      "typhidot igm positive means",
+      "typhoid normal range",
+      "typhoid blood test",
+      "widal test positive meaning",
+      "typhoid test in Panchkula",
+    ],
+  },
+  quickInfo: {
+    "Comparison Focus": "Widal (Agglutination) vs Typhidot (IgM/IgG)",
+    price: getTestPrice("widal-test"),
+    sample: "Blood (Serum)",
+    fasting: "Not Required",
+    reportTime: "Same Day",
+    homeCollection: "Available in Panchkula",
+    recommendedFor: "Persistent Fever, Chills, Headache, Abdominal Pain, Suspected Enteric Fever",
+    booking: "Online / Phone / WhatsApp",
+  },
+  tags: [
+    "Widal vs Typhidot",
+    "Typhoid Test",
+    "Widal Test",
+    "Typhidot Test",
+    "Enteric Fever",
+    "Typhoid Normal Range",
+    "Fever Blood Test",
+    "Blood Tests",
+    "Panchkula",
+    "Home Sample Collection",
+  ],
+  content: [
+    {
+      type: "answer",
+      title: "Direct Answer: Widal vs Typhidot - Which Is Better?",
+      text: "Typhidot is generally more reliable and clinically preferred during the first week of fever (Days 2 to 5) because it detects early IgM antibodies specific to Salmonella Typhi. In contrast, the Widal test measures agglutinating antibodies that typically only become detectable after 7 to 10 days of continuous fever. However, in endemic regions like India, prior infections or vaccinations can cause baseline positive Widal titers, and a blood culture remains the gold standard for definitive diagnosis."
+    },
+    {
+      type: "paragraph",
+      text: "When facing a persistent, step-ladder fever with severe fatigue and headache, doctors frequently prescribe either a Widal test or a Typhidot test to evaluate for enteric fever (typhoid). Patients often wonder which test is more accurate, when each test should be performed, and what IgM or antibody titer results mean. This guide provides a direct side-by-side comparison matrix based on clinical guidelines from the WHO, CDC, and ICMR."
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Widal vs Typhidot Test: Side-by-Side Comparison Matrix"
+    },
+    {
+      type: "table",
+      title: "Comprehensive Comparison: Widal Agglutination vs Typhidot Rapid Assay",
+      headers: ["Diagnostic Feature", "Widal Test", "Typhidot Test", "Clinical Significance"],
+      rows: [
+        ["Testing Method", "Tube or Slide Agglutination Assay", "Dot ELISA / Immunochromatographic Rapid Assay", "Typhidot uses modern recombinant membrane proteins"],
+        ["Target Detected", "Agglutinating antibodies to S. Typhi O & H antigens", "Specific IgM and IgG antibodies to 50 kDa OMP", "Typhidot separates acute (IgM) from past (IgG) infection"],
+        ["Optimal Testing Day", "Day 7 to 10 onwards of continuous fever", "Early phase: Day 2 to 5 of fever onset", "Typhidot detects typhoid much earlier in the illness"],
+        ["Significant Reference Titer", "Titer ≥ 1:160 in endemic areas (or 4-fold rise)", "IgM Positive (indicates active acute infection)", "Single Widal titer of 1:80 is often borderline in India"],
+        ["Turnaround Time", "Typically same day (4–6 hours)", "Rapid result (30 minutes to 2 hours)", "Both tests offer prompt turnaround"],
+        ["Cross-Reactivity Risk", "High (cross-reacts with malaria, dengue, enterobacteria)", "Lower (higher specificity for S. Typhi OMP)", "Clinical symptom correlation is always required"],
+        ["Confirmatory Standard", "Paired sera 7-10 days apart (4-fold rise)", "Blood Culture (isolated during week 1)", "Blood culture remains the clinical gold standard"]
+      ]
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "What Is Widal Test & Widal Full Form (वि Vidal टेस्ट क्या है)"
+    },
+    {
+      type: "paragraph",
+      text: "The Widal test does not have an acronym full form; it is named after Georges-Fernand Widal, the French bacteriologist who invented it in 1896. The test mixes your blood serum with standardized bacterial suspensions of Salmonella enterica serotype Typhi O (somatic body antigen) and H (flagellar antigen), as well as Paratyphi AH and BH antigens."
+    },
+    {
+      type: "paragraph",
+      text: "If antibodies are present in your blood, clumping (agglutination) occurs. The result is expressed as a dilution ratio (e.g. 1:40, 1:80, 1:160, 1:320). In non-endemic countries, a titer of 1:80 might be suggestive, but across northern India and the Tricity region, baseline healthy individuals frequently carry background titers of 1:40 or 1:80 due to past exposures. Therefore, clinical guidelines typically consider an O or H titer of 1:160 or greater—or a four-fold rising titer between two samples drawn 7 days apart—as clinically meaningful."
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "What Is Typhidot Test & What Does IgM Positive Mean?"
+    },
+    {
+      type: "paragraph",
+      text: "The Typhidot test is a qualitative serological test designed to overcome the timing limitations of the Widal test. It tests for antibodies against a 50 kilodalton outer membrane protein (OMP) of Salmonella Typhi and reports IgM and IgG separately:"
+    },
+    {
+      type: "list",
+      items: [
+        "Typhidot IgM Positive: Indicates acute, active typhoid infection. IgM antibodies typically appear as early as the 2nd or 3rd day of fever.",
+        "Typhidot IgG Positive: Indicates past infection or late convalescent stage. IgG antibodies can persist in the bloodstream for months or years.",
+        "Both IgM and IgG Positive: Indicates acute typhoid fever in an individual who is mounting a mature antibody response or has had prior exposure.",
+        "Both IgM and IgG Negative: No detectable typhoid antibodies. If high fever persists, repeat testing or alternative diagnostic investigations (such as blood culture, CBC, or malaria/dengue screening) are advised."
+      ]
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Typhoid Normal Range & How to Read Your Lab Report"
+    },
+    {
+      type: "paragraph",
+      text: "Unlike biochemical blood tests that produce continuous numerical values (such as blood glucose or creatinine), typhoid tests produce antibody titers or qualitative reactive/non-reactive results:"
+    },
+    {
+      type: "list",
+      items: [
+        "Normal / Negative Widal Result: Titers below 1:80 for both S. Typhi O and S. Typhi H antigens.",
+        "Borderline Widal Result: Titers of 1:80 (often reflects past exposure, vaccination, or early infection; requires re-evaluation).",
+        "Positive / Significant Widal Result: Titers of 1:160 or 1:320 or higher, especially when correlated with progressive fever, headache, and abdominal discomfort.",
+        "Normal Typhidot Result: Non-reactive (Negative) for both IgM and IgG bands."
+      ]
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "When to See a Doctor: Critical Enteric Fever Warning Signs"
+    },
+    {
+      type: "warning",
+      title: "When to See a Doctor Immediately",
+      text: "Typhoid fever is caused by invasive Salmonella bacteria that can lead to intestinal ulceration, gastrointestinal bleeding, or perforation if untreated. Consult a doctor promptly if you have a fever lasting over 3 days that progressively rises in the evening, severe stomach pain, persistent vomiting, dark or bloody stools, extreme weakness, or confusion. Treatment requires specific antibiotics prescribed by a physician based on local resistance patterns. Never take antibiotics without medical evaluation."
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Sample Collection, Fasting & Laboratory Processing"
+    },
+    {
+      type: "paragraph",
+      text: "Neither Widal nor Typhidot requires overnight fasting. A small venous blood sample (3–5 mL) is drawn into a standard red-top or gold-top serum separator tube. For residents of Panchkula, Shyam Budget Friendly Labs provides safe doorstep sample collection by trained phlebotomists, with testing processed at a partner laboratory and digital reports sent directly to your WhatsApp."
+    },
+    {
+      type: "references",
+      items: [
+        {
+          title: "WHO Guidelines for the Diagnosis and Treatment of Typhoid Fever",
+          url: "https://www.who.int/publications/i/item/WHO-V-B-03.07",
+          publisher: "World Health Organization (WHO)"
+        },
+        {
+          title: "Typhoid Fever Clinical Information & Diagnostic Testing",
+          url: "https://www.cdc.gov/typhoid-fever/hcp/clinical-overview/",
+          publisher: "Centers for Disease Control and Prevention (CDC)"
+        },
+        {
+          title: "Standard Treatment Guidelines: Enteric Fever",
+          url: "https://main.icmr.nic.in/",
+          publisher: "Indian Council of Medical Research (ICMR)"
+        }
+      ]
+    },
+    {
+      type: "interlinking",
+      title: "Related Diagnostic Tests & Local Booking",
+      description: "Explore complementary fever screening tests and diagnostic services in Panchkula:",
+      items: [
+        {
+          title: "Widal Typhoid Test (₹200)",
+          description: "Check Widal test details, agglutination titers, and book doorstep sample collection in Panchkula.",
+          href: "/tests/widal-test"
+        },
+        {
+          title: "Typhidot Test (₹400)",
+          description: "Rapid IgM & IgG antibody screening for early typhoid fever diagnosis.",
+          href: "/tests/typhidot-test"
+        },
+        {
+          title: "Malaria MP Antigen Test (₹150)",
+          description: "Rapid antigen screen for Plasmodium vivax and falciparum parasites.",
+          href: "/tests/mp-antigen-test"
+        },
+        {
+          title: "Complete Blood Count (CBC) (₹200)",
+          description: "Measures WBC count and platelets to assess systemic infection severity.",
+          href: "/tests/cbc-test"
+        },
+        {
+          title: "Diagnostic Centre in Panchkula",
+          description: "Visit our Sector 21 collection booth or book home sample collection across Panchkula.",
+          href: "/locations/panchkula"
+        }
+      ]
+    }
+  ],
+  faq: [
+    {
+      question: "Widal test aur Typhidot test mein kaun sa better hai?",
+      answer: "Bukhar ke pehle 2 se 5 dinon mein Typhidot test behtar mana jata hai kyunki ye shuruaati IgM antibodies ko detect karta hai. Widal test bukhar ke 7 se 10 din baad zyada asardaar hota hai. Dono reports ko doctor se dikhana zaroori hai."
+    },
+    {
+      question: "Widal test ka full form kya hota hai aur ye kab karwaya jata hai?",
+      answer: "Widal test ka koi full form nahi hai; ye iske khojkarta Dr. Georges-Fernand Widal ke naam par hai. Agar 5-7 dinon se lagatar tezz bukhar (step-ladder fever) ho, to doctor Widal test likhte hain."
+    },
+    {
+      question: "Typhidot IgM positive aane ka kya matlab hota hai?",
+      answer: "Typhidot IgM positive ka matlab hai ki aapke khoon mein typhoid bacteria (Salmonella Typhi) ke khilaf shuruaati antibodies payi gayi hain, jo haliya ya active infection ki taraf ishara karti hain. Turant physician se consult karein."
+    },
+    {
+      question: "Widal test mein 1:80 ya 1:160 normal range kya hoti hai?",
+      answer: "India mein 1:40 ya 1:80 titer aksar purane infection ya baseline immunity ki wajah se normal ho sakta hai. Jab S. Typhi O ya H titer 1:160 ya usse zyada ho, tab doctor ise clinical typhoid maankar antibiotic treatment shuru karte hain."
+    },
+    {
+      question: "Typhoid test ke liye khali pet (fasting) rehna zaroori hai?",
+      answer: "Nahi, Widal aur Typhidot dono tests ke liye fasting ki bilkul zaroorat nahi hoti. Ye din ke kisi bhi samay normal khana khane ke baad karwaya ja sakta hai."
+    },
+    {
+      question: "Panchkula mein Typhidot aur Widal test price kitna hai aur report kab milti hai?",
+      answer: "Shyam Labs mein Widal test ₹200 aur Typhidot test ₹400 mein available hai. Panchkula mein home sample collection ki suvidha hai aur digital report same day WhatsApp par mil jati hai."
+    }
+  ],
+  cta: {
+    title: "Book Typhoid Blood Test in Panchkula",
+    description: "Accurate Widal and Typhidot testing with doorstep blood collection in Panchkula and same-day digital reports.",
+    buttonText: "Book Test via WhatsApp",
+    whatsappText: "Hi, I want to book a typhoid blood test in Panchkula.",
+    features: ["Home Collection in Panchkula", "Same-Day Reports", "Affordable Rates", "Partner Lab Processing"],
+    serviceLink: "/tests/typhidot-test",
+    serviceName: "Typhidot & Widal Test"
+  }
+},
+
+// ==========================================
+// WINNABLE QUERY TARGET 3: FBS VS PPBS VS RBS
+// ==========================================
+{
+  id: 17,
+  slug: "fbs-rbs-ppbs-normal-range",
+  title: "FBS, PPBS & RBS Normal Range: Differences & Chart",
+  excerpt:
+    "FBS, PPBS and RBS blood sugar test normal ranges chart. Learn full forms, fasting hours, postprandial levels, random glucose values, and diabetes thresholds.",
+  category: "Health Tips",
+  author: {
+    name: SITE_CONFIG.fullName,
+    image: SITE_CONFIG.logo,
+  },
+  publishedAt: "2026-11-30T08:00:00.000Z",
+  updatedAt: "2026-11-30T08:00:00.000Z",
+  readingTime: "10 min read",
+  coverImage: "/blogs/blood-sugar-test-guide.webp",
+  featured: true,
+  relatedPackages: [
+    "fasting-blood-sugar",
+    "random-blood-sugar",
+    "essential-health-tests",
+    "swasthya-mitra-basic",
+  ],
+  relatedTests: [
+    "blood-sugar-test",
+    "hba1c-test",
+    "glucose-tolerance-test",
+    "lipid-profile",
+    "kidney-function-test",
+    "urine-examination",
+  ],
+  seo: {
+    title: "FBS, PPBS & RBS Normal Range: Differences & Chart",
+    description:
+      "FBS, PPBS and RBS blood sugar test normal ranges chart. Learn full forms, fasting hours, postprandial levels, random glucose values, and diabetes thresholds.",
+    keywords: [
+      "fbs rbs ppbs normal range",
+      "fbs vs rbs vs ppbs",
+      "rbs vs ppbs",
+      "fbs rbs meaning",
+      "ppbs full form",
+      "fbs full form",
+      "blood sugar normal range chart",
+      "fasting blood sugar normal range",
+      "postprandial blood sugar normal range",
+      "random blood sugar normal range",
+      "blood sugar test in Panchkula",
+    ],
+  },
+  quickInfo: {
+    "Comparison Focus": "FBS (Fasting) vs PPBS (Post-Meal) vs RBS (Random)",
+    price: getTestPrice("blood-sugar-test"),
+    sample: "Blood (Fluoride Plasma)",
+    fasting: "FBS: 8-10 Hours; PPBS: 2 Hours Post-Meal; RBS: None",
+    reportTime: "Same Day",
+    homeCollection: "Available in Panchkula",
+    recommendedFor: "Diabetes Screening, Frequent Thirst, Increased Urination, Annual Checkup",
+    booking: "Online / Phone / WhatsApp",
+  },
+  tags: [
+    "FBS Test",
+    "PPBS Test",
+    "RBS Test",
+    "Blood Sugar Normal Range",
+    "Diabetes Screening",
+    "HbA1c",
+    "Blood Tests",
+    "Panchkula",
+    "Home Sample Collection",
+  ],
+  content: [
+    {
+      type: "answer",
+      title: "Direct Answer: FBS vs PPBS vs RBS Normal Ranges",
+      text: "Fasting Blood Sugar (FBS, 8–10 hour fast) normal range is 70 to 99 mg/dL. Postprandial Blood Sugar (PPBS, exactly 2 hours after a meal) normal range is less than 140 mg/dL. Random Blood Sugar (RBS, tested at any time) normal range is under 140 mg/dL in healthy individuals. A fasting reading between 100 and 125 mg/dL indicates prediabetes, while an FBS of 126 mg/dL or higher on repeat tests indicates diabetes."
+    },
+    {
+      type: "paragraph",
+      text: "Blood glucose testing is essential for monitoring metabolism, detecting prediabetes, and managing diabetes. However, doctor lab slips frequently list abbreviations such as FBS, PPBS, and RBS without explaining the exact differences. Understanding what each term stands for, how to prepare, and what the numbers mean ensures accurate test results."
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Blood Sugar Reference Chart: FBS vs PPBS vs RBS vs HbA1c"
+    },
+    {
+      type: "table",
+      title: "Standard Blood Sugar Reference Intervals (American Diabetes Association)",
+      headers: ["Test Type", "Full Form", "Fasting Protocol", "Normal Value", "Prediabetes Range", "Diabetes Diagnostic Cutoff"],
+      rows: [
+        ["FBS", "Fasting Blood Sugar", "8 to 10 hours overnight fasting", "70 – 99 mg/dL", "100 – 125 mg/dL", "≥ 126 mg/dL (confirmed on repeat)"],
+        ["PPBS", "Postprandial Blood Sugar", "Exactly 2 hours after meal", "< 140 mg/dL", "140 – 199 mg/dL", "≥ 200 mg/dL"],
+        ["RBS", "Random Blood Sugar", "No fasting (drawn anytime)", "< 140 mg/dL", "140 – 199 mg/dL", "≥ 200 mg/dL (with symptoms)"],
+        ["HbA1c", "Glycated Hemoglobin", "No fasting (3-month average)", "< 5.7%", "5.7% – 6.4%", "≥ 6.5%"]
+      ]
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "FBS Full Form & Overnight Fasting Rules"
+    },
+    {
+      type: "paragraph",
+      text: "FBS stands for Fasting Blood Sugar. It evaluates your baseline plasma glucose after your digestive system has rested for 8 to 10 hours overnight. During this fasting window, your liver continuously produces a baseline level of glucose, and your pancreas releases basal insulin to keep levels in equilibrium."
+    },
+    {
+      type: "list",
+      items: [
+        "Fasting Duration: 8 to 10 hours of overnight fasting is recommended. Do not fast for longer than 12 hours, as starvation can paradoxically alter metabolic readings.",
+        "Water Allowed: You can drink plain drinking water freely. Avoid tea, coffee, milk, lemon water, juices, and cigarettes before the blood draw.",
+        "Medications: Take regular morning medications only as instructed by your doctor (especially diabetes medications, which are usually taken with or after breakfast)."
+      ]
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "PPBS Full Form & 2-Hour Post-Meal Protocol"
+    },
+    {
+      type: "paragraph",
+      text: "PPBS stands for Postprandial Blood Sugar. The term 'postprandial' originates from the Latin post (after) and prandium (meal). It measures how your pancreas responds to a dietary glucose challenge."
+    },
+    {
+      type: "list",
+      items: [
+        "Exact Timing: The 2-hour countdown begins from your very first bite of food, not when you finish eating.",
+        "Standard Meal: Eat your routine breakfast or lunch. Do not skip meals or consume an abnormally high-sugar feast unless undergoing an oral glucose tolerance test (OGTT).",
+        "During the 2 Hours: Avoid snacking, chewing gum, drinking sweet beverages, or engaging in intense strenuous exercise during the waiting period."
+      ]
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "RBS Meaning & Random Blood Glucose Testing"
+    },
+    {
+      type: "paragraph",
+      text: "RBS stands for Random Blood Sugar. It can be measured at any point during the day regardless of when meals were consumed. In healthy adults, insulin production keeps random blood sugar under 140 mg/dL throughout the day. While an RBS cannot formally diagnose prediabetes because meal timing is uncontrolled, a random value of 200 mg/dL or higher in someone experiencing classic symptoms (polyuria, polydipsia, unexplained weight loss) strongly points to diabetes and warrants an immediate fasting or HbA1c test."
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "When to See a Doctor for High or Low Blood Sugar"
+    },
+    {
+      type: "warning",
+      title: "Medical Safety & Clinical Consultation",
+      text: "Diagnostic test results represent screening indicators and must be evaluated alongside clinical history. If your FBS is 100 mg/dL or higher, your PPBS exceeds 140 mg/dL, or your HbA1c is above 5.7%, schedule an evaluation with a physician. Immediate medical attention is required if you experience symptoms of hypoglycemia (tremors, sweating, dizziness, rapid heartbeat, confusion) or severe hyperglycemia (extreme thirst, blurry vision, confusion, shortness of breath). Never start, stop, or adjust diabetes prescription medications without a doctor's guidance."
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Sample Collection & Testing in Panchkula"
+    },
+    {
+      type: "paragraph",
+      text: "Blood sugar tests are performed using grey-top sodium fluoride tubes to inhibit glycolysis (the natural breakdown of glucose by blood cells after collection). Shyam Budget Friendly Labs provides doorstep blood sugar collection in Panchkula at ₹49, with digital reports delivered on WhatsApp within hours."
+    },
+    {
+      type: "references",
+      items: [
+        {
+          title: "American Diabetes Association (ADA) Standards of Care in Diabetes",
+          url: "https://diabetesjournals.org/care/issue/47/Supplement_1",
+          publisher: "American Diabetes Association (ADA)"
+        },
+        {
+          title: "Blood Glucose Test Overview & Normal Ranges",
+          url: "https://medlineplus.gov/lab-tests/blood-glucose-test/",
+          publisher: "NIH MedlinePlus"
+        },
+        {
+          title: "Diagnosis and Classification of Diabetes Mellitus",
+          url: "https://www.who.int/publications/i/item/9789241599290",
+          publisher: "World Health Organization (WHO)"
+        }
+      ]
+    },
+    {
+      type: "interlinking",
+      title: "Related Diabetes Investigations & Local Booking",
+      description: "Explore complementary metabolic and diabetes screening tests in Panchkula:",
+      items: [
+        {
+          title: "Blood Sugar Test (FBS / PPBS) (₹49)",
+          description: "Routine blood glucose screening with convenient doorstep sample collection in Panchkula.",
+          href: "/tests/blood-sugar-test"
+        },
+        {
+          title: "HbA1c Test (3-Month Sugar) (₹350)",
+          description: "Measures average glycated hemoglobin over 90 days without fasting requirements.",
+          href: "/tests/hba1c-test"
+        },
+        {
+          title: "Lipid Profile (Cholesterol) (₹450)",
+          description: "Comprehensive cardiovascular risk assessment for diabetes patients.",
+          href: "/tests/lipid-profile"
+        },
+        {
+          title: "Kidney Function Test (KFT) (₹500)",
+          description: "Screens for diabetic nephropathy and kidney health via creatinine and BUN.",
+          href: "/tests/kidney-function-test"
+        },
+        {
+          title: "Diagnostic Centre in Panchkula",
+          description: "Booth No. 199, Sector 21, Panchkula. Walk-in and doorstep phlebotomy services.",
+          href: "/locations/panchkula"
+        }
+      ]
+    }
+  ],
+  faq: [
+    {
+      question: "FBS, PPBS aur RBS mein kya mukhya antar hai?",
+      answer: "FBS subah 8-10 ghante bina khaye (fasting) kiya jata hai. PPBS khana khane ke theek 2 ghante baad hota hai. RBS din ke kisi bhi time bina fasting ke kiya ja sakta hai."
+    },
+    {
+      question: "FBS test ke liye kitne ghante fasting karni hoti hai?",
+      answer: "FBS ke liye 8 se 10 ghante ki overnight fasting zaroori hai. Fasting ke dauran aap paani pee sakte hain, lekin chai, coffee, nashta ya juice bilkul na lein."
+    },
+    {
+      question: "PPBS test ke liye 2 ghante ka time kab se calculate hota hai?",
+      answer: "PPBS ka 2 ghante ka time khane ki pehli bite (first bite) se shuru hota hai, na ki khana khatam hone ke baad se. 2 ghante tak kuch aur khaye-piye nahi (sivaye thode paani ke)."
+    },
+    {
+      question: "Agar fasting blood sugar 110 ya 120 aaye to kya ye diabetes hai?",
+      answer: "FBS 100 se 125 mg/dL ko prediabetes kaha jata hai. Agar FBS 126 mg/dL ya usse zyada aaye, to doctor doosre din repeat test ya HbA1c test karwake diabetes confirm karte hain."
+    },
+    {
+      question: "Random blood sugar (RBS) normal kitna hona chahiye?",
+      answer: "Ek healthy vyakti ka RBS din bhar 140 mg/dL se kam rehta hai. Agar RBS 200 mg/dL se upar aaye aur saath mein zyada pyaas ya baar-baar peshab aane ke lakshan hon, to turant doctor se milein."
+    },
+    {
+      question: "Panchkula mein blood sugar test price kitna hai aur ghar par sample kaise book karein?",
+      answer: "Shyam Labs mein Blood Sugar test (FBS/PPBS/RBS) sirf ₹49 mein available hai. Panchkula mein doorstep phlebotomist visit book kar sakte hain aur digital report WhatsApp par milti hai."
+    }
+  ],
+  cta: {
+    title: "Book Blood Sugar Test in Panchkula",
+    description: "Fast, accurate blood glucose testing at ₹49 with convenient doorstep sample collection in Panchkula.",
+    buttonText: "Book Blood Sugar Test",
+    whatsappText: "Hi, I want to book a blood sugar test in Panchkula.",
+    features: ["Home Collection in Panchkula", "Accurate Reagents", "Same-Day Reports", "Partner Lab Processing"],
+    serviceLink: "/tests/blood-sugar-test",
+    serviceName: "Blood Sugar Test"
+  }
+}
+
 ];
 
 /*

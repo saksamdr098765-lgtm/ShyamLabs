@@ -146,7 +146,7 @@ export default function DiagnosticTechnology() {
         >
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              "Certified Laboratory",
+              "Partner Lab Processing",
               "Fast Reporting",
               "Home Collection",
               "Patient-First Care",

@@ -75,3 +75,18 @@ All hardcoded patient testimonials and unverified "4.9 Average Patient Rating" h
 
 ### Client Decision Needed
 Client to provide the direct Google Business Profile Maps review URL (e.g. `https://g.page/r/.../review`) to enable the "Review Us on Google" CTA for authentic patient feedback.
+
+---
+
+## 6. Doorstep Service Coverage & Geography Confirmation
+
+### Current Status in Codebase
+Default service area is configured strictly to:
+- `confirmedServiceAreas: ["Panchkula"]`
+
+Public homepage H1 subline and meta descriptions have been reworded with neutral copy that avoids promising doorstep collection across Chandigarh, Mohali, or Zirakpur unless confirmed in config:
+- **Live Copy:** *"Home sample collection in Panchkula. Chandigarh, Mohali and Zirakpur on request."*
+
+### Client Decision Needed
+- Confirm whether doorstep sample collection is routinely available with dedicated phlebotomists in Chandigarh, Mohali, and Zirakpur.
+- Once confirmed, these cities can be enabled in `SITE_CONFIG.confirmedServiceAreas: ["Panchkula", "Chandigarh", "Mohali", "Zirakpur"]` to update sitewide service promises.

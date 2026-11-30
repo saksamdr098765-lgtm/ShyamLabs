@@ -80,7 +80,7 @@ export default function PackageCard({ pkg, featured = false }) {
                 {pkg.category || "Health Checkup"}
               </span>
 
-              {pkg.rating && (
+              {SITE_CONFIG.trustFlags?.testimonialsVerified && pkg.rating && (
                 <span className="flex items-center gap-0.5 text-[10px] font-bold text-slate-700">
                   <FiStar className="text-amber-400 fill-amber-400" size={10} />
                   {pkg.rating}

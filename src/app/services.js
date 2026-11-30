@@ -1419,8 +1419,8 @@ keywords: [
   ],
 
   procedure: [
-    "A certified phlebotomist collects a blood sample.",
-    "The sample is processed using advanced laboratory analyzers.",
+    "A trained phlebotomist collects a blood sample.",
+    "The sample is processed at a partner laboratory.",
     "Vitamin B12 concentration is measured.",
     "Results are reviewed by laboratory professionals.",
     "Digital reports are shared within 24 hours."

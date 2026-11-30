@@ -14,12 +14,13 @@ export function getBlogSchema(blog) {
       headline: blog.title,
       description: blog.excerpt,
       image: [`${SITE_CONFIG.url}${blog.coverImage}`],
-      datePublished: blog.publishedAt,
-      dateModified: blog.updatedAt || blog.publishedAt,
+      datePublished: blog.publishedAt ? new Date(blog.publishedAt).toISOString() : "2026-09-05T08:00:00.000Z",
+      dateModified: blog.updatedAt ? new Date(blog.updatedAt).toISOString() : (blog.publishedAt ? new Date(blog.publishedAt).toISOString() : "2026-11-30T08:00:00.000Z"),
       inLanguage: "en-IN",
       author: {
-        "@type": "Person",
-        name: blog.author?.name || SITE_CONFIG.name,
+        "@type": "Organization",
+        name: SITE_CONFIG.fullName,
+        url: SITE_CONFIG.url,
       },
       publisher: {
         "@type": "MedicalOrganization",

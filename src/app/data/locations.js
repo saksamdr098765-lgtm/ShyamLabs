@@ -125,7 +125,7 @@ At Shyam Budget Friendly Labs, we focus on delivering accurate diagnostics, affo
       {
         title: "Book Your Test",
         description:
-          "Book pathology tests from the comfort of your home with quick sample collection, certified testing, and fast report delivery."
+          "Book pathology tests from the comfort of your home with quick sample collection, reliable diagnostic testing, and fast report delivery."
       },
       {
         title: "Schedule Home Collection",
@@ -135,7 +135,7 @@ At Shyam Budget Friendly Labs, we focus on delivering accurate diagnostics, affo
       {
         title: "Sample Collection",
         description:
-          "Certified phlebotomists follow strict safety and hygiene standards during every collection visit."
+          "Trained phlebotomists follow strict safety and hygiene standards during every collection visit."
       },
       {
         title: "Receive Digital Reports",
@@ -190,7 +190,7 @@ At Shyam Budget Friendly Labs, we focus on delivering accurate diagnostics, affo
       title: "Doorstep Blood Collection in Chandigarh",
       content: [
         "Our home sample collection service allows patients to schedule blood tests from their homes without waiting at diagnostic centres.",
-        "Certified phlebotomists follow strict safety and hygiene standards during every collection visit."
+        "Trained phlebotomists follow strict safety and hygiene standards during every collection visit."
       ]
     },
     {
@@ -201,7 +201,7 @@ At Shyam Budget Friendly Labs, we focus on delivering accurate diagnostics, affo
       ]
     },
     {
-      title: "Why Chandigarh Patients Choose Our Lab",
+      title: "Why Chandigarh Patients Choose Shyam Labs",
       content: [
         "Affordable pricing, accurate reporting, modern testing processes, and reliable customer support make us a preferred diagnostic partner.",
         "Our focus on convenience and quality healthcare helps patients receive timely diagnostic insights."
@@ -353,7 +353,7 @@ At Shyam Budget Friendly Labs, we focus on delivering accurate diagnostics, affo
     "Affordable Blood Tests & Home Sample Collection in Chandigarh",
 
   heroSubtitle:
-    "Book pathology tests from the comfort of your home with quick sample collection, certified testing, and fast report delivery."
+    "Book pathology tests from the comfort of your home with quick sample collection, reliable diagnostic testing, and fast report delivery."
 },
 {
   id: 2,
@@ -556,7 +556,7 @@ At Shyam Budget Friendly Labs, we focus on affordable pricing, dependable diagno
     },
 
     {
-      title: "Why Ambala Patients Choose Our Lab",
+      title: "Why Ambala Patients Choose Shyam Labs",
       content: [
         "Affordable pricing, dependable pathology reporting, professional sample collection, and convenient digital report delivery make our services accessible to individuals and families.",
         "We focus on patient comfort, service convenience, and reliable diagnostic support throughout Ambala and surrounding areas."
@@ -1429,44 +1429,50 @@ Shyam Budget Friendly Labs is committed to making quality diagnostic testing aff
   city: "Panchkula",
   state: "Haryana",
 
-  title: "Blood Test in Panchkula",
+  title: "Blood Test in Panchkula: Home Collection | Shyam Labs",
 
   shortDescription:
-    "Looking for a blood test in Panchkula? Shyam Budget Friendly Labs offers affordable pathology services, home sample collection, CBC tests, thyroid tests, diabetes screening, vitamin tests, and full body health checkups with accurate reports.",
-
- 
+    "Book blood tests in Panchkula at Booth 199, Sector 21. Affordable CBC (₹200), Thyroid, Lipid, HbA1c, and doorstep sample collection in Panchkula.",
 
   hours: SITE_CONFIG.hours,
 
   areas: [
+    "Sector 21",
     "Sector 5",
     "Sector 7",
     "Sector 8",
     "Sector 10",
     "Sector 11",
     "Sector 12",
+    "Sector 20",
     "MDC Sector 4",
     "MDC Sector 5",
-    "Peer Muchalla",
-    "Kalka",
     "Pinjore",
-    "Sector 20"
+    "Kalka"
   ],
 
   services: [
     "cbc-test",
-    "thyroid-test-panchkula",
-    "vitamin-d-test-panchkula",
+    "thyroid-profile-test",
+    "lipid-profile",
+    "blood-sugar-test",
     "hba1c-test",
-   
+    "vitamin-d-test",
+    "vitamin-b12-test",
+    "kidney-function-test",
+    "liver-function-test",
+    "mp-antigen-test",
+    "widal-test",
+    "typhidot-test",
+    "urine-examination"
   ],
 
   seo: {
     title:
-      "Blood Test in Panchkula | Home Sample Collection & Health Checkups",
+      "Blood Test in Panchkula: Home Collection | Shyam Labs",
 
     description:
-      "Looking for a blood test in Panchkula? Shyam Budget Friendly Labs offers affordable pathology services, home sample collection, CBC tests, thyroid tests, diabetes screening, vitamin tests, and full body health checkups with accurate reports.",
+      "Book diagnostic blood tests in Panchkula at Booth 199, Sector 21. Affordable CBC (₹200), Thyroid, Lipid, HbA1c & doorstep collection in Panchkula & Tricity.",
 
     keywords: [
       "Blood Test in Panchkula",
@@ -1474,45 +1480,42 @@ Shyam Budget Friendly Labs is committed to making quality diagnostic testing aff
       "Thyroid Test in Panchkula",
       "Vitamin D Test in Panchkula",
       "HbA1c Test Panchkula",
-      "Full Body Checkup Panchkula",
+      "Lipid Profile Panchkula",
       "Home Sample Collection Panchkula",
-      "Diagnostic Lab Near Me Panchkula"
+      "Diagnostic Centre Panchkula Sector 21",
+      "Pathology Lab in Panchkula"
     ]
   },
 
   overview: {
     heading:
-      "Affordable Blood Tests & Home Sample Collection in Panchkula",
+      "Diagnostic Blood Tests & Home Sample Collection in Panchkula",
 
     paragraphs: [
-      `Panchkula is one of Haryana's fastest-growing cities and an important part of the Chandigarh Tricity region. The city is known for its organized sectors, residential communities, healthcare facilities, educational institutions, and growing corporate workforce.
+      `Shyam Budget Friendly Labs operates its central collection centre at Booth No. 199, Sector 21, Panchkula (Near Doon Public School, 134117). We provide transparent pricing, professional sample collection, and convenient digital report delivery on WhatsApp for individuals, families, and senior citizens throughout Panchkula.`,
 
-As awareness about preventive healthcare continues to increase, more residents are choosing routine blood testing and annual health checkups to monitor their health. Conditions such as diabetes, thyroid disorders, cholesterol imbalance, vitamin deficiencies, liver disorders, and kidney-related health concerns have become increasingly important areas of preventive monitoring.`,
+      `Our Sector 21 centre is open Monday to Saturday from 08:00 AM to 08:00 PM for walk-in sample submission. For patients who prefer testing at home, we provide dedicated doorstep phlebotomy across Panchkula (with home collection in Chandigarh, Mohali, and Zirakpur available on request). Samples are collected using sterile, single-use vacuum collection tubes and processed at an accredited partner laboratory.`,
 
-      `Panchkula forms an important part of the Chandigarh Tricity region alongside Chandigarh and Mohali. The city has experienced significant residential and commercial growth and has become a preferred destination for families, professionals, retirees, and students seeking a well-planned urban environment and access to healthcare services.
+      `Most requested diagnostic blood tests in Panchkula include:
+• Complete Blood Count (CBC) — ₹200 (Measures Hb, RBC, WBC, and Platelet count)
+• Thyroid Profile (T3, T4, TSH) — ₹360 (Screens for hypo- and hyperthyroidism)
+• Lipid Profile (Cholesterol Panel) — ₹450 (Total Cholesterol, HDL, LDL, Triglycerides)
+• Fasting / Postprandial Blood Sugar — ₹49 (Routine glucose screening)
+• HbA1c (3-Month Sugar) — ₹350 (Glycated hemoglobin monitoring)
+• Vitamin D (25-OH) — ₹450 & Vitamin B12 — ₹400 (Nutritional deficiency assessment)
+• Kidney Function Test (KFT) — ₹500 & Liver Function Test (LFT) — ₹350
+• Rapid Fever Screening: Malaria MP Antigen (₹150), Widal (₹200), and Typhidot (₹400)`,
 
-Areas such as Sector 5, Sector 7, Sector 8, Sector 10, Sector 11, Sector 12, MDC, Peer Muchalla, Kalka, Pinjore, and Sector 20 continue to attract residents who increasingly prioritize preventive healthcare and routine medical screening.
-
-Modern lifestyle habits, sedentary work environments, changing dietary patterns, and increasing stress levels can contribute to health concerns such as diabetes, thyroid disorders, obesity, hypertension, cholesterol imbalance, vitamin deficiencies, liver disorders, and kidney-related conditions. Routine pathology testing can support early identification of potential health concerns and help patients discuss appropriate care with their healthcare providers.
-
-Shyam Budget Friendly Labs provides reliable pathology services throughout Panchkula, helping patients access diagnostic testing conveniently and affordably. Residents can book Complete Blood Count (CBC), Thyroid Profile, HbA1c Diabetes Tests, Vitamin D, Vitamin B12, Lipid Profile, Blood Sugar, Liver Function, Kidney Function, and Full Body Health Checkups through home sample collection.
-
-Our doorstep collection service is particularly convenient for busy professionals, senior citizens, women, families, and patients who prefer to avoid unnecessary travel to diagnostic centres. Patients can schedule appointments from home and receive reports digitally through WhatsApp, email, and online access.
-
-Preventive health screening has become increasingly important for Panchkula families. Regular testing helps monitor overall wellness while supporting the identification of diabetes, thyroid imbalance, nutritional deficiencies, cardiovascular risks, liver concerns, and kidney health issues.
-
-At Shyam Budget Friendly Labs, we focus on affordable pricing, professional sample collection, dependable diagnostics, and convenient digital report delivery. Our goal is to make quality pathology services accessible to residents across Panchkula and surrounding areas.`
+      `Booking your test is straightforward: call or WhatsApp us at +91 9914899300 to choose your test and select a convenient morning home collection time slot. Digital pathology reports are delivered directly to your WhatsApp and email typically within 24 hours.`
     ],
 
     highlights: [
-      "Convenient Home Sample Collection",
-      "Ideal for Busy Professionals",
-      "Comprehensive Health Screening",
-      "Affordable Health Packages",
-      "150+ Diagnostic Tests",
-      "Doorstep Sample Pickup",
-      "Online & WhatsApp Reports",
-      "30+ Panchkula Locations"
+      "Booth 199, Sector 21 Panchkula",
+      "Doorstep Home Sample Collection",
+      "Routine Tests Starting at ₹49",
+      "Same-Day Digital Reports on WhatsApp",
+      "Ideal for Senior Citizens & Families",
+      "Partner Laboratory Processing"
     ]
   },
 
@@ -1634,7 +1637,7 @@ At Shyam Budget Friendly Labs, we focus on affordable pricing, professional samp
     },
 
     {
-      title: "Why Panchkula Patients Choose Our Lab",
+      title: "Why Panchkula Patients Choose Shyam Labs",
       content: [
         "Affordable pricing, dependable reporting, professional sample collection, and responsive customer support make our diagnostic services convenient for individuals and families.",
         "Our focus on accessibility and quality healthcare helps patients receive timely diagnostic information without unnecessary travel."
@@ -2148,7 +2151,7 @@ At Shyam Budget Friendly Labs, we focus on accurate diagnostics, affordable pric
     "Affordable Blood Tests & Home Sample Collection in Mohali",
 
   heroSubtitle:
-    "Book diagnostic tests from your home with certified sample collection, accurate pathology testing, and fast online reports."
+    "Book diagnostic tests from your home with doorstep sample collection, reliable diagnostic testing, and fast online reports."
 },
 {
   id: 7,
@@ -2520,7 +2523,7 @@ At Shyam Budget Friendly Labs, our goal is to provide accurate diagnostics, affo
     "Affordable Blood Tests & Home Sample Collection in Zirakpur",
 
   heroSubtitle:
-    "Book reliable pathology tests from the comfort of your home with certified sample collection, affordable pricing, and fast online reports across Zirakpur."
+    "Book reliable pathology tests from the comfort of your home with doorstep sample collection, affordable pricing, and fast online reports across Zirakpur."
 },
 {
   id: 8,
@@ -2625,7 +2628,7 @@ Shyam Budget Friendly Labs proudly offers comprehensive pathology and diagnostic
 We provide a wide range of blood investigations including Complete Blood Count (CBC), Blood Sugar Tests, HbA1c Diabetes Monitoring, Thyroid Profile (T3, T4 & TSH), Vitamin D Test, Vitamin B12 Test, Lipid Profile, Liver Function Test (LFT), Kidney Function Test (KFT), Urine Routine Examination, Dengue Test, Malaria Test, Typhoid Test, Allergy Testing, Pregnancy Testing, and comprehensive Full Body Health Checkup Packages.
 
 
-Our trained and certified phlebotomists provide safe doorstep blood sample collection throughout Pinjore, ensuring a comfortable experience for senior citizens, children, working professionals, pregnant women, and patients with mobility challenges. Every sample is collected using strict hygiene protocols and transported under controlled conditions to maintain accuracy and reliability.
+Our trained phlebotomists provide safe doorstep blood sample collection throughout Pinjore, ensuring a comfortable experience for senior citizens, children, working professionals, pregnant women, and patients with mobility challenges. Every sample is collected using strict hygiene protocols and transported under controlled conditions to maintain accuracy and reliability.
 
 
 Patients receive accurate pathology reports digitally through WhatsApp, email, and secure online access, allowing doctors to review results quickly and begin treatment without unnecessary delays. Whether you require routine annual screening, preventive healthcare, chronic disease monitoring, or doctor-prescribed investigations, Shyam Budget Friendly Labs is committed to delivering dependable diagnostic services with professional care, affordable pricing, and complete convenience across Pinjore and nearby locations.
@@ -2693,7 +2696,7 @@ Patients receive accurate pathology reports digitally through WhatsApp, email, a
       {
         title: "Sample Collection",
         description:
-          "Our trained and certified phlebotomists collect your sample safely using sterile equipment and strict hygiene protocols."
+          "Our trained phlebotomists collect your sample safely using sterile equipment and strict hygiene protocols."
       },
       {
         title: "Receive Digital Reports",
@@ -2734,7 +2737,7 @@ Patients receive accurate pathology reports digitally through WhatsApp, email, a
   hero: {
     title: "Reliable Blood Testing & Home Sample Collection in Pinjore",
     subtitle:
-      "Book affordable pathology tests with certified home sample collection, accurate laboratory reports, and preventive health packages throughout Pinjore and nearby areas."
+      "Book affordable pathology tests with doorstep home sample collection, reliable laboratory reports, and preventive health packages throughout Pinjore and nearby areas."
   },
 
   healthConditions: [
@@ -2780,7 +2783,7 @@ Patients receive accurate pathology reports digitally through WhatsApp, email, a
       title: "Home Sample Collection in Pinjore",
       content: [
         "Traveling to a diagnostic center can be difficult for elderly patients, busy professionals, young children, and individuals recovering from illness. Our doorstep blood sample collection service allows patients to undergo laboratory testing from the comfort of their homes.",
-        "Our certified phlebotomists follow strict hygiene protocols, use sterile equipment, and ensure safe sample transportation to the laboratory. Patients can schedule appointments according to their convenience and receive digital reports without unnecessary travel."
+        "Our trained phlebotomists follow strict hygiene protocols, use sterile equipment, and ensure safe sample transportation to the laboratory. Patients can schedule appointments according to their convenience and receive digital reports without unnecessary travel."
       ]
     },
     {
@@ -3108,7 +3111,7 @@ By combining experienced healthcare professionals, modern laboratory practices, 
   hero: {
     title: "Affordable Blood Tests & Home Sample Collection in Kalka",
     subtitle:
-      "Book accurate pathology tests with certified home sample collection, experienced phlebotomists, fast digital reports, and preventive health packages across Kalka and surrounding areas."
+      "Book reliable pathology tests with doorstep home sample collection, experienced phlebotomists, fast digital reports, and preventive health packages across Kalka and surrounding areas."
   },
 
   healthConditions: [

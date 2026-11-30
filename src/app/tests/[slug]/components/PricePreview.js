@@ -1,9 +1,68 @@
 import Link from "next/link";
 import TrackedWhatsappLink from "@/app/components/TrackedWhatsappLink";
 import TrackedPhoneLink from "@/app/components/TrackedPhoneLink";
-import { FiTag, FiMapPin, FiClock, FiPhoneCall } from "react-icons/fi";
+import { FiTag, FiMapPin, FiClock, FiPhoneCall, FiBookOpen } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { SITE_CONFIG } from "@/app/siteConfig";
+
+const testBlogGuideMap = {
+  "cbc-test": {
+    title: "Complete Blood Count (CBC) Guide: Normal Range Chart & Full Form",
+    href: "/blogs/complete-blood-count-cbc-test",
+  },
+  "thyroid-profile-test": {
+    title: "Thyroid Test Guide: Symptoms, T3 T4 TSH Range",
+    href: "/blogs/thyroid-test-symptoms-guide",
+  },
+  "lipid-profile": {
+    title: "LIP Test Full Form & Lipid Profile Normal Range Chart",
+    href: "/blogs/cholesterol-lipid-profile-test-guide",
+  },
+  "vitamin-d-test": {
+    title: "Vitamin D Test Guide: Normal Range & Symptoms",
+    href: "/blogs/vitamin-d-test-guide",
+  },
+  "vitamin-b12-test": {
+    title: "Vitamin B12 Test Guide: Symptoms & Normal Range",
+    href: "/blogs/vitamin-b12-test-guide",
+  },
+  "hba1c-test": {
+    title: "HbA1c Diabetes Test Guide: Normal Levels & Meaning",
+    href: "/blogs/hba1c-diabetes-test-guide",
+  },
+  "blood-sugar-test": {
+    title: "FBS, PPBS & RBS Normal Range: Differences & Chart",
+    href: "/blogs/fbs-rbs-ppbs-normal-range",
+  },
+  "mp-antigen-test": {
+    title: "MP Test Kya Hota Hai? Card Test Meaning & Normal Range",
+    href: "/blogs/malaria-test-symptoms-treatment-guide",
+  },
+  "widal-test": {
+    title: "Widal vs Typhidot Test: Which Is Better & Differences",
+    href: "/blogs/widal-vs-typhidot-test",
+  },
+  "typhidot-test": {
+    title: "Widal vs Typhidot Test: Which Is Better & Differences",
+    href: "/blogs/widal-vs-typhidot-test",
+  },
+  "urine-examination": {
+    title: "Urine Routine Test Normal Values: Report Reading Chart",
+    href: "/blogs/urine-routine-test-guide",
+  },
+  "kidney-function-test": {
+    title: "Kidney Function Test (KFT) Guide: Normal Values",
+    href: "/blogs/kidney-function-test-kft-guide",
+  },
+  "liver-function-test": {
+    title: "Liver Function Test (LFT) Guide: Enzymes & Bilirubin",
+    href: "/blogs/liver-health-lft-test-guide",
+  },
+  "dengue-test": {
+    title: "Dengue Test Guide: NS1, IgM, IgG & Platelet Count",
+    href: "/blogs/dengue-test-symptoms-guide",
+  },
+};
 
 const generalPrepGuidance =
   "Follow the instructions given at booking and on your lab slip; fasting requirements vary by lab.";
@@ -94,6 +153,7 @@ export default function PricePreview({ pricePreview, slug, test }) {
   const displayPrice = test?.price || pricePreview?.price || null;
   const phone = SITE_CONFIG?.phone || "+919914899300";
   const confirmedAreas = SITE_CONFIG?.confirmedServiceAreas || ["Panchkula"];
+  const blogGuide = testBlogGuideMap[slug];
 
   return (
     <section className="bg-gradient-to-b from-blue-50/70 to-slate-50 py-10 lg:py-16">
@@ -197,6 +257,25 @@ export default function PricePreview({ pricePreview, slug, test }) {
               </div>
             </div>
           </div>
+
+          {/* Related Clinical Blog Guide Link */}
+          {blogGuide && (
+            <div className="mt-6 pt-5 border-t border-slate-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 bg-blue-50/50 rounded-2xl p-4">
+              <div className="flex items-center gap-2.5">
+                <FiBookOpen className="text-[#0A4F8A] text-lg shrink-0" />
+                <div>
+                  <span className="text-[11px] font-bold text-slate-500 uppercase tracking-wider block">Clinical Interpretation Guide</span>
+                  <span className="text-xs sm:text-sm font-bold text-slate-900">{blogGuide.title}</span>
+                </div>
+              </div>
+              <Link
+                href={blogGuide.href}
+                className="shrink-0 inline-flex items-center gap-1.5 rounded-xl bg-white border border-blue-200 px-3.5 py-2 text-xs font-bold text-[#0A4F8A] hover:bg-blue-50 hover:border-[#0A4F8A] transition shadow-2xs"
+              >
+                <span>Read Normal Range Guide</span>
+              </Link>
+            </div>
+          )}
         </div>
       </div>
     </section>

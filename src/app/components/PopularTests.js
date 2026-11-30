@@ -1,6 +1,13 @@
 import Link from "next/link";
 import { FiArrowRight, FiClock, FiFileText, FiActivity, FiBookOpen } from "react-icons/fi";
 import { SITE_CONFIG } from "../siteConfig";
+import { tests } from "../data/tests";
+import { packages } from "../data/packages";
+
+const getCentralTestPrice = (slug, fallback) => {
+  const match = (tests || []).find((t) => t.slug === slug);
+  return match?.price ?? fallback;
+};
 
 const popularTests = [
   {
@@ -134,7 +141,7 @@ export default function PopularTests() {
                     {t.parameters}
                   </span>
                   <div className="text-right">
-                    <span className="text-lg font-black text-slate-900">₹{t.price}</span>
+                    <span className="text-lg font-black text-slate-900">₹{getCentralTestPrice(t.slug, t.price)}</span>
                   </div>
                 </div>
 
@@ -174,14 +181,14 @@ export default function PopularTests() {
               Looking for a comprehensive full body checkup?
             </h3>
             <p className="mt-1 text-xs sm:text-sm text-blue-100 max-w-2xl">
-              Explore 40+ curated health packages including Executive Full Body Checkup, Diabetes Screening, and Fever Panels with free home sample collection.
+              Explore {packages.length} curated health packages including Executive Full Body Checkup, Diabetes Screening, and Fever Panels with free home sample collection.
             </p>
           </div>
           <Link
             href="/packages"
             className="shrink-0 inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-xs sm:text-sm font-bold text-[#0A4F8A] hover:bg-blue-50 transition shadow-xs"
           >
-            <span>Explore All 40+ Health Packages</span>
+            <span>Explore All {packages.length} Health Packages</span>
             <FiArrowRight size={14} />
           </Link>
         </div>

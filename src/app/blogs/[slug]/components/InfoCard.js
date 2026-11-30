@@ -29,6 +29,14 @@ const variants = {
     iconColor: "text-white",
     title: "text-emerald-900",
   },
+  answer: {
+    icon: FiCheckCircle,
+    bg: "bg-gradient-to-r from-blue-50/90 to-emerald-50/70",
+    border: "border-blue-300/80",
+    iconBg: "bg-[#0A4F8A]",
+    iconColor: "text-white",
+    title: "text-slate-900",
+  },
 };
 
 export default function InfoCard({

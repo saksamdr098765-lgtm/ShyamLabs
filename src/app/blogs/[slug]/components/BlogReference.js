@@ -4,9 +4,12 @@ import TrackingLink from "@/app/components/TrackingLink";
 export default function BlogReference({block,index}) {
   return (
       <section key={index} className="my-10 rounded-2xl border border-slate-200 bg-slate-50 p-6">
-      <h2 className="mb-4 text-2xl font-bold text-slate-900">
-        References
+      <h2 className="mb-2 text-xl sm:text-2xl font-bold text-slate-900">
+        Clinical References &amp; Sources
       </h2>
+      <p className="mb-4 text-xs sm:text-sm font-medium text-slate-600">
+        Information is based on the authoritative clinical sources listed below:
+      </p>
 
       <ul className="space-y-3">
         {block.items.map((item, i) => (

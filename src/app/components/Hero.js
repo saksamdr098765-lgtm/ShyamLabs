@@ -75,7 +75,9 @@ export default function Hero() {
 
             {/* Subline */}
             <p className="mt-2 text-base sm:text-lg font-bold text-[#0A4F8A]">
-              Serving Chandigarh, Mohali and Zirakpur
+              {SITE_CONFIG.confirmedServiceAreas.includes("Chandigarh")
+                ? "Serving Panchkula, Chandigarh, Mohali and Zirakpur"
+                : "Home sample collection in Panchkula. Chandigarh, Mohali and Zirakpur on request."}
             </p>
 
             {/* Subtitle */}
