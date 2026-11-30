@@ -84,8 +84,8 @@ At Shyam Budget Friendly Labs, we focus on delivering accurate diagnostics, affo
       "Ideal for Busy Professionals",
       "Comprehensive Health Screening",
       "Fast Digital Reports",
-      "30+ Chandigarh Locations",
-      "150+ Diagnostic Tests",
+      "Doorstep Collection Across Chandigarh",
+      "Comprehensive Diagnostic Tests",
       "Doorstep Sample Pickup",
       "Online & WhatsApp Reports"
     ]
@@ -308,11 +308,11 @@ At Shyam Budget Friendly Labs, we focus on delivering accurate diagnostics, affo
   facts: [
     {
       label: "Areas Served",
-      value: "30+ Chandigarh Locations"
+      value: "Doorstep Collection Across Chandigarh"
     },
     {
       label: "Tests Available",
-      value: "150+ Diagnostic Tests"
+      value: "Comprehensive Diagnostic Tests"
     },
     {
       label: "Collection Service",
@@ -435,7 +435,7 @@ At Shyam Budget Friendly Labs, we focus on affordable pricing, dependable diagno
       "Ideal for Defence Families",
       "Comprehensive Health Screening",
       "Affordable Diagnostic Testing",
-      "150+ Diagnostic Tests",
+      "Comprehensive Diagnostic Tests",
       "Doorstep Sample Pickup",
       "Online & WhatsApp Reports",
       "Coverage Across Ambala City & Cantt"
@@ -665,7 +665,7 @@ At Shyam Budget Friendly Labs, we focus on affordable pricing, dependable diagno
     },
     {
       label: "Tests Available",
-      value: "150+ Diagnostic Tests"
+      value: "Comprehensive Diagnostic Tests"
     },
     {
       label: "Collection Service",
@@ -791,7 +791,7 @@ At Shyam Budget Friendly Labs, we focus on affordable pricing, dependable diagno
       "Comprehensive Health Screening",
       "Ideal for Families & Senior Citizens",
       "Affordable Diagnostic Testing",
-      "150+ Diagnostic Services",
+      "Comprehensive Diagnostic Services",
       "Doorstep Sample Pickup",
       "Online & Mobile Reports",
       "Coverage Across Patiala"
@@ -1017,11 +1017,11 @@ At Shyam Budget Friendly Labs, we focus on affordable pricing, dependable diagno
   facts: [
     {
       label: "Areas Served",
-      value: "25+ Locations Across Patiala"
+      value: "Doorstep Collection Across Patiala"
     },
     {
       label: "Tests Available",
-      value: "150+ Diagnostic Services"
+      value: "Comprehensive Diagnostic Services"
     },
     {
       label: "Collection Service",
@@ -1147,7 +1147,7 @@ Shyam Budget Friendly Labs is committed to making quality diagnostic testing aff
       "Ideal for Industrial Workers",
       "Affordable Preventive Screening",
       "Comprehensive Health Checkups",
-      "150+ Lab Tests Available",
+      "Comprehensive Lab Tests Available",
       "Doorstep Sample Pickup",
       "Online & WhatsApp Reports",
       "Coverage Across Rajpura & Nearby Areas"
@@ -1377,7 +1377,7 @@ Shyam Budget Friendly Labs is committed to making quality diagnostic testing aff
     },
     {
       label: "Tests Available",
-      value: "150+ Lab Tests"
+      value: "Comprehensive Lab Tests"
     },
     {
       label: "Collection Service",
@@ -1494,7 +1494,7 @@ Shyam Budget Friendly Labs is committed to making quality diagnostic testing aff
     paragraphs: [
       `Shyam Budget Friendly Labs operates its central collection centre at Booth No. 199, Sector 21, Panchkula (Near Doon Public School, 134117). We provide transparent pricing, professional sample collection, and convenient digital report delivery on WhatsApp for individuals, families, and senior citizens throughout Panchkula.`,
 
-      `Our Sector 21 centre is open Monday to Saturday from 08:00 AM to 08:00 PM for walk-in sample submission. For patients who prefer testing at home, we provide dedicated doorstep phlebotomy across Panchkula (with home collection in Chandigarh, Mohali, and Zirakpur available on request). Samples are collected using sterile, single-use vacuum collection tubes and processed at an accredited partner laboratory.`,
+      `Our Sector 21 centre is open Monday to Saturday from 08:00 AM to 08:00 PM for walk-in sample submission. For patients who prefer testing at home, we provide dedicated doorstep phlebotomy across Panchkula (with home collection in Chandigarh, Mohali, and Zirakpur available on request). Samples are collected using sterile, single-use vacuum collection tubes and processed at a partner laboratory.`,
 
       `Most requested diagnostic blood tests in Panchkula include:
 • Complete Blood Count (CBC) — ₹200 (Measures Hb, RBC, WBC, and Platelet count)
@@ -1750,7 +1750,7 @@ Shyam Budget Friendly Labs is committed to making quality diagnostic testing aff
     },
     {
       label: "Tests Available",
-      value: "150+ Diagnostic Tests"
+      value: "Comprehensive Diagnostic Tests"
     },
     {
       label: "Collection Service",
@@ -1880,7 +1880,7 @@ At Shyam Budget Friendly Labs, we focus on accurate diagnostics, affordable pric
       "Comprehensive Health Screening",
       "Fast Digital Reports",
       "35+ Mohali Locations",
-      "150+ Diagnostic Tests",
+      "Comprehensive Diagnostic Tests",
       "Doorstep Sample Pickup",
       "Online & WhatsApp Reports"
     ]
@@ -2106,7 +2106,7 @@ At Shyam Budget Friendly Labs, we focus on accurate diagnostics, affordable pric
     },
     {
       label: "Tests Available",
-      value: "150+ Diagnostic Tests"
+      value: "Comprehensive Diagnostic Tests"
     },
     {
       label: "Collection Service",
@@ -2242,7 +2242,7 @@ At Shyam Budget Friendly Labs, our goal is to provide accurate diagnostics, affo
       "Comprehensive Health Screening",
       "Fast Digital Reports",
       "40+ Zirakpur Locations",
-      "150+ Diagnostic Tests",
+      "Comprehensive Diagnostic Tests",
       "Doorstep Sample Pickup",
       "WhatsApp, Email & Online Reports"
     ]
@@ -2479,7 +2479,7 @@ At Shyam Budget Friendly Labs, our goal is to provide accurate diagnostics, affo
     },
     {
       label: "Tests Available",
-      value: "150+ Blood & Health Tests"
+      value: "Comprehensive Health Tests"
     },
     {
       label: "Collection Service",
@@ -2602,17 +2602,17 @@ At Shyam Budget Friendly Labs, our goal is to provide accurate diagnostics, affo
   },
 
   overview: {
-    heading: "Trusted Pathology Laboratory Services in Pinjore",
+    heading: "Diagnostic Blood Tests & Home Sample Collection in Pinjore",
 
     paragraphs: [
       `
 Pinjore is one of the fastest-growing towns in Haryana's Panchkula district, known for its historic Yadavindra Gardens, residential colonies, industries, educational institutions, and easy connectivity to Kalka, Panchkula, Chandigarh, Baddi, and Parwanoo. As healthcare awareness continues to increase, more families are choosing preventive blood testing to monitor their overall health and detect diseases at an early stage.
 
 
-Shyam Budget Friendly Labs proudly provides reliable pathology services across Pinjore with affordable pricing, professional home sample collection, advanced diagnostic testing, and quick digital reports. Whether you require routine blood investigations, preventive health screening, diabetes monitoring, thyroid testing, vitamin deficiency assessment, or full body health checkups, our experienced team ensures a smooth, safe, and convenient diagnostic experience.
+Shyam Budget Friendly Labs proudly provides reliable pathology services across Pinjore with affordable pricing, professional home sample collection, diagnostic blood testing, and quick digital reports. Whether you require routine blood investigations, preventive health screening, diabetes monitoring, thyroid testing, vitamin deficiency assessment, or full body health checkups, our experienced team ensures a smooth, safe, and convenient diagnostic experience.
 
 
-Our goal is to make high-quality pathology services accessible for every household in Pinjore by offering doorstep sample collection, transparent pricing, modern laboratory practices, and dependable reporting that doctors and patients can trust.
+Our goal is to make high-quality pathology services accessible for every household in Pinjore by offering doorstep sample collection, transparent pricing, partner lab processing, and dependable reporting that doctors and patients can trust.
 `,
 
       `
@@ -2622,7 +2622,7 @@ Pinjore is a rapidly developing town in the Panchkula district of Haryana, strat
 With increasing awareness about preventive healthcare, more residents now prefer regular blood testing to monitor diabetes, thyroid disorders, cholesterol levels, vitamin deficiencies, liver function, kidney health, infections, and other common health conditions. Routine pathology investigations help identify potential health problems before symptoms become serious, allowing timely medical treatment and improved long-term health outcomes.
 
 
-Shyam Budget Friendly Labs proudly offers comprehensive pathology and diagnostic services across Pinjore with affordable pricing, modern laboratory technology, home sample collection, and quick digital reporting. Our mission is to make quality diagnostics convenient and accessible for every household without requiring patients to travel long distances.
+Shyam Budget Friendly Labs proudly offers comprehensive pathology and diagnostic services across Pinjore with affordable pricing, partner lab testing, home sample collection, and quick digital reporting. Our mission is to make quality diagnostics convenient and accessible for every household without requiring patients to travel long distances.
 
 
 We provide a wide range of blood investigations including Complete Blood Count (CBC), Blood Sugar Tests, HbA1c Diabetes Monitoring, Thyroid Profile (T3, T4 & TSH), Vitamin D Test, Vitamin B12 Test, Lipid Profile, Liver Function Test (LFT), Kidney Function Test (KFT), Urine Routine Examination, Dengue Test, Malaria Test, Typhoid Test, Allergy Testing, Pregnancy Testing, and comprehensive Full Body Health Checkup Packages.
@@ -2640,8 +2640,8 @@ Patients receive accurate pathology reports digitally through WhatsApp, email, a
       "Affordable Diagnostic Services",
       "Experienced Collection Team",
       "Fast Digital Reports",
-      "35+ Locations Across Pinjore",
-      "150+ Blood & Health Tests",
+      "Doorstep Collection Across Pinjore",
+      "Comprehensive Health Tests",
       "Home Collection Available 7 Days a Week",
       "Report Delivery Through WhatsApp, Email & Online Reports"
     ]
@@ -2776,7 +2776,7 @@ Patients receive accurate pathology reports digitally through WhatsApp, email, a
       title: "Reliable Blood Testing Across Pinjore",
       content: [
         "Residents across Pinjore trust Shyam Budget Friendly Labs for accurate pathology testing, preventive health checkups, and affordable diagnostic services. Whether you require a routine blood investigation or doctor-prescribed laboratory tests, our experienced team is committed to delivering reliable results with complete convenience.",
-        "We serve individuals, families, senior citizens, corporate employees, students, and patients with chronic medical conditions by providing high-quality diagnostic services supported by modern laboratory practices and professional sample collection."
+        "We serve individuals, families, senior citizens, corporate employees, students, and patients with chronic medical conditions by providing high-quality diagnostic services supported by partner lab processing and professional sample collection."
       ]
     },
     {
@@ -2796,14 +2796,14 @@ Patients receive accurate pathology reports digitally through WhatsApp, email, a
     {
       title: "Wide Range of Blood Tests Available",
       content: [
-        "Shyam Budget Friendly Labs provides more than 150 diagnostic investigations including CBC Tests, Blood Sugar Tests, HbA1c Diabetes Monitoring, Thyroid Profiles, Vitamin D Tests, Vitamin B12 Tests, Lipid Profiles, Liver Function Tests, Kidney Function Tests, Urine Tests, Dengue Tests, Malaria Tests, Typhoid Tests, Pregnancy Tests, Allergy Tests, and Full Body Health Checkup Packages.",
+        "Shyam Budget Friendly Labs provides a wide range of diagnostic investigations including CBC Tests, Blood Sugar Tests, HbA1c Diabetes Monitoring, Thyroid Profiles, Vitamin D Tests, Vitamin B12 Tests, Lipid Profiles, Liver Function Tests, Kidney Function Tests, Urine Tests, Dengue Tests, Malaria Tests, Typhoid Tests, Pregnancy Tests, Allergy Tests, and Full Body Health Checkup Packages.",
         "All investigations are performed following standardized laboratory protocols to ensure reliable and clinically useful reports that assist doctors in making accurate treatment decisions."
       ]
     },
     {
       title: "Why Families in Pinjore Trust Shyam Budget Friendly Labs",
       content: [
-        "Our commitment to quality, affordability, convenience, and patient satisfaction has made us one of the trusted diagnostic service providers for residents of Pinjore and nearby areas. We combine experienced healthcare professionals with modern laboratory technology to provide dependable pathology services.",
+        "Our commitment to quality, affordability, convenience, and patient satisfaction has made us one of the trusted diagnostic service providers for residents of Pinjore and nearby areas. We combine experienced healthcare staff with partner lab testing to provide dependable diagnostic services.",
         "From online booking and home sample collection to digital report delivery and responsive customer support, every step of our diagnostic process is designed to make healthcare simple, transparent, and accessible for every patient."
       ]
     }
@@ -2830,11 +2830,11 @@ Patients receive accurate pathology reports digitally through WhatsApp, email, a
   facts: [
     {
       label: "Areas Served",
-      value: "35+ Locations Across Pinjore"
+      value: "Doorstep Collection Across Pinjore"
     },
     {
       label: "Diagnostic Tests",
-      value: "150+ Blood & Health Tests"
+      value: "Comprehensive Health Tests"
     },
     {
       label: "Home Collection",
@@ -2977,7 +2977,7 @@ Patients receive accurate pathology reports digitally through WhatsApp, email, a
 
 Regular pathology investigations play a significant role in detecting diseases before symptoms become severe. Whether it is diabetes monitoring, thyroid disorders, vitamin deficiencies, liver diseases, kidney disorders, infections, or routine annual health screening, accurate laboratory testing helps doctors make informed medical decisions and allows patients to receive timely treatment.
 
-Shyam Budget Friendly Labs proudly provides reliable pathology services throughout Kalka with affordable pricing, professional home sample collection, modern laboratory practices, and accurate digital reports. Our experienced team is committed to making healthcare convenient for every household by offering doorstep blood collection, quick turnaround times, and dependable diagnostic services.
+Shyam Budget Friendly Labs proudly provides reliable pathology services throughout Kalka with affordable pricing, professional home sample collection, partner lab processing, and digital reports. Our experienced team is committed to making healthcare convenient for every household by offering doorstep blood collection, quick turnaround times, and dependable diagnostic services.
 
 From routine blood investigations to comprehensive preventive health packages, we help individuals, families, senior citizens, children, working professionals, and patients with chronic medical conditions access high-quality pathology services without unnecessary travel. Our focus on patient comfort, laboratory accuracy, transparent pricing, and responsive customer support has made us a trusted choice for blood testing in Kalka and nearby locations.`,
 
@@ -2987,7 +2987,7 @@ As awareness about preventive healthcare continues to increase, more people in K
 
 Shyam Budget Friendly Labs is committed to making reliable diagnostic services easily accessible for residents of Kalka by providing affordable blood tests, professional home sample collection, accurate laboratory analysis, and fast digital report delivery. Whether you need a routine blood investigation prescribed by your doctor or wish to undergo a preventive health checkup for your family, our experienced team ensures a smooth and comfortable testing experience from start to finish.
 
-We offer a comprehensive range of pathology services including Complete Blood Count (CBC), Blood Sugar Tests, HbA1c Diabetes Monitoring, Thyroid Profile (T3, T4 & TSH), Lipid Profile, Liver Function Test (LFT), Kidney Function Test (KFT), Vitamin D Test, Vitamin B12 Test, Urine Routine Examination, Dengue Test, Malaria Test, Typhoid Test, Pregnancy Tests, Allergy Testing, Infection Screening, and comprehensive Full Body Health Checkup Packages. Every investigation is performed following strict quality control procedures to ensure dependable and clinically accurate results.
+We offer a comprehensive range of pathology services including Complete Blood Count (CBC), Blood Sugar Tests, HbA1c Diabetes Monitoring, Thyroid Profile (T3, T4 & TSH), Lipid Profile, Liver Function Test (LFT), Kidney Function Test (KFT), Vitamin D Test, Vitamin B12 Test, Urine Routine Examination, Dengue Test, Malaria Test, Typhoid Test, Pregnancy Tests, Allergy Testing, Infection Screening, and comprehensive Full Body Health Checkup Packages. Every investigation is processed at our partner laboratory following standard procedures.
 
 For many patients, visiting a laboratory can be challenging because of busy work schedules, advanced age, illness, or transportation issues. To make healthcare more convenient, Shyam Budget Friendly Labs offers doorstep blood sample collection throughout Kalka and surrounding areas. Our phlebotomy staff visit your home at a scheduled time, collect samples using sterile equipment, follow strict hygiene standards, and safely transport specimens under controlled temperature conditions to our partner laboratory for analysis. This service is especially helpful for senior citizens, children, pregnant women, and patients recovering from illness who prefer testing from the comfort of their homes.
 
@@ -2995,22 +2995,22 @@ Preventive healthcare is becoming increasingly important because lifestyle-relat
 
 Our preventive health packages are carefully designed to meet the needs of working professionals, senior citizens, families, corporate employees, students, and individuals looking for complete wellness assessments. These packages combine multiple diagnostic investigations into a single affordable health checkup, providing a comprehensive overview of your overall health. Regular monitoring also helps patients with existing medical conditions track treatment progress and make informed healthcare decisions with their physicians.
 
-Accuracy and reliability remain at the heart of every pathology investigation we perform. Our diagnostic collection service follows standardized operating procedures, maintains strict quality assurance protocols, and uses modern diagnostic technology to produce reports that healthcare professionals can confidently rely upon. Every sample is handled carefully from collection to reporting, ensuring consistency, precision, and patient safety throughout the testing process.
+Accuracy and reliability remain at the heart of every pathology investigation we perform. Our diagnostic collection service follows standardized operating procedures, ensuring samples are carefully handled from collection to reporting. Every sample is handled carefully from collection to reporting, ensuring consistency, precision, and patient safety throughout the testing process.
 
 In addition to quality diagnostics, we believe healthcare should be simple and stress-free. Patients can conveniently schedule appointments, choose home sample collection when required, and receive reports digitally through WhatsApp, email, or secure online access. This allows doctors to review results quickly and begin treatment without unnecessary delays while patients enjoy a hassle-free diagnostic experience.
 
 Residents from Kalka and nearby locations such as Pinjore, Parwanoo, Amravati, Taksal, Bitna, Surajpur, Baddi, Panchkula, and Chandigarh trust Shyam Budget Friendly Labs for reliable pathology services, transparent pricing, professional sample collection, and compassionate customer support. Whether you require routine blood testing, preventive health screening, chronic disease monitoring, or specialized laboratory investigations, our mission is to deliver accurate diagnostic services that help you make informed decisions about your health.
 
-By combining experienced healthcare professionals, modern laboratory practices, affordable pricing, and convenient home sample collection, Shyam Budget Friendly Labs continues to support healthier communities across Kalka. We are dedicated to providing trusted pathology services that make preventive healthcare accessible, dependable, and convenient for every patient.`
+By combining experienced healthcare staff, partner lab processing, affordable pricing, and convenient home sample collection, Shyam Budget Friendly Labs continues to support healthier communities across Kalka. We are dedicated to providing trusted pathology services that make preventive healthcare accessible, dependable, and convenient for every patient.`
     ],
 
     highlights: [
       "Convenient Home Sample Collection",
       "Affordable Blood Tests & Health Packages",
-      "Modern Laboratory Standards",
+      "Partner Lab Testing",
       "Quick Digital Report Delivery",
-      "40+ Locations Across Kalka & Nearby Areas",
-      "150+ Blood, Urine & Preventive Health Tests",
+      "Doorstep Collection Across Kalka",
+      "Comprehensive Health Tests",
       "Home Collection Available 7 Days a Week",
       "WhatsApp, Email & Secure Online Reports"
     ]
@@ -3104,7 +3104,7 @@ By combining experienced healthcare professionals, modern laboratory practices, 
     {
       question: "Why should I choose Shyam Budget Friendly Labs in Kalka?",
       answer:
-        "Patients choose us for our accurate pathology reports, experienced collection staff, affordable pricing, convenient home sample collection, fast report delivery, modern laboratory standards, and patient-focused service."
+        "Patients choose us for our accurate pathology reports, experienced collection staff, affordable pricing, convenient home sample collection, fast report delivery, and patient-focused service."
     }
   ],
 
@@ -3177,10 +3177,10 @@ By combining experienced healthcare professionals, modern laboratory practices, 
     },
 
     {
-      title: "Modern Laboratory Technology with Trusted Accuracy",
+      title: "Partner Laboratory Testing with Standardized Care",
       content: [
-        "Accurate diagnostic reports are the foundation of effective medical treatment. At Shyam Budget Friendly Labs, every blood, urine, and diagnostic sample is processed using modern laboratory equipment and standardized quality control procedures. Our experienced laboratory professionals carefully handle each sample to maintain precision, consistency, and reliability throughout the testing process.",
-        "We understand that doctors rely on pathology reports to diagnose diseases and plan treatments. That is why we follow strict sample handling protocols, maintain high laboratory standards, and continuously focus on delivering reports that healthcare professionals and patients can trust. Whether you are undergoing a routine health checkup or specialized diagnostic investigation, our commitment to quality remains the same."
+        "Accurate diagnostic reports are the foundation of effective medical treatment. At Shyam Budget Friendly Labs, samples collected by Shyam Budget Friendly Labs are processed at a partner laboratory following standardized procedures. Our trained team carefully handles each sample to maintain sample integrity throughout collection and transit.",
+        "We understand that doctors rely on pathology reports to diagnose diseases and plan treatments. That is why we follow careful sample handling protocols and focus on delivering timely digital reports. Whether you are undergoing a routine health checkup or an individual blood test, our focus is on patient convenience and clear reporting."
       ]
     },
 
@@ -3222,11 +3222,11 @@ By combining experienced healthcare professionals, modern laboratory practices, 
   facts: [
     {
       label: "Areas Served",
-      value: "40+ Locations Across Kalka & Nearby Areas"
+      value: "Doorstep Collection Across Kalka"
     },
     {
       label: "Diagnostic Tests",
-      value: "150+ Blood, Urine & Preventive Health Tests"
+      value: "Comprehensive Health Tests"
     },
     {
       label: "Home Collection",
@@ -3421,7 +3421,7 @@ By combining experienced healthcare professionals, modern laboratory practices, 
 
       "Shyam Budget Friendly Labs proudly provides reliable pathology services throughout New Chandigarh (Mullanpur) with affordable blood tests, professional home sample collection, accurate laboratory analysis, and fast digital reports. Our phlebotomy staff collect samples from your home while maintaining strict hygiene and safety standards, ensuring a comfortable testing experience.",
 
-      "Whether you require routine blood investigations, preventive health packages, chronic disease monitoring, or doctor-prescribed laboratory tests, we are committed to delivering dependable diagnostic services with transparent pricing, modern laboratory standards, and patient-focused care.",
+      "Whether you require routine blood investigations, preventive health packages, chronic disease monitoring, or doctor-prescribed laboratory tests, we are committed to delivering dependable diagnostic services with transparent pricing, partner lab processing, and patient-focused care.",
 
       "New Chandigarh (Mullanpur) is one of the most rapidly developing planned cities in North India, located in the SAS Nagar (Mohali) district of Punjab, just a few minutes from Chandigarh. Developed by GMADA as an extension of Chandigarh, the city features modern residential sectors, premium townships, educational institutions, healthcare facilities, wide roads, and green surroundings. Popular communities such as Omaxe New Chandigarh, DLF Hyde Park, Eco City, Altus Space Builders, and other residential projects have attracted thousands of families seeking a healthy and well-planned lifestyle.",
 
@@ -3437,22 +3437,22 @@ By combining experienced healthcare professionals, modern laboratory practices, 
 
       "Our preventive health packages are carefully designed for working professionals, families, senior citizens, students, corporate employees, and individuals seeking complete wellness assessments. These packages combine multiple blood investigations into a single affordable health checkup, helping monitor overall health while reducing the need for separate tests.",
 
-      "At Shyam Budget Friendly Labs, every pathology investigation is performed using standardized laboratory procedures, modern diagnostic equipment, and experienced laboratory professionals. We maintain strict quality assurance throughout sample collection, processing, analysis, and reporting to ensure dependable diagnostic accuracy.",
+      "At Shyam Budget Friendly Labs, every blood investigation follows standardized handling procedures. Samples are processed at a partner laboratory to ensure dependable diagnostic reporting.",
 
       "Patients can conveniently book appointments online or by phone and receive pathology reports through WhatsApp, email, or secure online access. This enables doctors to review reports quickly and begin treatment without unnecessary delays while patients enjoy a smooth and hassle-free diagnostic experience.",
 
       "Residents from New Chandigarh (Mullanpur) and nearby locations including Omaxe New Chandigarh, DLF Hyde Park, Eco City, Kurali Road, Kansal, Chandigarh, Mohali, Nayagaon, Kharar, and surrounding areas trust Shyam Budget Friendly Labs for affordable pathology services, professional home sample collection, transparent pricing, and reliable laboratory reporting.",
 
-      "By combining experienced healthcare professionals, modern laboratory technology, convenient home sample collection, and patient-focused care, Shyam Budget Friendly Labs continues to make preventive healthcare easily accessible across New Chandigarh (Mullanpur). Our commitment is to provide accurate diagnostics that help every individual make informed decisions about their health and well-being."
+      "By combining experienced healthcare professionals, partner lab testing, convenient home sample collection, and patient-focused care, Shyam Budget Friendly Labs continues to make preventive healthcare easily accessible across New Chandigarh (Mullanpur). Our commitment is to provide accurate diagnostics that help every individual make informed decisions about their health and well-being."
     ],
 
     highlights: [
       "Doorstep Home Sample Collection",
       "Affordable Diagnostic Services",
-      "Modern Laboratory Standards",
+      "Partner Lab Testing",
       "Quick Digital Reports",
       "Experienced Phlebotomists",
-      "150+ Blood, Urine & Preventive Health Tests",
+      "Comprehensive Health Tests",
       "Available 7 Days a Week",
       "WhatsApp, Email & Secure Online Reports"
     ]
@@ -3555,7 +3555,7 @@ By combining experienced healthcare professionals, modern laboratory practices, 
       question:
         "Why should I choose Shyam Budget Friendly Labs in New Chandigarh?",
       answer:
-        "Patients choose us for our accurate pathology reports, experienced collection staff, affordable pricing, convenient home sample collection, fast report delivery, modern laboratory standards, and patient-focused diagnostic services."
+        "Patients choose us for our accurate pathology reports, experienced collection staff, affordable pricing, convenient home sample collection, fast report delivery, and patient-focused diagnostic services."
     }
   ],
 

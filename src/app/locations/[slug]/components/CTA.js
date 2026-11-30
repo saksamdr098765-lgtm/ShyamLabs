@@ -13,17 +13,17 @@ import {
 import { FaWhatsapp } from "react-icons/fa";
 
 const benefits = [
-  "100+ Laboratory Tests",
+  "Comprehensive Blood Tests",
   "Health Packages",
   "Home Sample Collection",
-  "Fast & Accurate Reports",
+  "Digital Reports",
 ];
 
 const whyUsItems = [
   {
     icon: FiShield,
     title: "Reliable Diagnostics",
-    text: "Modern lab equipment with strict quality control.",
+    text: "Partner laboratory testing with standardized handling.",
   },
   {
     icon: FiClock,

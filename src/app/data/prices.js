@@ -18,7 +18,7 @@ export const prices = [
       badge: "Partner Lab Processing",
       title: "Blood Test Price in Panchkula",
       subtitle:
-        "Compare prices on 100+ blood tests in Panchkula with high-accuracy automated testing and doorstep home sample collection.",
+        "Transparent pricing on blood tests in Panchkula with partner laboratory processing and doorstep home sample collection.",
       image: "/prices/blood-test.webp",
     },
     priceCard: {
