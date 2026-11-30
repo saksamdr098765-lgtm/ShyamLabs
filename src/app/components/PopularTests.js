@@ -111,6 +111,10 @@ const helpfulGuides = [
 ];
 
 export default function PopularTests() {
+  const displayedPackagesCount = packages.filter(
+    (p) => p.slug !== "home-sample-collection" && Number(p.price) > 0
+  ).length;
+
   return (
     <section className="relative bg-slate-50/70 py-12 sm:py-16 lg:py-20 border-y border-slate-200/60">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -181,14 +185,14 @@ export default function PopularTests() {
               Looking for a comprehensive full body checkup?
             </h3>
             <p className="mt-1 text-xs sm:text-sm text-blue-100 max-w-2xl">
-              Explore {packages.length} curated health packages including Executive Full Body Checkup, Diabetes Screening, and Fever Panels with free home sample collection.
+              Explore {displayedPackagesCount} curated health packages including Executive Full Body Checkup, Diabetes Screening, and Fever Panels with free home sample collection.
             </p>
           </div>
           <Link
             href="/packages"
             className="shrink-0 inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-xs sm:text-sm font-bold text-[#0A4F8A] hover:bg-blue-50 transition shadow-xs"
           >
-            <span>Explore All {packages.length} Health Packages</span>
+            <span>Explore All {displayedPackagesCount} Health Packages</span>
             <FiArrowRight size={14} />
           </Link>
         </div>

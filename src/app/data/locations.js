@@ -1494,7 +1494,7 @@ Shyam Budget Friendly Labs is committed to making quality diagnostic testing aff
     paragraphs: [
       `Shyam Budget Friendly Labs operates its central collection centre at Booth No. 199, Sector 21, Panchkula (Near Doon Public School, 134117). We provide transparent pricing, professional sample collection, and convenient digital report delivery on WhatsApp for individuals, families, and senior citizens throughout Panchkula.`,
 
-      `Our Sector 21 centre is open Monday to Saturday from 08:00 AM to 08:00 PM for walk-in sample submission. For patients who prefer testing at home, we provide dedicated doorstep phlebotomy across Panchkula (with home collection in Chandigarh, Mohali, and Zirakpur available on request). Samples are collected using sterile, single-use vacuum collection tubes and processed at a partner laboratory.`,
+      `Our Sector 21 centre is open Monday to Saturday from 08:00 AM to 08:00 PM for walk-in sample submission. For patients who prefer testing at home, we provide dedicated doorstep phlebotomy across Panchkula (with home collection in Chandigarh, Mohali, and Zirakpur available on request). Samples are collected and processed at a partner laboratory.`,
 
       `Most requested diagnostic blood tests in Panchkula include:
 • Complete Blood Count (CBC) — ₹200 (Measures Hb, RBC, WBC, and Platelet count)

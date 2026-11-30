@@ -1205,7 +1205,7 @@ keywords: [
     "A blood sample is collected from a vein.",
     "Kidney function markers are analyzed.",
     "Electrolytes and waste products are measured.",
-    "Results are reviewed by laboratory experts.",
+    "Sample is processed at a partner laboratory.",
     "Reports are delivered within 24 hours."
   ],
 
@@ -1422,7 +1422,7 @@ keywords: [
     "A trained phlebotomist collects a blood sample.",
     "The sample is processed at a partner laboratory.",
     "Vitamin B12 concentration is measured.",
-    "Results are reviewed by laboratory professionals.",
+    "Standardized testing protocols are followed.",
     "Digital reports are shared within 24 hours."
   ],
 
@@ -1679,7 +1679,7 @@ keywords: [
     "Reduces the risk of severe malaria complications",
     "Useful for monitoring treatment response",
     "Convenient home sample collection",
-    "Reliable reports reviewed by experienced laboratory professionals"
+    "Reliable reports with partner laboratory processing"
   ],
 
   parameters: [
@@ -2021,7 +2021,7 @@ keywords: [
     "Identifies dehydration and metabolic disorders",
     "Useful for routine preventive health checkups",
     "Convenient home sample collection",
-    "Reliable laboratory reports reviewed by experienced professionals"
+    "Reliable reports with partner laboratory processing"
   ],
 
   parameters: [
@@ -2383,7 +2383,7 @@ keywords: [
       content: [
         "Every home visit is carried out by trained and experienced phlebotomists using sterile, single-use collection equipment. Samples are labeled correctly, handled carefully, and transported under recommended conditions to maintain sample quality and ensure reliable laboratory analysis.",
 
-        "After testing, reports are reviewed by experienced laboratory professionals and delivered digitally through WhatsApp, email, or secure online access. Most routine pathology investigations are reported quickly, allowing your doctor to review results and begin treatment without unnecessary delays."
+        "After testing, reports are delivered digitally through WhatsApp, email, or secure online access. Most routine pathology investigations are reported quickly, allowing your doctor to review results and plan appropriate care without unnecessary delays."
       ]
     },
 

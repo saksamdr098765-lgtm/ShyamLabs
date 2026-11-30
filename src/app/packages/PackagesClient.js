@@ -326,7 +326,7 @@ export default function PackagesClient() {
                   : "bg-slate-100 text-slate-700 hover:bg-slate-200"
               }`}
             >
-              📦 Preventive Packages ({packages.length})
+              📦 Preventive Packages ({packages.filter((p) => p.slug !== "home-sample-collection" && Number(p.price) > 0).length})
             </button>
 
             <button

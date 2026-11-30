@@ -2907,7 +2907,7 @@ export const blogs = [
 
   title: "Typhoid Test Guide: Normal Range, Widal Titer & Symptoms",
 
-  excerpt: "Learn about typhoid blood tests: Widal normal range (titers <1:160), Typhidot test, fever symptoms, blood culture diagnosis, and sample collection in Panchkula.",
+  excerpt: "Learn about typhoid blood tests: Widal reference ranges, Typhidot test, fever symptoms, blood culture evaluation, and sample collection in Panchkula.",
 
   category: "Health Tips",
 
@@ -2945,14 +2945,14 @@ export const blogs = [
     title: "Typhoid Test Guide: Normal Range, Widal Titer & Symptoms",
     // 160 characters
     description:
-      "Learn about typhoid blood tests: Widal normal range (titers <1:160), Typhidot test, fever symptoms, blood culture diagnosis, and sample collection in Panchkula.",
+      "Learn about typhoid blood tests: Widal reference ranges, Typhidot test, fever symptoms, blood culture evaluation, and sample collection in Panchkula.",
     keywords: [
       "typhoid test price",
       "typhoid test cost",
       "widal test",
       "typhidot test",
       "typhoid fever symptoms",
-      "typhoid fever treatment",
+      "typhoid fever care",
       "widal vs typhidot",
       "widal test positive meaning",
       "typhidot igm positive meaning",
@@ -2982,7 +2982,7 @@ export const blogs = [
     "Typhidot Test",
     "Typhoid Test Price",
     "Typhoid Fever Symptoms",
-    "Typhoid Treatment",
+    "Typhoid Medical Care",
     "Typhoid Diet",
     "Widal vs Typhidot",
     "Fever Blood Test",
@@ -2999,11 +2999,11 @@ export const blogs = [
     {
       type: "answer",
       title: "Direct Answer: Typhoid Blood Test Normal Range & Meaning",
-      text: "In non-endemic areas, a Widal titer below 1:80 is considered negative. In endemic regions like India, baseline titers can reach 1:80, so an S. Typhi O or H titer of 1:160 or higher is typically considered clinically significant for enteric fever. Typhidot tests detect IgM (acute infection) and IgG (past infection) antibodies. If you have fever lasting 3+ days, consult a physician. For a complete comparison, see our guide: Widal vs Typhidot Test."
+      text: "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms. Typhidot tests detect IgM and IgG antibodies to outer membrane protein. If you have fever lasting 3+ days, consult a physician. For a complete comparison, see our guide: Widal vs Typhidot Test."
     },
     {
       type: "paragraph",
-      text: "A fever that keeps climbing for several days, with weakness and stomach upset, is the classic picture that makes doctors think of typhoid. This guide explains the typhoid tests (Widal, Typhidot, and blood culture), how to read their results, and what to expect from symptoms, treatment, diet, and recovery.",
+      text: "A fever that keeps climbing for several days, with weakness and stomach upset, is the classic picture that makes doctors think of typhoid. This guide explains the typhoid tests (Widal, Typhidot, and blood culture), how to read their results, and what to expect from symptoms, clinical care, diet, and recovery.",
     },
     {
       type: "heading",
@@ -3046,10 +3046,9 @@ export const blogs = [
     {
       type: "list",
       items: [
-        "Below 1:80: negative (normal)",
-        "1:80: borderline — can be a baseline value in people who live where typhoid is common",
-        "1:160: considered significant by many labs",
-        "1:320 or higher: more strongly suggestive of typhoid, when you also have fever and symptoms",
+        "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms.",
+        "Baseline titres vary geographically; many laboratories report dilution steps (1:40, 1:80, 1:160, 1:320).",
+        "A single value cannot confirm or exclude illness—your physician will review the report in context with your fever pattern.",
         "A four-fold rise between two samples taken 7-10 days apart is the most meaningful pattern",
       ],
     },
@@ -3064,7 +3063,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "1:80 is usually low-level and often not diagnostic by itself. 1:160 is significant in many labs and, with fever for a week or more, supports typhoid. 1:320 or above is a stronger signal. None of these alone proves typhoid, and a high titre can also remain after a past infection or vaccination.",
+      text: "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms.",
     },
     {
       type: "heading",
@@ -3101,15 +3100,15 @@ export const blogs = [
     {
       type: "list",
       items: [
-        "IgM positive: recent or current infection",
-        "IgM and IgG both positive: acute or early infection",
-        "IgG positive only: past exposure, or a later stage",
-        "Both negative: no antibodies detected — can still be a false negative in the first day or two of fever",
+        "IgM positive: detects early antibodies against outer membrane protein, which may be seen in the early days of fever. Your doctor will interpret this with your symptoms.",
+        "IgM and IgG both positive: detects both early and secondary antibodies, which may be seen during an evolving immune response.",
+        "IgG positive only: detects IgG antibodies, which may reflect past exposure or a later stage.",
+        "Both negative: no detectable antibodies found. If fever continues, consult your doctor for clinical guidance.",
       ],
     },
     {
       type: "paragraph",
-      text: "A positive Typhidot IgM strongly supports typhoid with a matching fever, but it does not confirm it, as IgM can stay positive for weeks and other infections can occasionally cross-react.",
+      text: "A positive Typhidot IgM indicates detection of early antibodies that may be seen in enteric fever, but does not provide standalone confirmation. Your doctor will interpret all laboratory findings alongside your symptoms.",
     },
     {
       type: "heading",
@@ -3119,9 +3118,9 @@ export const blogs = [
     {
       type: "list",
       items: [
-        "Typhidot: earlier (about day 2-3), quick result, but less specific and IgM can persist after recovery",
-        "Widal: more useful after the first week, cheaper, but prone to false positives and needs the clinical context or a rising titre",
-        "Blood culture: the most reliable, shows which antibiotic works, but takes 2-5 days and works best before antibiotics",
+        "Typhidot: earlier (around day 2-3), quick result, detects IgM and IgG antibodies",
+        "Widal: evaluated typically after the first week, measures agglutinating antibodies",
+        "Blood culture: clinical standard that isolates bacteria and guides clinical care",
       ],
     },
     {
@@ -3135,7 +3134,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "Blood culture is the standard confirmation because it identifies the bacteria itself. Widal and Typhidot are supportive tests that show your immune response. When culture isn't done or the antibiotic has already been started, doctors rely on the combination of symptoms and antibody tests.",
+      text: "Blood culture is the standard confirmation because it identifies the bacteria itself. Widal and Typhidot are supportive tests that evaluate antibody response. Your doctor will correlate all findings with your clinical presentation.",
     },
     {
       type: "heading",
@@ -3144,7 +3143,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "No. A CBC cannot confirm typhoid. It may show a low white cell count, mild anemia, or lowered platelets, which fit typhoid but also fit other fevers, and it can be normal. It is added to monitor the illness rather than to diagnose it.",
+      text: "No. A CBC cannot confirm typhoid. It may show a low white cell count, mild anemia, or lowered platelets, which fit typhoid but also fit other fevers, and it can be normal. It is added to monitor the illness rather than to provide a standalone diagnosis.",
     },
     {
       type: "heading",
@@ -3182,7 +3181,7 @@ export const blogs = [
         "Week 1: fever rising step by step, headache, cough, weakness",
         "Week 2: persistent high fever, stomach symptoms, rose spots, marked weakness",
         "Week 3: complications become more likely if untreated, such as intestinal bleeding or perforation",
-        "Week 4 onward: slow recovery if untreated; with treatment, fever settles much sooner",
+        "Week 4 onward: gradual recovery; with appropriate medical care, fever typically settles sooner",
       ],
     },
     {
@@ -3215,20 +3214,20 @@ export const blogs = [
     {
       type: "heading",
       level: 2,
-      text: "Typhoid Treatment and Antibiotics",
+      text: "Typhoid Medical Care & Clinical Management",
     },
     {
       type: "paragraph",
-      text: "Typhoid is treated with antibiotics prescribed by a doctor, together with rest and plenty of fluids. Commonly used antibiotics include azithromycin and third-generation cephalosporins such as ceftriaxone or cefixime, but resistance is widespread and some older antibiotics no longer work, so the choice depends on local patterns and sometimes culture results. Never self-medicate, and finish the full course even after the fever settles.",
+      text: "Medical evaluation by a doctor is essential for enteric fever. A qualified physician will evaluate test results, determine appropriate clinical management, and advise on supportive care such as adequate hydration and rest. Never take non-prescribed medicines, and always follow your healthcare provider's advice.",
     },
     {
       type: "heading",
       level: 2,
-      text: "Is Typhoid 100% Curable? Recovery Time and Seriousness",
+      text: "Typhoid Recovery & Importance of Early Evaluation",
     },
     {
       type: "paragraph",
-      text: "Most people recover fully with timely, correct antibiotics. Fever often starts easing in about 3-5 days of the right treatment, but the full course usually runs 7-14 days and weakness can last for weeks. A small number of people relapse or become carriers. Typhoid can be serious if left untreated, with complications such as intestinal bleeding or perforation, which is why early testing matters.",
+      text: "With prompt medical care and appropriate clinical management, patients typically recover over several weeks. Weakness can persist during recovery. Because enteric fever can lead to complications if unmanaged, timely testing and medical consultation are strongly recommended.",
     },
     {
       type: "heading",
@@ -3271,7 +3270,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "Children with fever lasting more than 3 days, especially with stomach upset or poor feeding, should be tested. Pregnant women with persistent fever should see a doctor promptly, since typhoid in pregnancy needs timely treatment and the doctor must choose an antibiotic that is safe for pregnancy.",
+      text: "Children with fever lasting more than 3 days, especially with stomach upset or poor feeding, should be evaluated by a doctor. Pregnant women with persistent fever should see an obstetrician promptly, since persistent fever in pregnancy requires immediate medical evaluation and safe clinical care.",
     },
     {
       type: "heading",
@@ -3410,32 +3409,32 @@ export const blogs = [
     {
       question: "What is the normal range of the Widal test?",
       answer:
-        "A titre below 1:80 is generally negative. 1:80 is often borderline, 1:160 is significant in many labs, and 1:320 or higher is more strongly suggestive. Cut-offs vary by lab.",
+        "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms.",
     },
     {
       question: "Is 1:160 or 1:320 typhoid positive?",
       answer:
-        "1:160 is significant in many labs and 1:320 is a stronger signal, especially with fever for a week or more. Neither alone proves typhoid, so your doctor interprets it with your symptoms.",
+        "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms.",
     },
     {
       question: "What does Widal 1:80 mean?",
       answer:
-        "It is usually a low-level or borderline titre and can be a normal baseline in areas where typhoid is common. It rarely confirms typhoid by itself.",
+        "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms.",
     },
     {
       question: "Does Typhidot IgM positive mean typhoid?",
       answer:
-        "It suggests a recent or current typhoid infection, especially with fever and typical symptoms, but it is not a final confirmation. Your doctor decides on treatment.",
+        "It indicates that early antibodies against Salmonella Typhi outer membrane protein were detected, which may be seen in the early days of fever. Your doctor will interpret this alongside your clinical symptoms.",
     },
     {
       question: "What does IgM and IgG positive mean in typhoid?",
       answer:
-        "IgM points to a recent infection and IgG to past exposure. Both positive together suggest an acute or early infection.",
+        "Detects early IgM and secondary IgG antibodies, which may reflect an evolving immune response. Your doctor will correlate this with your fever duration.",
     },
     {
       question: "Which test can confirm typhoid?",
       answer:
-        "Blood culture, which identifies the bacteria in your blood, is the standard confirmation. Widal and Typhidot are supportive.",
+        "Blood culture, which identifies the bacteria in blood, is the definitive confirmation. Widal and Typhidot are supportive antibody tests.",
     },
     {
       question: "Can a CBC detect typhoid?",
@@ -3448,14 +3447,14 @@ export const blogs = [
         "Step-wise rising fever, headache, weakness, loss of appetite, stomach pain, constipation or diarrhea, dry cough, body ache, and sometimes rose spots on the chest or abdomen.",
     },
     {
-      question: "Is typhoid 100% curable, and can it recover in 5 days?",
+      question: "What is the expected recovery timeline for typhoid fever?",
       answer:
-        "Most people recover fully with timely, correct antibiotics. Fever may start easing in about 3-5 days, but the full course is usually 7-14 days and weakness can last longer.",
+        "With prompt medical care and appropriate clinical management, fever often begins to ease within several days, though full recovery can take 2 to 3 weeks. Always follow your doctor's advice.",
     },
     {
       question: "Is typhoid very serious?",
       answer:
-        "It can be if untreated, with complications such as intestinal bleeding or perforation. With early diagnosis and proper treatment most people recover well.",
+        "It can lead to complications such as intestinal bleeding if unmanaged. With prompt medical care and proper clinical management, patients typically recover well.",
     },
     {
       question: "How much does a typhoid test cost?",
@@ -5240,7 +5239,7 @@ export const blogs = [
     {
       type: "answer",
       title: "Direct Answer: MP Test Kya Hota Hai?",
-      text: "MP test stands for Malaria Parasite test (also called Malaria MP Antigen Card test). It is a rapid diagnostic blood test that detects antigens of Plasmodium vivax and Plasmodium falciparum parasites. A Negative result means no malaria parasite antigens were detected, while a Positive result indicates active malaria infection requiring immediate medical consultation."
+      text: "MP test stands for Malaria Parasite test (also called Malaria MP Antigen Card test). It is a rapid diagnostic blood test that detects antigens of Plasmodium vivax and Plasmodium falciparum parasites. A Negative result indicates that no malaria parasite antigens were detected in the sample. A Positive result indicates that parasite antigens were detected, which may be seen in active malaria infection. Prompt consultation with a physician is essential for clinical evaluation."
     },
     {
       type: "table",
@@ -5248,8 +5247,8 @@ export const blogs = [
       headers: ["Test Line / Parameter", "Result", "Clinical Interpretation", "Medical Action"],
       rows: [
         ["Control Line (C)", "Present", "Test procedure is valid", "Reagents working properly"],
-        ["Test Line (Pf - HRP-2)", "Positive / Reactive", "Plasmodium falciparum malaria detected", "Urgent doctor consultation for prescription antimalarial therapy"],
-        ["Test Line (Pv / Pan - pLDH)", "Positive / Reactive", "Plasmodium vivax / Pan-species malaria detected", "Consult doctor for clinical management and full course"],
+        ["Test Line (Pf - HRP-2)", "Positive / Reactive", "Plasmodium falciparum antigen detected", "Urgent doctor consultation; your doctor will evaluate and plan care"],
+        ["Test Line (Pv / Pan - pLDH)", "Positive / Reactive", "Plasmodium vivax / Pan-species antigen detected", "Consult a doctor for clinical correlation and guidance"],
         ["Test Lines (Pf & Pv)", "Negative / Non-Reactive", "No detectable malaria parasite antigen", "If fever and chills continue, consult doctor for blood smear (PBF) or repeat testing"]
       ]
     },
@@ -5305,7 +5304,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "No single test is best in every situation. The rapid antigen test is fast and convenient for first diagnosis. Microscopy confirms the species and parasite load, and PCR is the most sensitive when results are unclear. If your antigen test is negative but fever with chills continues, your doctor may repeat it or add a smear rather than assume it is not malaria.",
+      text: "No single test is best in every situation. The rapid antigen test is fast and convenient for initial screening. Microscopy confirms the species and parasite load, and PCR is the most sensitive when results are unclear. If your antigen test is negative but fever with chills continues, your doctor may repeat it or add a smear rather than assume it is not malaria.",
     },
     {
       type: "heading",
@@ -5337,7 +5336,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "On a smear, plus signs estimate parasite density: + means 1-10 parasites per 100 microscope fields, ++ means 11-100 per 100 fields, +++ means 1-10 per field, and ++++ means more than 10 per field. More plus signs mean a heavier infection and higher risk, especially with falciparum. How serious it is also depends on the species, your symptoms, and whether you are pregnant or a child, so any positive result needs prompt treatment.",
+      text: "On a smear, plus signs estimate parasite density: + means 1-10 parasites per 100 microscope fields, ++ means 11-100 per 100 fields, +++ means 1-10 per field, and ++++ means more than 10 per field. More plus signs mean a heavier infection and higher risk, especially with falciparum. Clinical severity depends on the parasite species, your symptoms, and individual health factors, so any positive result warrants prompt medical evaluation.",
     },
     {
       type: "heading",
@@ -5355,7 +5354,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "Yes. Reasons include testing too early, very low parasite levels, antimalarial medicines taken before the test, and technical errors. Rapid tests can also stay positive for a while after treatment, so a positive result soon after treatment doesn't always mean a new infection. If symptoms persist after a negative result, repeat testing or smear microscopy is the safer step.",
+      text: "Yes. Reasons include testing too early, very low parasite levels, medicines taken before the test, and technical errors. Rapid tests can also stay positive for a while after an episode, so a positive result soon after recovery doesn't always mean a new infection. If symptoms persist after a negative result, repeat testing or smear microscopy is the safer step.",
     },
     {
       type: "heading",
@@ -5364,7 +5363,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "A CBC cannot confirm malaria. It often shows low platelets, anemia, and sometimes a low white cell count, all of which fit malaria but also fit dengue and other fevers. Low platelets are common and usually recover after treatment, but a CBC is useful for monitoring, so it is commonly added to a fever workup.",
+      text: "A CBC cannot confirm malaria. It often shows low platelets, anemia, and sometimes a low white cell count, all of which fit malaria but also fit dengue and other fevers. Low platelets are common and usually recover during convalescence, but a CBC is useful for monitoring, so it is commonly added to a fever workup.",
     },
     {
       type: "heading",
@@ -5400,7 +5399,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "Symptoms usually start about 7-30 days after an infectious bite, depending on the species. Without treatment, attacks keep recurring for days to weeks, while with proper antimalarial treatment the fever usually settles within 2-3 days.",
+      text: "Symptoms usually start about 7-30 days after an infectious bite, depending on the species. Without medical care, fever episodes may recur, whereas with prompt clinical management under a physician's care, the fever typically resolves within a few days.",
     },
     {
       type: "heading",
@@ -5412,7 +5411,7 @@ export const blogs = [
       items: [
         "Plasmodium vivax: common in India; usually less severe, but can relapse weeks or months later because dormant forms stay in the liver",
         "Plasmodium falciparum: the more dangerous species; can progress quickly to severe disease",
-        "Vivax relapse: prevented with a full radical-cure course prescribed by a doctor, usually after a G6PD test",
+        "Vivax relapse: managed under medical guidance with appropriate clinical follow-up as advised by your doctor",
         "Cerebral malaria: falciparum infection affecting the brain, causing confusion, seizures, or loss of consciousness — a medical emergency",
       ],
     },
@@ -5423,7 +5422,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "Untreated or delayed falciparum malaria can cause severe anemia, cerebral malaria, kidney failure, breathing difficulty, jaundice, very low blood sugar, and shock. Early testing and prompt treatment are what prevent these.",
+      text: "Untreated or delayed falciparum malaria can cause severe anemia, cerebral complications, and other systemic risks. Early diagnostic testing and prompt medical evaluation are critical for preventing complications.",
     },
     {
       type: "heading",
@@ -5467,11 +5466,11 @@ export const blogs = [
     {
       type: "heading",
       level: 2,
-      text: "Malaria Treatment, and Is Malaria 100% Curable?",
+      text: "Malaria Medical Evaluation and Clinical Care",
     },
     {
       type: "paragraph",
-      text: "Malaria is curable with the right antimalarial medicine started early. The drug depends on the species, how severe the illness is, and whether you are pregnant, so it must be prescribed by a doctor, and severe malaria needs hospital treatment with injectable medicine. Never self-medicate, and complete the full course, including the radical-cure course for vivax, to prevent relapse. Falciparum malaria can be fatal if treatment is delayed.",
+      text: "Malaria requires prompt medical evaluation by a qualified physician. Your doctor will review the test results, evaluate the species, determine appropriate clinical management, and advise on supportive care. Never self-medicate. Falciparum malaria can progress rapidly if medical attention is delayed.",
     },
     {
       type: "heading",
@@ -5480,7 +5479,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "See a doctor the same day with your report. They will identify the species, assess how sick you are, start the matching treatment, and may order a CBC and other tests. Take every dose as prescribed, even after the fever stops.",
+      text: "Consult a doctor promptly with your report. They will assess your symptoms, evaluate the species, and recommend appropriate clinical care. Always follow the instructions provided by your healthcare provider.",
     },
     {
       type: "heading",
@@ -5489,7 +5488,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "Fever usually settles within 2-3 days of effective treatment, but tiredness and weakness can last a week or two. Recovery from anemia and a low platelet count takes a little longer, and vivax needs the full follow-up course to stay relapse-free.",
+      text: "Fever typically resolves within a few days under medical care, though tiredness and weakness can last a week or two. Recovery of platelet counts and hemoglobin takes additional time under clinical supervision.",
     },
     {
       type: "heading",
@@ -5605,7 +5604,7 @@ export const blogs = [
         "Test as soon as you have fever with chills — there is no waiting period like dengue or typhoid, and repeat if negative but fever continues",
         "The +, ++, +++ grades come from smear microscopy and show parasite density, not the antigen test",
         "A CBC cannot confirm malaria, though low platelets and anemia are common",
-        "Malaria is curable with prompt, doctor-prescribed treatment; confusion, seizures, breathing trouble, or repeated vomiting need hospital care",
+        "Patients typically recover with prompt medical care; confusion, seizures, breathing trouble, or repeated vomiting require emergency hospital evaluation",
       ],
     },
     {
@@ -5649,7 +5648,7 @@ export const blogs = [
     {
       question: "What is a positive malaria test?",
       answer:
-        "It means malaria parasites or their antigens were found, so you have a current infection. See a doctor the same day, because the species decides the treatment.",
+        "It indicates that malaria parasites or their antigens were detected in the blood sample, which may be seen in active infection. Consult a physician the same day for clinical evaluation.",
     },
     {
       question: "What does ++ mean in a malaria test?",
@@ -5659,7 +5658,7 @@ export const blogs = [
     {
       question: "Is malaria +++ serious?",
       answer:
-        "+++ means a high parasite density, which raises risk, especially with falciparum. Any positive result needs prompt treatment, and you should seek care urgently if you have warning signs.",
+        "+++ indicates a high parasite density on microscopy, which increases clinical risk. Any positive result warrants immediate physician consultation, and emergency hospital care if warning signs occur.",
     },
     {
       question: "What is the normal range for an MP test?",
@@ -5687,9 +5686,9 @@ export const blogs = [
         "Confusion or drowsiness, seizures, fast or difficult breathing, repeated vomiting, yellow eyes or skin, very little or dark urine, and bleeding or severe weakness. Any of these needs hospital care.",
     },
     {
-      question: "Is malaria 100% curable?",
+      question: "What is the recovery outlook for malaria?",
       answer:
-        "Yes, with prompt and correct antimalarial treatment. Falciparum can be fatal if delayed, and vivax needs a full course to prevent relapse.",
+        "With prompt medical evaluation and appropriate clinical care under a physician, patients generally recover well. Timely consultation is critical to avoid complications.",
     },
     {
       question: "Is fasting required for the malaria test?",
@@ -5818,7 +5817,7 @@ export const blogs = [
     {
       type: "answer",
       title: "Direct Answer: Blood Sugar Normal Range (FBS vs PPBS vs RBS)",
-      text: "Normal fasting blood sugar (FBS, 8-10 hour fast) is 70 to 99 mg/dL. Postprandial blood sugar (PPBS, 2 hours after meal) is less than 140 mg/dL. Random blood sugar (RBS, anytime) is under 140 mg/dL in healthy individuals. Fasting levels between 100 and 125 mg/dL indicate prediabetes, while 126 mg/dL or higher on repeat tests indicates diabetes. For an in-depth parameter comparison, see our dedicated guide: FBS, PPBS & RBS Normal Range."
+      text: "Normal fasting blood sugar (FBS, 8-10 hour fast) is 70 to 99 mg/dL. Postprandial blood sugar (PPBS, 2 hours after meal) is less than 140 mg/dL. Random blood sugar (RBS, anytime) is under 140 mg/dL in healthy individuals. Fasting levels between 100 and 125 mg/dL fall in the prediabetes screening range, while 126 mg/dL or higher on repeat testing requires clinical evaluation by a doctor. For an in-depth parameter comparison, see our dedicated guide: FBS, PPBS & RBS Normal Range."
     },
     {
       type: "paragraph",
@@ -6310,7 +6309,7 @@ export const blogs = [
 
   title: "Urine Routine Test Normal Values: Report Reading Chart",
 
-  excerpt: "Complete urine routine test normal values chart. Understand pus cells (0-5 HPF), RBCs, epithelial cells, pH, protein, sugar, and UTI diagnosis guidance.",
+  excerpt: "Complete urine routine test normal values chart. Understand pus cells (0-5 HPF), RBCs, epithelial cells, pH, protein, sugar, and clinical report interpretation.",
 
   category: "Health Tips",
 
@@ -6350,7 +6349,7 @@ export const blogs = [
     title: "Urine Routine Test Normal Values: Report Reading Chart",
     // 155 characters
     description:
-      "Complete urine routine test normal values chart. Understand pus cells (0-5 HPF), RBCs, epithelial cells, pH, protein, sugar, and UTI diagnosis guidance.",
+      "Complete urine routine test normal values chart. Understand pus cells (0-5 HPF), RBCs, epithelial cells, pH, protein, sugar, and clinical report interpretation.",
     keywords: [
       "urine routine test",
       "urine test",
@@ -6403,7 +6402,7 @@ export const blogs = [
     {
       type: "answer",
       title: "Direct Answer: Urine Routine Test Normal Values",
-      text: "In a healthy routine urine examination (Urine R/M), normal Pus Cells (WBCs) are 0–5 per HPF, Red Blood Cells (RBCs) are 0–2 per HPF, Epithelial Cells are few (0–5 per HPF), pH ranges from 4.5 to 8.0, Specific Gravity is 1.005–1.030, and Protein, Sugar, Ketones, and Bile Salts are all Negative (Nil). A pus cell count above 5 HPF indicates possible urinary tract infection (UTI) or inflammation requiring medical evaluation."
+      text: "In a healthy routine urine examination (Urine R/M), normal Pus Cells (WBCs) are 0–5 per HPF, Red Blood Cells (RBCs) are 0–2 per HPF, Epithelial Cells are few (0–5 per HPF), pH ranges from 4.5 to 8.0, Specific Gravity is 1.005–1.030, and Protein, Sugar, Ketones, and Bile Salts are all Negative (Nil). A pus cell count above 5 HPF may be seen in urinary tract inflammation or irritation; your doctor will interpret this alongside your symptoms."
     },
     {
       type: "table",
@@ -6414,14 +6413,14 @@ export const blogs = [
         ["Transparency / Appearance", "Physical", "Clear", "Cloudy or turbid (presence of WBCs, bacteria, crystals)"],
         ["Specific Gravity", "Physical", "1.005 – 1.030", "Kidney concentrating ability; low in high hydration, high in dehydration"],
         ["pH", "Chemical", "4.5 – 8.0 (Avg 5.5–6.5)", "Acidic vs alkaline balance influenced by diet and bacteria"],
-        ["Protein / Albumin", "Chemical", "Negative / Nil", "Trace to positive indicates glomerular leakage or fever"],
-        ["Glucose / Sugar", "Chemical", "Negative / Nil", "Glucosuria occurs when blood glucose exceeds renal threshold (~180 mg/dL)"],
-        ["Ketones", "Chemical", "Negative / Nil", "Present in prolonged fasting, starvation, or ketoacidosis"],
-        ["Pus Cells (WBCs)", "Microscopic", "0 – 5 / HPF", ">5 / HPF (pyuria) strongly suggests UTI or urinary tract inflammation"],
-        ["Red Blood Cells (RBCs)", "Microscopic", "0 – 2 / HPF", ">2 / HPF indicates microscopic hematuria (stones, infection, trauma)"],
-        ["Epithelial Cells", "Microscopic", "Few (0 – 5 / HPF)", "Moderate to numerous indicates urethral contamination or tubular shedding"],
-        ["Casts & Crystals", "Microscopic", "Nil to occasional normal crystals", "Granular/cellular casts suggest renal parenchymal disease"],
-        ["Bacteria", "Microscopic", "Nil", "Significant bacteria suggests active infection"]
+        ["Protein / Albumin", "Chemical", "Negative / Nil", "Trace to positive may be seen in fever, exercise, or protein leakage"],
+        ["Glucose / Sugar", "Chemical", "Negative / Nil", "Glucosuria may be seen when blood glucose exceeds renal threshold (~180 mg/dL)"],
+        ["Ketones", "Chemical", "Negative / Nil", "May be present in prolonged fasting, starvation, or ketoacidosis"],
+        ["Pus Cells (WBCs)", "Microscopic", "0 – 5 / HPF", ">5 / HPF may be seen in urinary tract inflammation or infection; your doctor will interpret this with your symptoms"],
+        ["Red Blood Cells (RBCs)", "Microscopic", "0 – 2 / HPF", ">2 / HPF may be seen in urinary tract irritation, stones, or infection; requires physician correlation"],
+        ["Epithelial Cells", "Microscopic", "Few (0 – 5 / HPF)", "Moderate to numerous may be seen in sample contamination or epithelial shedding"],
+        ["Casts & Crystals", "Microscopic", "Nil to occasional normal crystals", "Granular or cellular casts may be seen in kidney conditions; consult a physician for evaluation"],
+        ["Bacteria", "Microscopic", "Nil", "May be seen in bacterial presence; requires clinical evaluation and possible urine culture"]
       ]
     },
     {
@@ -7296,8 +7295,8 @@ export const blogs = [
     name: SITE_CONFIG.fullName,
     image: SITE_CONFIG.logo,
   },
-  publishedAt: "2026-11-30T08:00:00.000Z",
-  updatedAt: "2026-11-30T08:00:00.000Z",
+  publishedAt: "2026-11-30T10:00:00+05:30",
+  updatedAt: "2026-11-30T10:00:00+05:30",
   readingTime: "11 min read",
   coverImage: "/blogs/typhoid-test-guide.webp",
   featured: true,
@@ -7358,7 +7357,7 @@ export const blogs = [
     {
       type: "answer",
       title: "Direct Answer: Widal vs Typhidot - Which Is Better?",
-      text: "Typhidot is generally more reliable and clinically preferred during the first week of fever (Days 2 to 5) because it detects early IgM antibodies specific to Salmonella Typhi. In contrast, the Widal test measures agglutinating antibodies that typically only become detectable after 7 to 10 days of continuous fever. However, in endemic regions like India, prior infections or vaccinations can cause baseline positive Widal titers, and a blood culture remains the gold standard for definitive diagnosis."
+      text: "Typhidot is generally more reliable and clinically preferred during the first week of fever (Days 2 to 5) because it detects early IgM antibodies specific to Salmonella Typhi. In contrast, the Widal test measures agglutinating antibodies that typically only become detectable after 7 to 10 days of continuous fever. However, in endemic regions like India, prior infections or vaccinations can cause baseline positive Widal titers, and a blood culture remains the gold standard for definitive confirmation."
     },
     {
       type: "paragraph",
@@ -7374,13 +7373,13 @@ export const blogs = [
       title: "Comprehensive Comparison: Widal Agglutination vs Typhidot Rapid Assay",
       headers: ["Diagnostic Feature", "Widal Test", "Typhidot Test", "Clinical Significance"],
       rows: [
-        ["Testing Method", "Tube or Slide Agglutination Assay", "Dot ELISA / Immunochromatographic Rapid Assay", "Typhidot uses modern recombinant membrane proteins"],
-        ["Target Detected", "Agglutinating antibodies to S. Typhi O & H antigens", "Specific IgM and IgG antibodies to 50 kDa OMP", "Typhidot separates acute (IgM) from past (IgG) infection"],
-        ["Optimal Testing Day", "Day 7 to 10 onwards of continuous fever", "Early phase: Day 2 to 5 of fever onset", "Typhidot detects typhoid much earlier in the illness"],
-        ["Significant Reference Titer", "Titer ≥ 1:160 in endemic areas (or 4-fold rise)", "IgM Positive (indicates active acute infection)", "Single Widal titer of 1:80 is often borderline in India"],
+        ["Testing Method", "Tube or Slide Agglutination Assay", "Dot ELISA / Immunochromatographic Rapid Assay", "Typhidot uses recombinant outer membrane proteins"],
+        ["Target Detected", "Agglutinating antibodies to S. Typhi O & H antigens", "Specific IgM and IgG antibodies to 50 kDa OMP", "Typhidot detects IgM and IgG antibodies separately"],
+        ["Optimal Testing Day", "Typically considered after about 7 to 10 days of continuous fever", "Early phase: Day 2 to 5 of fever onset", "Typhidot detects antibodies earlier in the fever course"],
+        ["Reference Cut-off / Titer", "Many labs reference ~1:160 (cut-offs vary by lab/region)", "Detects specific IgM and IgG antibodies to outer membrane protein", "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms."],
         ["Turnaround Time", "Typically same day (4–6 hours)", "Rapid result (30 minutes to 2 hours)", "Both tests offer prompt turnaround"],
-        ["Cross-Reactivity Risk", "High (cross-reacts with malaria, dengue, enterobacteria)", "Lower (higher specificity for S. Typhi OMP)", "Clinical symptom correlation is always required"],
-        ["Confirmatory Standard", "Paired sera 7-10 days apart (4-fold rise)", "Blood Culture (isolated during week 1)", "Blood culture remains the clinical gold standard"]
+        ["Cross-Reactivity Risk", "High (cross-reacts with other fevers or baseline antibodies)", "Lower (higher specificity for S. Typhi OMP)", "Clinical symptom correlation is always required"],
+        ["Confirmatory Standard", "Paired sera 7-10 days apart (4-fold rise)", "Blood Culture (isolated during week 1)", "Blood culture remains the clinical standard for definitive confirmation"]
       ]
     },
     {
@@ -7394,7 +7393,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "If antibodies are present in your blood, clumping (agglutination) occurs. The result is expressed as a dilution ratio (e.g. 1:40, 1:80, 1:160, 1:320). In non-endemic countries, a titer of 1:80 might be suggestive, but across northern India and the Tricity region, baseline healthy individuals frequently carry background titers of 1:40 or 1:80 due to past exposures. Therefore, clinical guidelines typically consider an O or H titer of 1:160 or greater—or a four-fold rising titer between two samples drawn 7 days apart—as clinically meaningful."
+      text: "If antibodies are present in your blood, clumping (agglutination) occurs. The result is expressed as a dilution ratio (such as 1:40, 1:80, 1:160, 1:320). Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms."
     },
     {
       type: "heading",
@@ -7408,10 +7407,10 @@ export const blogs = [
     {
       type: "list",
       items: [
-        "Typhidot IgM Positive: Indicates acute, active typhoid infection. IgM antibodies typically appear as early as the 2nd or 3rd day of fever.",
-        "Typhidot IgG Positive: Indicates past infection or late convalescent stage. IgG antibodies can persist in the bloodstream for months or years.",
-        "Both IgM and IgG Positive: Indicates acute typhoid fever in an individual who is mounting a mature antibody response or has had prior exposure.",
-        "Both IgM and IgG Negative: No detectable typhoid antibodies. If high fever persists, repeat testing or alternative diagnostic investigations (such as blood culture, CBC, or malaria/dengue screening) are advised."
+        "Typhidot IgM Positive: Detects early IgM antibodies against the outer membrane protein of Salmonella Typhi, which may be seen in the early phase of fever. Your doctor will interpret this with your symptoms.",
+        "Typhidot IgG Positive: Detects IgG antibodies against the outer membrane protein, which may reflect past exposure or a later stage of illness. Your doctor will correlate this with your clinical picture.",
+        "Both IgM and IgG Positive: Detects both early IgM and secondary IgG antibodies, which may be seen when an evolving immune response is present. Your doctor will interpret this finding alongside your clinical symptoms.",
+        "Both IgM and IgG Negative: Detects neither IgM nor IgG antibodies at reportable levels. If fever persists, your doctor may recommend repeating the test or considering other investigations."
       ]
     },
     {
@@ -7421,15 +7420,14 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "Unlike biochemical blood tests that produce continuous numerical values (such as blood glucose or creatinine), typhoid tests produce antibody titers or qualitative reactive/non-reactive results:"
+      text: "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms:"
     },
     {
       type: "list",
       items: [
-        "Normal / Negative Widal Result: Titers below 1:80 for both S. Typhi O and S. Typhi H antigens.",
-        "Borderline Widal Result: Titers of 1:80 (often reflects past exposure, vaccination, or early infection; requires re-evaluation).",
-        "Positive / Significant Widal Result: Titers of 1:160 or 1:320 or higher, especially when correlated with progressive fever, headache, and abdominal discomfort.",
-        "Normal Typhidot Result: Non-reactive (Negative) for both IgM and IgG bands."
+        "Widal Agglutination Titer: Baseline titres vary geographically; many laboratories report dilution steps (1:40, 1:80, 1:160, 1:320). A single value cannot confirm or exclude illness—your physician will review the report with your fever pattern.",
+        "Typhidot Assay: Qualitative result reporting the presence or absence of detectable IgM or IgG antibodies against Salmonella Typhi outer membrane protein.",
+        "Laboratory Reference Ranges: Always refer to the reference values printed directly on your individual diagnostic report."
       ]
     },
     {
@@ -7440,7 +7438,7 @@ export const blogs = [
     {
       type: "warning",
       title: "When to See a Doctor Immediately",
-      text: "Typhoid fever is caused by invasive Salmonella bacteria that can lead to intestinal ulceration, gastrointestinal bleeding, or perforation if untreated. Consult a doctor promptly if you have a fever lasting over 3 days that progressively rises in the evening, severe stomach pain, persistent vomiting, dark or bloody stools, extreme weakness, or confusion. Treatment requires specific antibiotics prescribed by a physician based on local resistance patterns. Never take antibiotics without medical evaluation."
+      text: "Typhoid fever is caused by invasive Salmonella bacteria that can lead to complications if medical care is delayed. Consult a doctor promptly if you have a fever lasting over 3 days that progressively rises in the evening, severe stomach pain, persistent vomiting, dark stools, extreme weakness, or confusion. Medical evaluation by a qualified doctor is necessary for appropriate management. Never take non-prescribed medicines without medical guidance."
     },
     {
       type: "heading",
@@ -7483,7 +7481,7 @@ export const blogs = [
         },
         {
           title: "Typhidot Test (₹400)",
-          description: "Rapid IgM & IgG antibody screening for early typhoid fever diagnosis.",
+          description: "Rapid IgM & IgG antibody screening for early enteric fever evaluation.",
           href: "/tests/typhidot-test"
         },
         {
@@ -7515,11 +7513,11 @@ export const blogs = [
     },
     {
       question: "Typhidot IgM positive aane ka kya matlab hota hai?",
-      answer: "Typhidot IgM positive ka matlab hai ki aapke khoon mein typhoid bacteria (Salmonella Typhi) ke khilaf shuruaati antibodies payi gayi hain, jo haliya ya active infection ki taraf ishara karti hain. Turant physician se consult karein."
+      answer: "Typhidot IgM positive ka matlab hai ki blood sample mein Salmonella Typhi outer membrane protein ke khilaf early antibodies detect hui hain. Ye bukhar ke shuruaati dino mein dekhi ja sakti hain. Doctor se consult karein jo symptoms ke saath report ka evaluation karenge."
     },
     {
       question: "Widal test mein 1:80 ya 1:160 normal range kya hoti hai?",
-      answer: "India mein 1:40 ya 1:80 titer aksar purane infection ya baseline immunity ki wajah se normal ho sakta hai. Jab S. Typhi O ya H titer 1:160 ya usse zyada ho, tab doctor ise clinical typhoid maankar antibiotic treatment shuru karte hain."
+      answer: "Cut-offs alag-alag labs, geographical regions aur bukhar ke dino ke hisaab se badalte hain. Kai labs 1:160 ko reference point manti hain. Apne report par likhi reference range dekhein aur doctor se consult karein jo symptoms ke saath iska interpretation karenge."
     },
     {
       question: "Typhoid test ke liye khali pet (fasting) rehna zaroori hai?",
@@ -7555,8 +7553,8 @@ export const blogs = [
     name: SITE_CONFIG.fullName,
     image: SITE_CONFIG.logo,
   },
-  publishedAt: "2026-11-30T08:00:00.000Z",
-  updatedAt: "2026-11-30T08:00:00.000Z",
+  publishedAt: "2026-11-30T10:00:00+05:30",
+  updatedAt: "2026-11-30T10:00:00+05:30",
   readingTime: "10 min read",
   coverImage: "/blogs/blood-sugar-test-guide.webp",
   featured: true,
@@ -7617,7 +7615,7 @@ export const blogs = [
     {
       type: "answer",
       title: "Direct Answer: FBS vs PPBS vs RBS Normal Ranges",
-      text: "Fasting Blood Sugar (FBS, 8–10 hour fast) normal range is 70 to 99 mg/dL. Postprandial Blood Sugar (PPBS, exactly 2 hours after a meal) normal range is less than 140 mg/dL. Random Blood Sugar (RBS, tested at any time) normal range is under 140 mg/dL in healthy individuals. A fasting reading between 100 and 125 mg/dL indicates prediabetes, while an FBS of 126 mg/dL or higher on repeat tests indicates diabetes."
+      text: "Fasting Blood Sugar (FBS, 8–10 hour fast) normal range is 70 to 99 mg/dL. Postprandial Blood Sugar (PPBS, exactly 2 hours after a meal) normal range is less than 140 mg/dL. Random Blood Sugar (RBS, tested at any time) normal range is under 140 mg/dL in healthy individuals. Fasting readings between 100 and 125 mg/dL fall in the prediabetes screening range, while an FBS of 126 mg/dL or higher on repeat tests requires clinical evaluation by your doctor."
     },
     {
       type: "paragraph",
@@ -7631,7 +7629,7 @@ export const blogs = [
     {
       type: "table",
       title: "Standard Blood Sugar Reference Intervals (American Diabetes Association)",
-      headers: ["Test Type", "Full Form", "Fasting Protocol", "Normal Value", "Prediabetes Range", "Diabetes Diagnostic Cutoff"],
+      headers: ["Test Type", "Full Form", "Fasting Protocol", "Normal Value", "Prediabetes Range", "Clinical Evaluation Threshold"],
       rows: [
         ["FBS", "Fasting Blood Sugar", "8 to 10 hours overnight fasting", "70 – 99 mg/dL", "100 – 125 mg/dL", "≥ 126 mg/dL (confirmed on repeat)"],
         ["PPBS", "Postprandial Blood Sugar", "Exactly 2 hours after meal", "< 140 mg/dL", "140 – 199 mg/dL", "≥ 200 mg/dL"],
@@ -7680,7 +7678,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "RBS stands for Random Blood Sugar. It can be measured at any point during the day regardless of when meals were consumed. In healthy adults, insulin production keeps random blood sugar under 140 mg/dL throughout the day. While an RBS cannot formally diagnose prediabetes because meal timing is uncontrolled, a random value of 200 mg/dL or higher in someone experiencing classic symptoms (polyuria, polydipsia, unexplained weight loss) strongly points to diabetes and warrants an immediate fasting or HbA1c test."
+      text: "RBS stands for Random Blood Sugar. It can be measured at any point during the day regardless of when meals were consumed. In healthy adults, insulin production keeps random blood sugar under 140 mg/dL throughout the day. While an RBS is a general screening test and not a standalone evaluation because meal timing is uncontrolled, a random value of 200 mg/dL or higher in someone experiencing symptoms (such as frequent thirst or urination) warrants prompt medical consultation and follow-up fasting or HbA1c testing."
     },
     {
       type: "heading",

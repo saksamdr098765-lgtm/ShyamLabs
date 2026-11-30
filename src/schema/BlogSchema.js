@@ -14,8 +14,8 @@ export function getBlogSchema(blog) {
       headline: blog.title,
       description: blog.excerpt,
       image: [`${SITE_CONFIG.url}${blog.coverImage}`],
-      datePublished: blog.publishedAt ? new Date(blog.publishedAt).toISOString() : "2026-09-05T08:00:00.000Z",
-      dateModified: blog.updatedAt ? new Date(blog.updatedAt).toISOString() : (blog.publishedAt ? new Date(blog.publishedAt).toISOString() : "2026-11-30T08:00:00.000Z"),
+      datePublished: blog.publishedAt || "2026-11-30T10:00:00+05:30",
+      dateModified: blog.updatedAt || blog.publishedAt || "2026-11-30T10:00:00+05:30",
       inLanguage: "en-IN",
       author: {
         "@type": "Organization",

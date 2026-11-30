@@ -33,7 +33,7 @@ export const tests = [
   popular: true,
 
   description:
-    "Malaria antigen test (MP test) detects Plasmodium vivax and falciparum parasite antigens in your blood for quick diagnosis of malaria.",
+    "Malaria antigen test (MP test) detects Plasmodium vivax and falciparum parasite antigens in your blood to assist in the medical evaluation of fever.",
 
   price: 150,
   reportTime: "24 Hours",
@@ -134,7 +134,7 @@ export const tests = [
 
     description: [
       "MP stands for Malaria Parasite. The malaria antigen test is a rapid blood test that looks for proteins released by the malaria parasite, and it reports whether Plasmodium vivax or Plasmodium falciparum antigens are present. Malaria is spread by the bite of infected female Anopheles mosquitoes.",
-      "The antigen test gives a clear positive or negative answer and is useful for quick diagnosis. A negative result does not completely rule malaria out, especially if the test was done very early, so if fever with chills continues your doctor may repeat the test or advise a blood smear. A CBC is often added, since low platelets and anemia are common in malaria.",
+      "The antigen test gives a clear positive or negative answer and is useful for rapid screening. A negative result does not completely rule malaria out, especially if the test was done very early, so if fever with chills continues your doctor may repeat the test or advise a blood smear. A CBC is often added, since low platelets and anemia are common in malaria.",
     ],
 
     included: [
@@ -161,9 +161,9 @@ export const tests = [
           "Parasites are easiest to detect during or soon after a fever spike with chills. Don't wait for several days of fever before getting tested.",
       },
       {
-        title: "Tell Us About Antimalarial or Antibiotic Use",
+        title: "Tell Us About Any Prior Medicine Use",
         description:
-          "If you have already taken antimalarial medicines, mention it, since treatment can make the result less reliable.",
+          "If you have already taken medicines, mention it, since prior medication can make the result less reliable.",
       },
     ],
   },
@@ -243,7 +243,7 @@ export const tests = [
       {
         question: "What does a positive malaria test mean?",
         answer:
-          "It means malaria parasite antigens were found, so you have a current infection. See a doctor the same day, because the species matters for choosing treatment.",
+          "It indicates that malaria parasite antigens were detected, which may be seen in active malaria infection. Consult a physician promptly for clinical evaluation.",
       },
       {
         question: "What does a negative malaria test mean?",
@@ -263,7 +263,7 @@ export const tests = [
       {
         question: "Can the malaria test be a false negative?",
         answer:
-          "Yes. It can happen if the test is done too early, when parasite levels are low, after antimalarial treatment, or because of a technical issue. Repeating the test or adding a blood smear helps.",
+          "Yes. It can happen if the test is done too early, when parasite levels are low, after taking medicines, or because of a technical issue. Repeating the test or adding a blood smear helps.",
       },
       {
         question: "Can a CBC confirm malaria?",
@@ -3206,7 +3206,7 @@ export const tests = [
   popular: true,
 
   description:
-    "Widal test measures antibody titres against Salmonella Typhi and Paratyphi to support the diagnosis of typhoid (enteric) fever.",
+    "Widal test measures antibody titres against Salmonella Typhi and Paratyphi to assist in the clinical evaluation of enteric fever.",
 
   price: 200,
   reportTime: "24 Hours",
@@ -3307,7 +3307,7 @@ export const tests = [
 
     description: [
       "The Widal test is named after the French physician Georges Fernand Widal, so it has no abbreviation or 'full form'. It is an agglutination test that measures antibodies your body makes against Salmonella Typhi (the typhoid bacterium) and Salmonella Paratyphi, reported as titres such as 1:80, 1:160, or 1:320.",
-      "A Widal test supports a typhoid diagnosis but cannot confirm it on its own. Antibodies only rise after about a week of fever, past infections and vaccination can cause positive results, and normal baseline titres are higher in areas where typhoid is common. Doctors read the titre together with your symptoms and, where needed, other tests such as Typhidot or blood culture.",
+      "A Widal test assists in evaluating enteric fever but cannot provide a standalone confirmation on its own. Antibodies only rise after about a week of fever, past infections and vaccination can cause positive results, and normal baseline titres are higher in areas where typhoid is common. Doctors read the titre together with your symptoms and, where needed, other tests such as Typhidot or blood culture.",
     ],
 
     included: [
@@ -3403,7 +3403,7 @@ export const tests = [
       {
         question: "What is the full form of the Widal test?",
         answer:
-          "Widal is not an abbreviation. It is named after French physician Georges Fernand Widal, who described the agglutination test used to support the diagnosis of typhoid fever.",
+          "Widal is not an abbreviation. It is named after French physician Georges Fernand Widal, who described the agglutination test used to assist in the evaluation of enteric fever.",
       },
       {
         question: "What does the Widal test measure?",
@@ -3413,12 +3413,12 @@ export const tests = [
       {
         question: "What is the normal range of the Widal test?",
         answer:
-          "Typically a titre below 1:80 is considered negative. In areas where typhoid is common, low titres of 1:80 can be present in healthy people, so labs and doctors usually look for 1:160 or higher. Cut-offs vary by lab and region.",
+          "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms.",
       },
       {
         question: "Is 1:80, 1:160, or 1:320 positive on the Widal test?",
         answer:
-          "1:80 is often a borderline or baseline value. 1:160 is considered significant by many labs, and 1:320 or higher is more strongly suggestive of typhoid when you also have fever and symptoms. Your doctor interprets it with your clinical picture.",
+          "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms.",
       },
       {
         question: "What does a positive Widal test mean?",
@@ -3501,7 +3501,7 @@ export const tests = [
   popular: true,
 
   description:
-    "Typhidot test detects IgM and IgG antibodies against Salmonella Typhi, giving a rapid result to help diagnose typhoid fever early.",
+    "Typhidot test detects IgM and IgG antibodies against Salmonella Typhi, giving a rapid result to assist in the early clinical evaluation of enteric fever.",
 
   price: 400,
   reportTime: "24 Hours",
@@ -3602,7 +3602,7 @@ export const tests = [
 
     description: [
       "The Typhidot test is a rapid blood test that detects IgM and IgG antibodies against a protein of Salmonella Typhi, the bacterium that causes typhoid fever. It can turn positive earlier than the Widal test, often within the first 2-3 days of fever, and gives a result quickly.",
-      "IgM suggests a recent infection, IgG alone suggests past exposure, and both together point to an acute or early infection. Typhidot supports a diagnosis but does not replace blood culture, which is the most reliable confirmation. IgM can also stay positive for weeks after recovery, so your doctor reads the result with your symptoms.",
+      "The test detects IgM and IgG antibodies against outer membrane protein. IgM antibodies may be seen in the early phase of illness, while IgG antibodies may reflect past exposure. Typhidot supports clinical evaluation but does not replace blood culture. Your doctor will interpret the result alongside your symptoms.",
     ],
 
     included: [
@@ -3696,7 +3696,7 @@ export const tests = [
       {
         question: "What is the Typhidot test?",
         answer:
-          "It is a rapid blood test that detects IgM and IgG antibodies against Salmonella Typhi to help diagnose typhoid fever early. Typhidot is the name of the test, while typhoid is the disease.",
+          "It is a rapid blood test that detects IgM and IgG antibodies against Salmonella Typhi to assist in the early clinical evaluation of enteric fever. Typhidot is the name of the test, while typhoid is the disease.",
       },
       {
         question: "Are typhoid and Typhidot the same?",
@@ -3706,12 +3706,12 @@ export const tests = [
       {
         question: "What does a positive Typhidot IgM mean?",
         answer:
-          "It suggests a recent or current typhoid infection, especially with fever and typical symptoms. It is not a final confirmation, because IgM can stay positive for weeks and other infections can occasionally cross-react. Your doctor decides on treatment.",
+          "It indicates that early IgM antibodies against Salmonella Typhi outer membrane protein were detected, which may be seen in the early days of fever. Your doctor will interpret this alongside your clinical symptoms.",
       },
       {
         question: "What does a positive Typhidot IgG mean?",
         answer:
-          "IgG alone usually points to past exposure or an older infection. IgM and IgG both positive suggests an acute or early infection.",
+          "Detects IgG antibodies, which may reflect past exposure. When both IgM and IgG are detected, it reflects an evolving antibody response that your doctor will evaluate with your clinical symptoms.",
       },
       {
         question: "What does a negative Typhidot result mean?",
@@ -3726,7 +3726,7 @@ export const tests = [
       {
         question: "Does a positive Typhidot IgM confirm typhoid?",
         answer:
-          "It strongly supports it when combined with symptoms, but blood culture is the confirmatory test. Doctors usually start treatment based on the clinical picture plus the test result.",
+          "It detects antibodies that may be seen in enteric fever, while blood culture is the definitive test that identifies the bacteria. Your doctor will interpret all findings in context with your illness.",
       },
       {
         question: "Typhidot vs blood culture: which is better?",
