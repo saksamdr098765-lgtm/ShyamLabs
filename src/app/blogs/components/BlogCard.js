@@ -68,7 +68,7 @@ export default function BlogCard({ blog }) {
           </div>
 
           <span className="inline-flex items-center gap-1 font-bold text-[#0A4F8A]">
-            Read More
+            Read Complete Guide
             <FiArrowRight className="text-xs transition-transform duration-300 group-hover:translate-x-0.5" />
           </span>
         </div>

@@ -62,7 +62,7 @@ export default function DiagnosticServices({ location }) {
               </div>
 
               <div className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[#0A4F8A] sm:text-sm">
-                Learn More
+                <span>View Service Details</span>
                 <FiArrowRight className="text-xs transition-transform group-hover:translate-x-0.5" />
               </div>
             </TrackingLink>

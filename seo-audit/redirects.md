@@ -67,6 +67,7 @@ The table below lists every specific page-level 301 redirect required to resolve
 | `/locations/malaria-test-in-chandigarh` | **301** | `/tests/mp-antigen-test` | Pure doorway page with templated filler sentences ("Chandigarh, Chandigarh"). Consolidate into canonical test page /tests/mp-antigen-test. |
 | `/locations/blood-sugar-test-in-chandigarh` | **301** | `/tests/blood-sugar-test` | Pure doorway page with templated filler sentences ("Chandigarh, Chandigarh"). Consolidate into canonical test page /tests/blood-sugar-test. |
 | `/locations/urine-test-in-chandigarh` | **301** | `/tests/urine-examination` | Pure doorway page with templated filler sentences ("Chandigarh, Chandigarh"). Consolidate into canonical test page /tests/urine-examination. |
+| `/locations/new-chandigarh-mullanpur` | **301** | `/locations/panchkula` | 0 GSC impressions, unconfirmed service area, thin duplicate doorway content. 301 redirect to primary Panchkula hub. |
 | `/services/thyroid-test-panchkula` | **301** | `/tests/thyroid-profile-test` | Duplicate URL cannibalizing canonical test page /tests/thyroid-profile-test. Merge and 301 redirect. |
 | `/services/vitamin-d-test-panchkula` | **301** | `/tests/vitamin-d-test` | Duplicate URL cannibalizing canonical test page /tests/vitamin-d-test. Merge and 301 redirect. |
 | `/services/lipid-profile-test-panchkula` | **301** | `/tests/lipid-profile` | Duplicate URL cannibalizing canonical test page /tests/lipid-profile. Merge and 301 redirect. |

@@ -126,17 +126,26 @@ export default function PopularTests() {
     <section className="relative bg-slate-50/70 py-12 sm:py-16 lg:py-20 border-y border-slate-200/60">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-blue-200 bg-blue-50 text-[#0A4F8A] text-xs font-bold uppercase tracking-wider">
-            <FiActivity size={13} />
-            <span>Diagnostic Blood Tests</span>
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div className="max-w-3xl">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-blue-200 bg-blue-50 text-[#0A4F8A] text-xs font-bold uppercase tracking-wider">
+              <FiActivity size={13} />
+              <span>Diagnostic Blood Tests</span>
+            </div>
+            <h2 className="mt-3 text-2xl sm:text-4xl font-black text-slate-900 tracking-tight">
+              Popular Blood Tests in Panchkula &amp; Tricity
+            </h2>
+            <p className="mt-2 sm:mt-3 text-sm sm:text-base text-slate-600 leading-relaxed font-medium">
+              Routine diagnostic screening with transparent pricing, doorstep sample collection, and digital reports delivered on WhatsApp. Tests processed at a partner laboratory.
+            </p>
           </div>
-          <h2 className="mt-3 text-2xl sm:text-4xl font-black text-slate-900 tracking-tight">
-            Popular Blood Tests in Panchkula &amp; Tricity
-          </h2>
-          <p className="mt-2 sm:mt-3 text-sm sm:text-base text-slate-600 leading-relaxed font-medium">
-            Routine diagnostic screening with transparent pricing, doorstep sample collection, and digital reports delivered on WhatsApp. Tests processed at a partner laboratory.
-          </p>
+          <Link
+            href="/tests"
+            className="shrink-0 inline-flex items-center gap-1.5 rounded-xl border border-[#0A4F8A]/30 bg-white px-4 py-2.5 text-xs font-bold text-[#0A4F8A] hover:bg-[#0A4F8A] hover:text-white transition shadow-2xs self-start md:self-auto"
+          >
+            <span>Browse All 60 Tests</span>
+            <FiArrowRight size={13} />
+          </Link>
         </div>
 
         {/* 10 Popular Test Cards Grid */}

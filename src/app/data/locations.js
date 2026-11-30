@@ -12,7 +12,7 @@ export const locations = [
   title: "Blood Test in Chandigarh",
 
   shortDescription:
-    "Looking for a blood test in Chandigarh? Shyam Budget Friendly Labs offers affordable pathology services, home sample collection, CBC tests, thyroid tests, diabetes screening, vitamin tests, and full body health checkups with accurate reports.",
+    "Home sample collection in Chandigarh available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
 
 
   hours: SITE_CONFIG.hours,
@@ -364,7 +364,7 @@ At Shyam Budget Friendly Labs, we focus on delivering accurate diagnostics, affo
   title: "Blood Test in Ambala",
 
   shortDescription:
-    "Looking for a blood test in Ambala? Shyam Budget Friendly Labs offers affordable pathology services, home sample collection, CBC tests, thyroid tests, diabetes screening, vitamin tests, and full body health checkups with accurate reports.",
+    "Home sample collection in Ambala available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
 
 
 
@@ -720,7 +720,7 @@ At Shyam Budget Friendly Labs, we focus on affordable pricing, dependable diagno
   title: "Blood Test in Patiala",
 
   shortDescription:
-    "Looking for a blood test in Patiala? Shyam Budget Friendly Labs offers affordable pathology services, home sample collection, CBC tests, thyroid tests, diabetes screening, vitamin tests, and full body health checkups with accurate reports.",
+    "Home sample collection in Patiala available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
 
 
 
@@ -1076,7 +1076,7 @@ At Shyam Budget Friendly Labs, we focus on affordable pricing, dependable diagno
   title: "Blood Test in Rajpura",
 
   shortDescription:
-    "Looking for a blood test in Rajpura? Shyam Budget Friendly Labs offers affordable pathology services, home sample collection, CBC tests, thyroid tests, diabetes screening, vitamin tests, and full body health checkups with accurate reports.",
+    "Home sample collection in Rajpura available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
 
 
 
@@ -1806,7 +1806,7 @@ Shyam Budget Friendly Labs is committed to making quality diagnostic testing aff
   title: "Blood Test in Mohali",
 
   shortDescription:
-    "Looking for a blood test in Mohali? Shyam Budget Friendly Labs offers affordable pathology services, home sample collection, CBC tests, thyroid tests, diabetes screening, vitamin tests, and full body health checkups with accurate reports.",
+    "Home sample collection in Mohali available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
 
  
 
@@ -2162,7 +2162,7 @@ At Shyam Budget Friendly Labs, we focus on accurate diagnostics, affordable pric
   title: "Blood Test in Zirakpur",
 
   shortDescription:
-    "Book affordable blood tests in Zirakpur with Shyam Budget Friendly Labs. Get home sample collection, CBC test, thyroid profile, HbA1c diabetes test, vitamin D & B12 tests, lipid profile, full body checkups, and accurate digital pathology reports.",
+    "Home sample collection in Zirakpur available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
 
  
 
@@ -2534,7 +2534,7 @@ At Shyam Budget Friendly Labs, our goal is to provide accurate diagnostics, affo
   title: "Blood Test in Pinjore",
 
   shortDescription:
-    "Book affordable blood tests in Pinjore with Shyam Budget Friendly Labs. Get home sample collection, CBC Test, Thyroid Profile, HbA1c Diabetes Test, Vitamin D & B12 Tests, Lipid Profile, Full Body Health Checkups, Kidney Function Tests, Liver Function Tests, and accurate digital pathology reports across Pinjore and nearby areas.",
+    "Home sample collection in Pinjore available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
 
 
 
@@ -2888,7 +2888,7 @@ Patients receive accurate pathology reports digitally through WhatsApp, email, a
   title: "Blood Test in Kalka",
 
   shortDescription:
-    "Book affordable blood tests in Kalka with Shyam Budget Friendly Labs. Get home sample collection, CBC Test, Blood Sugar Test, Thyroid Profile, HbA1c Diabetes Test, Vitamin D & B12 Tests, Lipid Profile, Kidney Function Test, Liver Function Test, Urine Tests, Full Body Health Checkups, and accurate pathology reports across Kalka and nearby areas.",
+    "Home sample collection in Kalka available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
 
 
   hours: SITE_CONFIG.hours,

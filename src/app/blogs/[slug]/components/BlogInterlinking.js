@@ -39,7 +39,7 @@ export default function BlogInterlinking({
 
               {item.href && (
                 <div className="mt-4 flex items-center gap-2 font-medium text-[#0A4F8A]">
-                  Learn More
+                  <span>Read Full Guide</span>
                   <FiArrowRight className="transition-transform duration-300 group-hover:translate-x-1" />
                 </div>
               )}

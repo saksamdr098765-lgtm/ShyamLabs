@@ -24,7 +24,7 @@ export default function Breadcrumb({ testName }) {
 
         <li>
           <Link
-            href="/packages"
+            href="/tests"
             className="rounded-lg px-1 py-1 text-slate-500 transition-colors hover:text-[#0A4F8A]"
           >
             Diagnostic Tests

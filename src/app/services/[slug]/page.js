@@ -19,14 +19,15 @@ import ServiceCTA from "./components/ServiceCTA";
 import RelatedTests from "./components/RelatedTest";
 
 export async function generateStaticParams() {
-  return (services || []).map((service) => ({
-    slug: service.slug,
-  }));
+  // Only home-sample-collection is a live service; test-specific services are 301 redirected to /tests/
+  return [{ slug: "home-sample-collection" }];
 }
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
-  const service = (services || []).find((item) => item.slug === slug);
+  const service = (services || []).find(
+    (item) => item.slug === slug && item.slug === "home-sample-collection"
+  );
 
   if (!service) {
     return {};
@@ -78,7 +79,9 @@ export async function generateMetadata({ params }) {
 
 export default async function ServicePage({ params }) {
   const { slug } = await params;
-  const service = (services || []).find((item) => item.slug === slug);
+  const service = (services || []).find(
+    (item) => item.slug === slug && item.slug === "home-sample-collection"
+  );
 
   if (!service) {
     notFound();

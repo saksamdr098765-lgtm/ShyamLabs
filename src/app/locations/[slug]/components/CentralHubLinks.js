@@ -77,7 +77,7 @@ export default function CentralHubLinks({ location }) {
                 </div>
 
                 <div className="mt-6 flex items-center gap-2 text-xs font-bold text-blue-400 group-hover:text-blue-300">
-                  <span>{item.btnText || "Learn More"}</span>
+                  <span>{item.btnText || "View Location Details"}</span>
                   <FiArrowRight className="transition-transform duration-300 group-hover:translate-x-1" />
                 </div>
               </TrackingLink>

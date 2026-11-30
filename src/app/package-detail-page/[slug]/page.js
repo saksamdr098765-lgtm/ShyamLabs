@@ -2,17 +2,27 @@ import { notFound } from "next/navigation";
 import PackageDetailPage from "./packagedetailpageClient";
 import packagesData from "@/app/packagesData";
 
+const EXCLUDED_PACKAGE_SLUGS = new Set([
+  "home-sample-collection",
+  "fasting-blood-sugar",
+  "random-blood-sugar",
+  "lipid-profile-test",
+  "vitamin-d3-vitamin-b12-screening",
+]);
+
 export async function generateStaticParams() {
-  return packagesData.map((pac) => ({
-    slug: pac.slug,
-  }));
+  return packagesData
+    .filter((pac) => !EXCLUDED_PACKAGE_SLUGS.has(pac.slug))
+    .map((pac) => ({
+      slug: pac.slug,
+    }));
 }
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
 
   const packageData = packagesData.find(
-    (pkg) => pkg.slug === slug
+    (pkg) => pkg.slug === slug && !EXCLUDED_PACKAGE_SLUGS.has(pkg.slug)
   );
 
   if (!packageData) {
@@ -67,7 +77,7 @@ export async function generateMetadata({ params }) {
 export default async function Page({ params }) {
   const { slug } = await params;
   const packageData = packagesData.find(
-    (pkg) => pkg.slug === slug
+    (pkg) => pkg.slug === slug && !EXCLUDED_PACKAGE_SLUGS.has(pkg.slug)
   );
 
   if (!packageData) {

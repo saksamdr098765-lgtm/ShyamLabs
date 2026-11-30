@@ -93,7 +93,7 @@ export default function HomeCollection({ location }) {
                 tracking={`location-home-collection-learn-more-${location.city}`}
                 className="inline-flex items-center gap-2 rounded-xl border border-[#0A4F8A] bg-blue-50 px-5 py-3 text-xs font-bold text-[#0A4F8A] transition hover:bg-[#0A4F8A] hover:text-white sm:text-sm"
               >
-                Learn More
+                <span>Home Collection Process</span>
                 <FiArrowRight />
               </TrackingLink>
             </div>

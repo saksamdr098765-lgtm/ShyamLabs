@@ -86,7 +86,7 @@ export const tests = [
 
     bookButton: "Book Malaria Test",
 
-    bookingUrl: "/prices/malaria-test-price-chandigarh",
+    bookingUrl: "/tests/mp-antigen-test",
 
     phone: "tel:+919914899300",
   },
@@ -206,7 +206,7 @@ export const tests = [
 
     price: 150,
 
-    priceUrl: "/prices/malaria-test-price-chandigarh",
+    priceUrl: "/tests/mp-antigen-test",
   },
 
   relatedTests: [
@@ -309,7 +309,7 @@ export const tests = [
 
     priceText: "Check detailed malaria test pricing and booking options.",
 
-    bookingUrl: "/prices/malaria-test-price-chandigarh",
+    bookingUrl: "/tests/mp-antigen-test",
 
     phone: "tel:+919914899300",
 
@@ -435,7 +435,7 @@ export const tests = [
 
     bookButton: "Book Vitamin D Test",
 
-    bookingUrl: "/prices/vitamin-d-test-price-chandigarh",
+    bookingUrl: "/tests/vitamin-d-test",
 
     phone: "tel:+919914899300",
   },
@@ -554,7 +554,7 @@ export const tests = [
 
     price: 450,
 
-    priceUrl: "/prices/vitamin-d-test-price-chandigarh",
+    priceUrl: "/tests/vitamin-d-test",
   },
 
   relatedTests: [
@@ -656,7 +656,7 @@ export const tests = [
 
     priceText: "Check detailed vitamin D test pricing and booking options.",
 
-    bookingUrl: "/prices/vitamin-d-test-price-chandigarh",
+    bookingUrl: "/tests/vitamin-d-test",
 
     phone: "tel:+919914899300",
 
@@ -729,7 +729,7 @@ export const tests = [
 
     bookButton: "Book Vitamin B12 Test",
 
-    bookingUrl: "/prices/vitamin-b12-test-price-chandigarh",
+    bookingUrl: "/tests/vitamin-b12-test",
 
     phone: "tel:+919914899300",
   },
@@ -848,7 +848,7 @@ export const tests = [
 
     price: 400,
 
-    priceUrl: "/prices/vitamin-b12-test-price-chandigarh",
+    priceUrl: "/tests/vitamin-b12-test",
   },
 
   relatedTests: [
@@ -955,7 +955,7 @@ export const tests = [
 
     priceText: "Check detailed vitamin B12 test pricing and booking options.",
 
-    bookingUrl: "/prices/vitamin-b12-test-price-chandigarh",
+    bookingUrl: "/tests/vitamin-b12-test",
 
     phone: "tel:+919914899300",
 
@@ -1026,7 +1026,7 @@ export const tests = [
 
     bookButton: "Book Thyroid Test",
 
-    bookingUrl: "/prices/thyroid-test-price-chandigarh",
+    bookingUrl: "/tests/thyroid-profile-test",
 
     phone: "tel:+919914899300",
   },
@@ -1147,7 +1147,7 @@ export const tests = [
 
     price: 360,
 
-    priceUrl: "/prices/thyroid-test-price-chandigarh",
+    priceUrl: "/tests/thyroid-profile-test",
   },
 
   relatedTests: [
@@ -1248,7 +1248,7 @@ export const tests = [
 
     priceText: "Check detailed thyroid test pricing and booking options.",
 
-    bookingUrl: "/prices/thyroid-test-price-chandigarh",
+    bookingUrl: "/tests/thyroid-profile-test",
 
     phone: "tel:+919914899300",
 
@@ -1325,7 +1325,7 @@ export const tests = [
 
     bookButton: "Book CBC Test",
 
-    bookingUrl: "/prices/cbc-test-price-chandigarh",
+    bookingUrl: "/tests/cbc-test",
 
     phone: "tel:+919914899300",
   },
@@ -1449,7 +1449,7 @@ export const tests = [
 
     price: 200,
 
-    priceUrl: "/prices/cbc-test-price-chandigarh",
+    priceUrl: "/tests/cbc-test",
   },
 
   relatedTests: [
@@ -1565,7 +1565,7 @@ export const tests = [
     priceText:
       "Check detailed CBC test pricing and booking options.",
 
-    bookingUrl: "/prices/cbc-test-price-chandigarh",
+    bookingUrl: "/tests/cbc-test",
 
     phone: "tel:+919914899300",
 
@@ -1719,7 +1719,7 @@ export const tests = [
 
     bookButton: "Book Blood Sugar Test",
 
-    bookingUrl: "/prices/blood-sugar-test-price-chandigarh",
+    bookingUrl: "/tests/blood-sugar-test",
 
     phone: "tel:+919914899300",
   },
@@ -1841,7 +1841,7 @@ export const tests = [
 
     price: 49,
 
-    priceUrl: "/prices/blood-sugar-test-price-chandigarh",
+    priceUrl: "/tests/blood-sugar-test",
   },
 
   relatedTests: [
@@ -1944,7 +1944,7 @@ export const tests = [
 
     priceText: "Check detailed blood sugar test pricing and booking options.",
 
-    bookingUrl: "/prices/blood-sugar-test-price-chandigarh",
+    bookingUrl: "/tests/blood-sugar-test",
 
     phone: "tel:+919914899300",
 
@@ -2021,7 +2021,7 @@ export const tests = [
 
     bookButton: "Book KFT Test",
 
-    bookingUrl: "/prices/kidney-function-test-price-chandigarh",
+    bookingUrl: "/tests/kidney-function-test",
 
     phone: "tel:+919914899300",
   },
@@ -2147,7 +2147,7 @@ export const tests = [
 
     price: 500,
 
-    priceUrl: "/prices/kidney-function-test-price-chandigarh",
+    priceUrl: "/tests/kidney-function-test",
   },
 
   relatedTests: [
@@ -2256,7 +2256,7 @@ export const tests = [
 
     priceText: "Check detailed KFT pricing and booking options.",
 
-    bookingUrl: "/prices/kidney-function-test-price-chandigarh",
+    bookingUrl: "/tests/kidney-function-test",
 
     phone: "tel:+919914899300",
 
@@ -2442,7 +2442,7 @@ export const tests = [
  
     bookButton: "Book Lipid Profile Test",
  
-    bookingUrl: "/prices/lipid-profile-test-price-chandigarh",
+    bookingUrl: "/tests/lipid-profile",
  
     phone: "tel:+919914899300",
   },
@@ -2565,7 +2565,7 @@ export const tests = [
  
     price: 450,
  
-    priceUrl: "/prices/lipid-profile-test-price-chandigarh",
+    priceUrl: "/tests/lipid-profile",
   },
  
   relatedTests: [
@@ -2667,7 +2667,7 @@ export const tests = [
  
     priceText: "Check detailed lipid profile test pricing and booking options.",
  
-    bookingUrl: "/prices/lipid-profile-test-price-chandigarh",
+    bookingUrl: "/tests/lipid-profile",
  
     phone: "tel:+919914899300",
  
@@ -2835,7 +2835,7 @@ export const tests = [
 
     bookButton: "Book LFT Test",
 
-    bookingUrl: "/prices/liver-function-test-price-chandigarh",
+    bookingUrl: "/tests/liver-function-test",
 
     phone: "tel:+919914899300",
   },
@@ -2963,7 +2963,7 @@ export const tests = [
 
     price: 350,
 
-    priceUrl: "/prices/liver-function-test-price-chandigarh",
+    priceUrl: "/tests/liver-function-test",
   },
 
   relatedTests: [
@@ -3073,7 +3073,7 @@ export const tests = [
 
     priceText: "Check detailed LFT pricing and booking options.",
 
-    bookingUrl: "/prices/liver-function-test-price-chandigarh",
+    bookingUrl: "/tests/liver-function-test",
 
     phone: "tel:+919914899300",
 
@@ -3259,7 +3259,7 @@ export const tests = [
 
     bookButton: "Book Widal Test",
 
-    bookingUrl: "/prices/typhoid-test-price-chandigarh",
+    bookingUrl: "/tests/widal-test",
 
     phone: "tel:+919914899300",
   },
@@ -3381,7 +3381,7 @@ export const tests = [
 
     price: 200,
 
-    priceUrl: "/prices/typhoid-test-price-chandigarh",
+    priceUrl: "/tests/widal-test",
   },
 
   relatedTests: [
@@ -3479,7 +3479,7 @@ export const tests = [
 
     priceText: "Check detailed typhoid test pricing and booking options.",
 
-    bookingUrl: "/prices/typhoid-test-price-chandigarh",
+    bookingUrl: "/tests/widal-test",
 
     phone: "tel:+919914899300",
 
@@ -3554,7 +3554,7 @@ export const tests = [
 
     bookButton: "Book Typhidot Test",
 
-    bookingUrl: "/prices/typhoid-test-price-chandigarh",
+    bookingUrl: "/tests/widal-test",
 
     phone: "tel:+919914899300",
   },
@@ -3674,7 +3674,7 @@ export const tests = [
 
     price: 400,
 
-    priceUrl: "/prices/typhoid-test-price-chandigarh",
+    priceUrl: "/tests/widal-test",
   },
 
   relatedTests: [
@@ -3777,7 +3777,7 @@ export const tests = [
 
     priceText: "Check detailed typhoid test pricing and booking options.",
 
-    bookingUrl: "/prices/typhoid-test-price-chandigarh",
+    bookingUrl: "/tests/widal-test",
 
     phone: "tel:+919914899300",
 
@@ -3974,7 +3974,7 @@ export const tests = [
 
     bookButton: "Book HbA1c Test",
 
-    bookingUrl: "/prices/hba1c-test-price-chandigarh",
+    bookingUrl: "/tests/hba1c-test",
 
     phone: "tel:+919914899300",
   },
@@ -4094,7 +4094,7 @@ export const tests = [
 
     price: 350,
 
-    priceUrl: "/prices/hba1c-test-price-chandigarh",
+    priceUrl: "/tests/hba1c-test",
   },
 
   relatedTests: [
@@ -4207,7 +4207,7 @@ export const tests = [
 
     priceText: "Check detailed HbA1c test pricing and booking options.",
 
-    bookingUrl: "/prices/hba1c-test-price-chandigarh",
+    bookingUrl: "/tests/hba1c-test",
 
     phone: "tel:+919914899300",
 
@@ -4521,7 +4521,7 @@ export const tests = [
 
     bookButton: "Book Dengue Test",
 
-    bookingUrl: "/prices/dengue-test-price-chandigarh",
+    bookingUrl: "/tests/dengue-test",
 
     phone: "tel:+919914899300",
   },
@@ -4642,7 +4642,7 @@ export const tests = [
 
     price: 600,
 
-    priceUrl: "/prices/dengue-test-price-chandigarh",
+    priceUrl: "/tests/dengue-test",
   },
 
   relatedTests: [
@@ -4750,7 +4750,7 @@ export const tests = [
 
     priceText: "Check detailed dengue test pricing and booking options.",
 
-    bookingUrl: "/prices/dengue-test-price-chandigarh",
+    bookingUrl: "/tests/dengue-test",
 
     phone: "tel:+919914899300",
 
@@ -4845,7 +4845,7 @@ export const tests = [
 
     bookButton: "Book Urine Test",
 
-    bookingUrl: "/prices/urine-test-price-chandigarh",
+    bookingUrl: "/tests/urine-examination",
 
     phone: "tel:+919914899300",
   },
@@ -4981,7 +4981,7 @@ export const tests = [
 
     price: 110,
 
-    priceUrl: "/prices/urine-test-price-chandigarh",
+    priceUrl: "/tests/urine-examination",
   },
 
   relatedTests: [
@@ -5084,7 +5084,7 @@ export const tests = [
 
     priceText: "Check detailed urine test pricing and booking options.",
 
-    bookingUrl: "/prices/urine-test-price-chandigarh",
+    bookingUrl: "/tests/urine-examination",
 
     phone: "tel:+919914899300",
 

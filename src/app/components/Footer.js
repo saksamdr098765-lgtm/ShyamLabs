@@ -5,12 +5,12 @@ import FooterAction from "./footer/FooterAction";
 import Location from "./footer/Location";
 const packages = [
   {
-    name: "Lipid Profile Test",
-    path: "/package-detail-page/lipid-profile-test",
+    name: "Swasthya Mitra Premium",
+    path: "/package-detail-page/swasthya-mitra-premium-package",
   },
   {
-    name: "Arthritis Checkup",
-    path: "/package-detail-page/arthritis-checkup",
+    name: "Executive Full Body Checkup",
+    path: "/package-detail-page/executive-full-body-checkup",
   },
   {
     name: "Fever Panel Basic",
@@ -21,30 +21,38 @@ const packages = [
     path: "/package-detail-page/aarogyam-a-pro",
   },
   {
-    name: "Fasting Blood Sugar",
-    path: "/package-detail-page/fasting-blood-sugar",
+    name: "Senior Citizen Health Package",
+    path: "/package-detail-page/senior-citizen-male-package",
   },
 ];
- const links = [
+const links = [
   {
     name: "Home",
     path: "/",
   },
   {
-    name: "Gallery",
-    path: "/gallery",
+    name: "Diagnostic Tests",
+    path: "/tests",
   },
   {
     name: "Health Packages",
     path: "/packages",
   },
   {
-    name: "About",
+    name: "Health Blogs",
+    path: "/blogs",
+  },
+  {
+    name: "About Us",
     path: "/about",
   },
   {
-    name: "Contact",
+    name: "Contact Us",
     path: "/contact",
+  },
+  {
+    name: "Gallery",
+    path: "/gallery",
   },
 ];
 const year = new Date().getFullYear();

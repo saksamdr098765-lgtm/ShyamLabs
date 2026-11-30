@@ -5,11 +5,12 @@ import MobileMenu from "./navbar/MobileMenu";
 
 const links = [
   { name: "Home", path: "/" },
-  { name: "Gallery", path: "/gallery" },
+  { name: "Tests", path: "/tests" },
   { name: "Health Packages", path: "/packages" },
   { name: "About", path: "/about" },
   { name: "Contact", path: "/contact" },
   { name: "Blogs", path: "/blogs" },
+  { name: "Gallery", path: "/gallery" },
 ];
 
 export default function Navbar() {
