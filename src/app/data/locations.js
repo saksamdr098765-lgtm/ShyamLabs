@@ -5555,7 +5555,7 @@ The test shows your average blood sugar over the past 2-3 months, giving doctors
 
   coverImage: "/locations/chandigarh-vitamin-b12-test.jpeg",
 
-  hours: "07:00-20:00",
+  hours: "08:00-20:00",
 
   areas: ["Chandigarh", "Panchkula", "Mohali"],
 
@@ -5798,7 +5798,7 @@ The test measures serum vitamin B12, helping doctors decide whether you are defi
 
   coverImage: "/locations/chandigarh-kidney-function-test.jpeg",
 
-  hours: "07:00-20:00",
+  hours: "08:00-20:00",
 
   areas: ["Chandigarh", "Panchkula", "Mohali"],
 
@@ -6043,7 +6043,7 @@ The KFT evaluates creatinine, urea, uric acid, eGFR, and electrolytes, giving do
 
   coverImage: "/locations/chandigarh-malaria-test.jpeg",
 
-  hours: "07:00-20:00",
+  hours: "08:00-20:00",
 
   areas: ["Chandigarh", "Panchkula", "Mohali"],
 
@@ -6285,7 +6285,7 @@ The malaria antigen (MP) test checks for Plasmodium vivax and falciparum antigen
 
   coverImage: "/locations/chandigarh-blood-sugar-test.jpeg",
 
-  hours: "07:00-20:00",
+  hours: "08:00-20:00",
 
   areas: ["Chandigarh", "Panchkula", "Mohali"],
 
@@ -6530,7 +6530,7 @@ We offer fasting, post-prandial, and random blood sugar tests, and many people a
 
   coverImage: "/locations/chandigarh-urine-test.jpeg",
 
-  hours: "07:00-20:00",
+  hours: "08:00-20:00",
 
   areas: ["Chandigarh", "Panchkula", "Mohali"],
 

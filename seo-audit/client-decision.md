@@ -90,3 +90,18 @@ Public homepage H1 subline and meta descriptions have been reworded with neutral
 ### Client Decision Needed
 - Confirm whether doorstep sample collection is routinely available with dedicated phlebotomists in Chandigarh, Mohali, and Zirakpur.
 - Once confirmed, these cities can be enabled in `SITE_CONFIG.confirmedServiceAreas: ["Panchkula", "Chandigarh", "Mohali", "Zirakpur"]` to update sitewide service promises.
+
+---
+
+## 7. Business Premises, Landmark, Contact & Operating Hours ("Pre-existing in repo, awaiting client confirmation")
+
+The following operational details pre-existed in the codebase across legacy schemas, contact forms, and metadata. They have been unified into `SITE_CONFIG` and are currently flagged as awaiting formal client sign-off:
+
+| Item | Value in Codebase | Source in Codebase | Current Status | Client Decision Needed |
+|:---|:---|:---|:---:|:---|
+| **Collection Centre Address** | Booth No. 199, Sector 21, Panchkula, Haryana | `src/app/siteConfig.js:30-36` | Pre-existing in repo | Client to confirm if Booth 199 is the official registered collection centre. |
+| **Landmark** | "Near Doon Public School" | `src/app/siteConfig.js:35`, `src/app/layout.js:95` | Pre-existing in repo | Client to confirm if this landmark is accurate and recognized for patients. |
+| **Postal Code** | 134117 | `src/app/siteConfig.js:33` | Pre-existing in repo | Client to confirm pincode 134117. |
+| **Primary Phone** | +91 9914899300 | `src/app/siteConfig.js:17` | Pre-existing in repo | Client to confirm if this phone/WhatsApp number is the official customer line. |
+| **Operating Hours** | Monday to Saturday: 08:00 AM – 08:00 PM (Sunday Closed) | `src/app/siteConfig.js:16-32` | Pre-existing in repo (`hoursConfirmed: false`) | Client to confirm opening and closing hours, and whether Sunday walk-in or home collection operates. |
+

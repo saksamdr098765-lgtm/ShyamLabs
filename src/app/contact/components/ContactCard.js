@@ -51,7 +51,7 @@ export default function ContactCard() {
     {
       icon: FaClock,
       title: "Working Hours",
-      value: "Mon-Sat: 7:00 AM - 8:00 PM\nSun: 7:00 AM - 2:00 PM",
+      value: `${SITE_CONFIG.openingHoursDisplay}\nSunday: Closed`,
       action: null,
       actionText: null,
       highlight: false,

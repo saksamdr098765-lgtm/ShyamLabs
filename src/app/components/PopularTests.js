@@ -112,7 +112,14 @@ const helpfulGuides = [
 
 export default function PopularTests() {
   const displayedPackagesCount = packages.filter(
-    (p) => p.slug !== "home-sample-collection" && Number(p.price) > 0
+    (p) =>
+      ![
+        "home-sample-collection",
+        "fasting-blood-sugar",
+        "random-blood-sugar",
+        "lipid-profile-test",
+        "vitamin-d3-vitamin-b12-screening",
+      ].includes(p.slug) && Number(p.price) > 0
   ).length;
 
   return (

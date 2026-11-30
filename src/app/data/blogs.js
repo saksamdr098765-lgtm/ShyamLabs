@@ -3046,10 +3046,10 @@ export const blogs = [
     {
       type: "list",
       items: [
-        "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms.",
-        "Baseline titres vary geographically; many laboratories report dilution steps (1:40, 1:80, 1:160, 1:320).",
-        "A single value cannot confirm or exclude illness—your physician will review the report in context with your fever pattern.",
-        "A four-fold rise between two samples taken 7-10 days apart is the most meaningful pattern",
+        "Reference cut-offs are established by individual laboratories based on local community baseline titres.",
+        "Dilution series are typically reported in progressive doubling steps (1:40, 1:80, 1:160, 1:320).",
+        "A single isolated titre cannot definitively confirm or exclude enteric infection; clinical fever correlation is essential.",
+        "A four-fold rise between two samples taken 7-10 days apart provides stronger diagnostic evidence.",
       ],
     },
     {
@@ -3063,7 +3063,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms.",
+      text: "Whether a specific dilution such as 1:80, 1:160, or 1:320 is considered significant depends on local baseline antibody levels and how long you have had fever. While lower titres like 1:80 are frequently encountered in healthy individuals in endemic communities, titres of 1:160 or 1:320 represent higher dilutions that your doctor will interpret alongside your physical examination, fever pattern, and confirmatory tests.",
     },
     {
       type: "heading",
@@ -3409,17 +3409,17 @@ export const blogs = [
     {
       question: "What is the normal range of the Widal test?",
       answer:
-        "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms.",
+        "There is no single universal normal range for the Widal test because baseline agglutination levels vary across geographic regions. Laboratories report antibody dilutions such as 1:40, 1:80, or 1:160. Always check the reference interval printed on your specific test slip and consult your physician.",
     },
     {
       question: "Is 1:160 or 1:320 typhoid positive?",
       answer:
-        "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms.",
+        "A titre of 1:160 or 1:320 indicates a higher concentration of agglutinating antibodies, which may support suspected typhoid when accompanied by persistent fever. However, past exposure or vaccination can also cause elevated titres, so your doctor will evaluate this in light of your overall clinical picture.",
     },
     {
       question: "What does Widal 1:80 mean?",
       answer:
-        "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms.",
+        "A titre of 1:80 is commonly observed among healthy people in endemic regions due to background immunity or earlier environmental exposure. While it may indicate early infection in someone developing new fever, it should not be treated as diagnostic on its own without medical evaluation.",
     },
     {
       question: "Does Typhidot IgM positive mean typhoid?",
@@ -7376,7 +7376,7 @@ export const blogs = [
         ["Testing Method", "Tube or Slide Agglutination Assay", "Dot ELISA / Immunochromatographic Rapid Assay", "Typhidot uses recombinant outer membrane proteins"],
         ["Target Detected", "Agglutinating antibodies to S. Typhi O & H antigens", "Specific IgM and IgG antibodies to 50 kDa OMP", "Typhidot detects IgM and IgG antibodies separately"],
         ["Optimal Testing Day", "Typically considered after about 7 to 10 days of continuous fever", "Early phase: Day 2 to 5 of fever onset", "Typhidot detects antibodies earlier in the fever course"],
-        ["Reference Cut-off / Titer", "Many labs reference ~1:160 (cut-offs vary by lab/region)", "Detects specific IgM and IgG antibodies to outer membrane protein", "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms."],
+        ["Reference Cut-off / Titer", "Many labs reference ~1:160 (cut-offs vary by lab/region)", "Detects specific IgM and IgG antibodies to outer membrane protein", "Cut-offs vary by local lab protocols; clinical correlation with fever duration is required."],
         ["Turnaround Time", "Typically same day (4–6 hours)", "Rapid result (30 minutes to 2 hours)", "Both tests offer prompt turnaround"],
         ["Cross-Reactivity Risk", "High (cross-reacts with other fevers or baseline antibodies)", "Lower (higher specificity for S. Typhi OMP)", "Clinical symptom correlation is always required"],
         ["Confirmatory Standard", "Paired sera 7-10 days apart (4-fold rise)", "Blood Culture (isolated during week 1)", "Blood culture remains the clinical standard for definitive confirmation"]
@@ -7393,7 +7393,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "If antibodies are present in your blood, clumping (agglutination) occurs. The result is expressed as a dilution ratio (such as 1:40, 1:80, 1:160, 1:320). Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms."
+      text: "If antibodies are present in your blood, clumping (agglutination) occurs. The result is expressed as a dilution ratio (such as 1:40, 1:80, 1:160, 1:320). Because community baseline antibody levels differ by region, each laboratory defines its own reference threshold, typically requiring a physician to correlate the titre with the patient's fever course."
     },
     {
       type: "heading",
@@ -7420,7 +7420,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms:"
+      text: "Interpreting typhoid serology requires understanding that antibody kinetics evolve over time and reference values differ between testing facilities:"
     },
     {
       type: "list",

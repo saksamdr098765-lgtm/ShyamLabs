@@ -22,27 +22,7 @@ export const layoutSchema = [
       postalCode: typeof SITE_CONFIG.address === "object" ? SITE_CONFIG.address.postalCode : "134117",
       addressCountry: "IN",
     },
-    openingHoursSpecification: [
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday",
-        ],
-        opens: "07:00",
-        closes: "20:00",
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: "Sunday",
-        opens: "08:00",
-        closes: "14:00",
-      },
-    ],
+    openingHoursSpecification: SITE_CONFIG.openingHoursSpecification,
     contactPoint: {
       "@type": "ContactPoint",
       telephone: SITE_CONFIG.phone,

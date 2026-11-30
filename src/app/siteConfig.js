@@ -14,6 +14,23 @@ export const SITE_CONFIG = {
   ogImage: "/og-default.jpg",
   favicon: "/favicon.ico",
   hours: "08:00-20:00",
+  openingHoursDisplay: "Monday to Saturday: 08:00 AM – 08:00 PM",
+  openingHoursSchema: "Mo-Sa 08:00-20:00",
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+      ],
+      opens: "08:00",
+      closes: "20:00",
+    },
+  ],
   phone: "+919914899300",
   whatsapp: "+919914899300",
   email: "Shyambudgetfriendlylabs@gmail.com",
@@ -56,6 +73,7 @@ export const SITE_CONFIG = {
     trainedPhlebotomistsClaim: false,
     equipmentClaim: null,
     qualityControlClaim: null,
+    hoursConfirmed: false,
   },
 
   // Safe factual fallback copy

@@ -2,6 +2,17 @@ import { packages } from "@/app/data/packages";
 import { tests } from "@/app/data/tests";
 import SITE_CONFIG from "@/app/siteConfig";
 
+const activePackages = (packages || []).filter(
+  (pkg) =>
+    ![
+      "home-sample-collection",
+      "fasting-blood-sugar",
+      "random-blood-sugar",
+      "lipid-profile-test",
+      "vitamin-d3-vitamin-b12-screening",
+    ].includes(pkg.slug) && Number(pkg.price) > 0
+);
+
 export const packagesSchema = [
   {
     "@context": "https://schema.org",
@@ -42,11 +53,11 @@ export const packagesSchema = [
     "@type": "ItemList",
     "@id": `${SITE_CONFIG.url}/packages#itemlist`,
     name: "Health Checkup Packages",
-    numberOfItems: packages ? packages.length : 0,
-    itemListElement: (packages || []).map((pkg, index) => ({
+    numberOfItems: activePackages.length,
+    itemListElement: activePackages.map((pkg, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      url: `${SITE_CONFIG.url}/packages/${pkg.slug}`,
+      url: `${SITE_CONFIG.url}/package-detail-page/${pkg.slug}`,
       name: pkg.name,
     })),
   },

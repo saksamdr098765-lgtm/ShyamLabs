@@ -3413,12 +3413,12 @@ export const tests = [
       {
         question: "What is the normal range of the Widal test?",
         answer:
-          "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms.",
+          "Baseline titres depend on regional endemicity and laboratory calibration. Results are reported as dilution ratios (e.g. 1:40, 1:80, 1:160). Refer to the specific reference range indicated on your laboratory report.",
       },
       {
         question: "Is 1:80, 1:160, or 1:320 positive on the Widal test?",
         answer:
-          "Cut-offs vary by lab, region and timing of the fever. Many labs use around 1:160 as a reference point. Follow the range printed on your own report and let your doctor interpret it with your symptoms.",
+          "Titres of 1:160 or 1:320 represent higher antibody concentrations that may be clinically notable when fever is present, whereas 1:80 is often seen from previous baseline exposure. A medical practitioner will correlate the titre with the onset and duration of your fever.",
       },
       {
         question: "What does a positive Widal test mean?",

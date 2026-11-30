@@ -37,6 +37,15 @@ import PackageCard from "../components/PackageCard";
 import packages from "../data/packages";
 import { tests } from "../data/tests";
 
+// Excluded from preventive checkup packages grid (duplicates / single blood tests)
+const EXCLUDED_PACKAGE_SLUGS = new Set([
+  "home-sample-collection",
+  "fasting-blood-sugar",
+  "random-blood-sugar",
+  "lipid-profile-test",
+  "vitamin-d3-vitamin-b12-screening",
+]);
+
 // Category Icon Mapper
 const categoryIconMap = {
   Diabetes: FiActivity,
@@ -230,6 +239,12 @@ export default function PackagesClient() {
     return result;
   }, [searchQuery, selectedCategory]);
 
+  const preventivePackages = useMemo(() => {
+    return packages.filter(
+      (p) => !EXCLUDED_PACKAGE_SLUGS.has(p.slug) && Number(p.price) > 0
+    );
+  }, []);
+
   return (
     <main className="bg-white overflow-hidden text-slate-900">
       {/* Dynamic Background Pattern */}
@@ -326,7 +341,7 @@ export default function PackagesClient() {
                   : "bg-slate-100 text-slate-700 hover:bg-slate-200"
               }`}
             >
-              📦 Preventive Packages ({packages.filter((p) => p.slug !== "home-sample-collection" && Number(p.price) > 0).length})
+              📦 Preventive Packages ({preventivePackages.length})
             </button>
 
             <button
@@ -372,17 +387,15 @@ export default function PackagesClient() {
               </h2>
             </div>
             <span className="text-xs font-bold text-slate-500 bg-slate-100 rounded-full px-3 py-1 self-start sm:self-auto">
-              {packages.filter((p) => p.slug !== "home-sample-collection" && Number(p.price) > 0).length} Recommended Packages
+              {preventivePackages.length} Recommended Packages
             </span>
           </div>
 
           {/* Mobile-First Grid: 1 col on mobile, 2 on tablet, 3 on desktop */}
           <div className="mt-6 sm:mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
-            {packages
-              .filter((pkg) => pkg.slug !== "home-sample-collection" && Number(pkg.price) > 0)
-              .map((pkg) => (
-                <PackageCard pkg={pkg} key={pkg.slug} />
-              ))}
+            {preventivePackages.map((pkg) => (
+              <PackageCard pkg={pkg} key={pkg.slug} />
+            ))}
           </div>
         </div>
       </section>

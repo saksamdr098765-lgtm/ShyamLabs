@@ -23,7 +23,7 @@ export function getLocationSchema(location) {
         postalCode: typeof SITE_CONFIG.address === "object" ? SITE_CONFIG.address.postalCode : "134117",
         addressCountry: "IN",
       },
-      openingHours: location.hours,
+      openingHours: SITE_CONFIG.openingHoursSchema,
       areaServed: location.areas,
       priceRange: "₹₹",
       medicalSpecialty: "Diagnostic Laboratory",

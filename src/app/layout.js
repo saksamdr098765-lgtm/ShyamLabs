@@ -104,7 +104,7 @@ export default function RootLayout({ children }) {
             longitude: 76.8636953,
           },
 
-          openingHours: "Mo-Sa 08:00-20:00",
+          openingHours: SITE_CONFIG.openingHoursSchema,
 
           priceRange: "₹₹",
 
