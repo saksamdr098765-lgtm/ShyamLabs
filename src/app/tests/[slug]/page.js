@@ -14,15 +14,21 @@ import { notFound } from "next/navigation";
 import SITE_CONFIG from "@/app/siteConfig";
 import { getTestSchema } from "@/schema/testSchema";
 
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
-  return (tests || []).map((test) => ({
-    slug: test.slug,
-  }));
+  return (tests || [])
+    .filter((test) => test.status === "published")
+    .map((test) => ({
+      slug: test.slug,
+    }));
 }
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
-  const test = (tests || []).find((t) => t.slug === slug);
+  const test = (tests || []).find(
+    (t) => t.slug === slug && t.status === "published"
+  );
 
   if (!test) return {};
 
@@ -83,7 +89,9 @@ export async function generateMetadata({ params }) {
 
 export default async function TestSlugPage({ params }) {
   const { slug } = await params;
-  const test = (tests || []).find((t) => t.slug === slug);
+  const test = (tests || []).find(
+    (t) => t.slug === slug && t.status === "published"
+  );
 
   if (!test) {
     notFound();

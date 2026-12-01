@@ -249,6 +249,7 @@ export default function TestsClient({ tests = [] }) {
             const fastingText = test.fasting
               ? "10-12 Hrs Fasting"
               : "Fasting Not Required";
+            const isPublished = test.status === "published";
 
             return (
               <div
@@ -271,7 +272,11 @@ export default function TestsClient({ tests = [] }) {
 
                   {/* Test Name */}
                   <h3 className="mt-3 text-base font-bold text-slate-900 group-hover:text-[#0A4F8A] transition-colors leading-snug">
-                    <Link href={`/tests/${test.slug}`}>{test.name}</Link>
+                    {isPublished ? (
+                      <Link href={`/tests/${test.slug}`}>{test.name}</Link>
+                    ) : (
+                      <span>{test.name}</span>
+                    )}
                   </h3>
 
                   {/* 1-Line Description */}
@@ -298,21 +303,34 @@ export default function TestsClient({ tests = [] }) {
                 </div>
 
                 {/* Card CTAs */}
-                <div className="mt-5 grid grid-cols-[1fr_auto] gap-2 pt-3 border-t border-slate-100">
-                  <Link
-                    href={`/tests/${test.slug}`}
-                    className="flex items-center justify-center gap-1.5 rounded-xl bg-[#0A4F8A] px-3.5 py-2.5 text-xs font-bold text-white transition hover:bg-[#08345c]"
-                  >
-                    <span>View Test Details</span>
-                    <FiArrowRight size={12} />
-                  </Link>
-                  <button
-                    onClick={() => openWhatsApp(test.name, price)}
-                    title="Quick Book on WhatsApp"
-                    className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#78BE43] text-white transition hover:bg-[#68a73a] cursor-pointer"
-                  >
-                    <FaWhatsapp size={16} />
-                  </button>
+                <div className="mt-5 pt-3 border-t border-slate-100">
+                  {isPublished ? (
+                    <div className="grid grid-cols-[1fr_auto] gap-2">
+                      <Link
+                        href={`/tests/${test.slug}`}
+                        className="flex items-center justify-center gap-1.5 rounded-xl bg-[#0A4F8A] px-3.5 py-2.5 text-xs font-bold text-white transition hover:bg-[#08345c]"
+                      >
+                        <span>View Test Details</span>
+                        <FiArrowRight size={12} />
+                      </Link>
+                      <button
+                        onClick={() => openWhatsApp(test.name, price)}
+                        title="Quick Book on WhatsApp"
+                        className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#78BE43] text-white transition hover:bg-[#68a73a] cursor-pointer"
+                      >
+                        <FaWhatsapp size={16} />
+                      </button>
+                    </div>
+                  ) : (
+                    <button
+                      onClick={() => openWhatsApp(test.name, price)}
+                      className="w-full cursor-pointer flex items-center justify-center gap-2 rounded-xl bg-[#78BE43] px-3.5 py-2.5 text-xs font-bold text-white transition hover:bg-[#68a73a]"
+                    >
+                      <FaWhatsapp size={15} />
+                      <span>Book Test via WhatsApp</span>
+                      <FiArrowRight size={12} />
+                    </button>
+                  )}
                 </div>
               </div>
             );
