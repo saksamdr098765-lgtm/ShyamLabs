@@ -3,6 +3,7 @@ import { FiHome, FiChevronRight, FiActivity } from "react-icons/fi";
 import { tests } from "@/app/data/tests";
 import SITE_CONFIG from "@/app/siteConfig";
 import TestsClient from "./TestsClient";
+import { BASE_URL, makeWebPageSchema, makeBreadcrumbSchema } from "@/schema/schemaHelpers";
 
 const totalTestsCount = (tests || []).length;
 const indexableTests = (tests || []).filter((t) => t.indexable !== false);
@@ -42,29 +43,24 @@ export const metadata = {
 };
 
 export default function TestsHubPage() {
-  const breadcrumbSchema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: "Home",
-        item: `${SITE_CONFIG.url}/`,
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: "Diagnostic Tests",
-        item: `${SITE_CONFIG.url}/tests`,
-      },
-    ],
-  };
+  const url = `${BASE_URL}/tests`;
+  const webPageSchema = makeWebPageSchema({
+    url,
+    type: "CollectionPage",
+    name: "Diagnostic Blood & Urine Tests in Panchkula",
+    description: metadata.description,
+    image: SITE_CONFIG.ogImage,
+  });
+
+  const breadcrumbSchema = makeBreadcrumbSchema(url, [
+    { name: "Home", href: "/" },
+    { name: "Diagnostic Tests", href: "/tests" },
+  ]);
 
   const itemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "@id": `${SITE_CONFIG.url}/tests#itemlist`,
+    "@id": `${url}#itemlist`,
     name: "Diagnostic Blood & Urine Tests",
     description:
       "Directory of indexable diagnostic laboratory tests and profiles available in Panchkula.",
@@ -72,7 +68,7 @@ export default function TestsHubPage() {
     itemListElement: indexableTests.map((test, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      url: `${SITE_CONFIG.url}/tests/${test.slug}`,
+      url: `${BASE_URL}/tests/${test.slug}`,
       name: test.name,
     })),
   };
@@ -80,6 +76,12 @@ export default function TestsHubPage() {
   return (
     <main className="bg-white min-h-screen">
       {/* JSON-LD Schemas */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(webPageSchema),
+        }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

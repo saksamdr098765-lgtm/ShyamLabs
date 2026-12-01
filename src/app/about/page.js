@@ -1,4 +1,5 @@
 import AboutClient from "./AboutClient";
+import { aboutSchema } from "@/schema/aboutSchema";
 
 export const metadata = {
   title: "About Us",
@@ -32,5 +33,18 @@ export const metadata = {
 };
 
 export default function AboutPage() {
-  return <AboutClient />;
+  return (
+    <>
+      {aboutSchema.map((schema, index) => (
+        <script
+          key={schema["@id"] || index}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(schema),
+          }}
+        />
+      ))}
+      <AboutClient />
+    </>
+  );
 }

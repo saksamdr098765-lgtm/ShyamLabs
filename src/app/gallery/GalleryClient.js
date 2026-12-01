@@ -1,6 +1,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import PageBreadcrumb from "../components/PageBreadcrumb";
 
 const gallery = [
   {
@@ -58,6 +59,12 @@ export default function GalleryClient() {
         <div className="absolute left-1/2 top-0 -translate-x-1/2 h-[500px] w-[500px] bg-gradient-to-r from-green-100/50 to-blue-100/50 blur-3xl" />
 
         <div className="relative max-w-7xl mx-auto px-5">
+          <PageBreadcrumb
+            items={[
+              { name: "Home", href: "/" },
+              { name: "Gallery", href: "/gallery" },
+            ]}
+          />
           <span className="inline-flex px-4 py-2 rounded-full border border-green-100 bg-green-50 text-[#78BE43] text-sm font-semibold">
             SHYAM LABS GALLERY
           </span>

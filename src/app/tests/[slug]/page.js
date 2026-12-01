@@ -12,6 +12,7 @@ import CTA from "./components/CTA";
 import { tests } from "@/app/data/tests";
 import { notFound } from "next/navigation";
 import SITE_CONFIG from "@/app/siteConfig";
+import { getTestSchema } from "@/schema/testSchema";
 
 export async function generateStaticParams() {
   return (tests || []).map((test) => ({
@@ -88,30 +89,7 @@ export default async function TestSlugPage({ params }) {
     notFound();
   }
 
-  const breadcrumbSchema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: "Home",
-        item: `${SITE_CONFIG.url}/`,
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: "Diagnostic Tests",
-        item: `${SITE_CONFIG.url}/tests`,
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
-        name: test.name,
-        item: `${SITE_CONFIG.url}/tests/${test.slug}`,
-      },
-    ],
-  };
+  const schemas = getTestSchema(test);
 
   const effectiveHero = test.hero || {
     badge: "Home Sample Collection",
@@ -207,12 +185,15 @@ export default async function TestSlugPage({ params }) {
 
   return (
     <main className="bg-white">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(breadcrumbSchema),
-        }}
-      />
+      {schemas.map((schema, index) => (
+        <script
+          key={schema["@id"] || index}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(schema),
+          }}
+        />
+      ))}
       <Hero hero={effectiveHero} slug={slug} testName={test.name} />
       <QuickFacts quickFacts={effectiveQuickFacts} />
       <WhyChooseUs whyChooseUs={effectiveWhyChooseUs} />

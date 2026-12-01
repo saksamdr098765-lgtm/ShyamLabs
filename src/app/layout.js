@@ -5,6 +5,7 @@ import Script from "next/script";
 import { SITE_CONFIG } from "./siteConfig";
 import FloatingButtons from "./components/FixedButtons";
 import Footer from "./components/Footer";
+import { layoutSchema } from "@/schema/layoutSchema";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -75,46 +76,15 @@ export default function RootLayout({ children }) {
         <Navbar></Navbar>
         {children}
       <Footer></Footer>
-    <Script
-      id="local-business-schema"
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{
-        __html: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "MedicalBusiness",
-          name: SITE_CONFIG.fullName,
-          alternateName: SITE_CONFIG.name,
-          url: "https://www.shyambudgetfriendlylabs.com/",
-          telephone: SITE_CONFIG.phone,
-          email: SITE_CONFIG.email,
-          image: "https://www.shyambudgetfriendlylabs.com/logo.png",
-
-          address: {
-            "@type": "PostalAddress",
-            streetAddress:
-              "Booth No. 199, Sector 21, Panchkula, Near Doon Public School",
-            addressLocality: "Panchkula",
-            postalCode: "134117",
-            addressCountry: "IN",
-          },
-
-          geo: {
-            "@type": "GeoCoordinates",
-            latitude: 30.6758976,
-            longitude: 76.8636953,
-          },
-
-          openingHours: SITE_CONFIG.openingHoursSchema,
-
-          priceRange: "₹₹",
-
-          sameAs: [
-            SITE_CONFIG.social.instagram,
-            SITE_CONFIG.social.facebook,
-          ],
-        }),
-      }}
-    />
+      {layoutSchema.map((schema, index) => (
+        <script
+          key={schema["@id"] || index}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(schema),
+          }}
+        />
+      ))}
 
         </body>
     </html>

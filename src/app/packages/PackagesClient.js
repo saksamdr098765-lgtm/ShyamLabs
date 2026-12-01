@@ -33,6 +33,7 @@ import {
 import { SITE_CONFIG } from "../siteConfig";
 import trackEvent from "../utils/Analytics";
 import Link from "next/link";
+import PageBreadcrumb from "../components/PageBreadcrumb";
 import PackageCard from "../components/PackageCard";
 import packages from "../data/packages";
 import { tests } from "../data/tests";
@@ -264,6 +265,13 @@ export default function PackagesClient() {
         <div className="absolute left-1/2 top-0 -translate-x-1/2 h-[350px] w-full max-w-7xl bg-radial from-blue-200/40 via-green-100/30 to-transparent blur-3xl pointer-events-none" />
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6">
+          <PageBreadcrumb
+            className="flex sm:justify-center"
+            items={[
+              { name: "Home", href: "/" },
+              { name: "Health Packages", href: "/packages" },
+            ]}
+          />
           <div className="max-w-3xl text-left sm:text-center sm:mx-auto">
             {/* Top Pill Badge */}
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-green-200 bg-green-50 text-[#78BE43] text-xs font-bold uppercase tracking-wider">

@@ -8,6 +8,7 @@ import TestCategories from "./components/TestCategories";
 import Testimonials from "./components/Testimonials";
 import WeekendOffers from "./components/WeekendOffers";
 import WhyShyamLabs from "./components/WhyShyamLabs";
+import { homeSchema } from "@/schema/homeSchema";
 
 export const metadata = {
   title: {
@@ -47,6 +48,15 @@ export const metadata = {
 export default function Home() {
   return (
     <>
+      {homeSchema.map((schema, index) => (
+        <script
+          key={schema["@id"] || index}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(schema),
+          }}
+        />
+      ))}
       <Hero />
       <PopularTests />
       <WeekendOffers />

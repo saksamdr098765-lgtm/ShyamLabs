@@ -1,4 +1,5 @@
 import GalleryClient from "./GalleryClient";
+import { gallerySchema } from "@/schema/gallerySchema";
 
 export const metadata = {
   title: "Gallery",
@@ -32,5 +33,18 @@ export const metadata = {
 };
 
 export default function GalleryPage() {
-  return <GalleryClient />;
+  return (
+    <>
+      {gallerySchema.map((schema, index) => (
+        <script
+          key={schema["@id"] || index}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(schema),
+          }}
+        />
+      ))}
+      <GalleryClient />
+    </>
+  );
 }

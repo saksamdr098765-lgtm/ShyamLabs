@@ -13,6 +13,7 @@ import { FiHome, FiClock, FiShield } from "react-icons/fi";
 import { SITE_CONFIG } from "../siteConfig";
 import trackEvent from "../utils/Analytics";
 import Link from "next/link";
+import PageBreadcrumb from "../components/PageBreadcrumb";
 
 const values = [
   {
@@ -86,6 +87,12 @@ export default function AboutClient() {
         </div>
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6">
+          <PageBreadcrumb
+            items={[
+              { name: "Home", href: "/" },
+              { name: "About Us", href: "/about" },
+            ]}
+          />
           <div className="max-w-3xl">
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-green-200 bg-green-50 text-[#78BE43] text-xs font-bold uppercase tracking-wider">
               <FiShield size={13} /> ABOUT SHYAM LABS

@@ -1,37 +1,17 @@
-import SITE_CONFIG from "@/app/siteConfig";
+import { BASE_URL, makeWebPageSchema, makeBreadcrumbSchema } from "./schemaHelpers";
+
+const url = `${BASE_URL}/about`;
 
 export const aboutSchema = [
-  {
-    "@context": "https://schema.org",
-    "@type": "AboutPage",
-    "@id": `${SITE_CONFIG.url}/about#webpage`,
-    url: `${SITE_CONFIG.url}/about`,
+  makeWebPageSchema({
+    url,
+    type: "AboutPage",
     name: "About Us",
-    description: `Learn about ${SITE_CONFIG.name}, our mission, experienced team, advanced diagnostics, and commitment to accurate healthcare services.`,
-    isPartOf: {
-      "@id": `${SITE_CONFIG.url}/#website`,
-    },
-    about: {
-      "@id": `${SITE_CONFIG.url}/#medicalbusiness`,
-    },
-    inLanguage: "en-IN",
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: "Home",
-        item: SITE_CONFIG.url,
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: "About Us",
-        item: `${SITE_CONFIG.url}/about`,
-      },
-    ],
-  },
+    description:
+      "Learn about Shyam Budget Friendly Labs in Panchkula, our collection centre model, partner laboratory processing, and digital reporting.",
+  }),
+  makeBreadcrumbSchema(url, [
+    { name: "Home", href: "/" },
+    { name: "About Us", href: "/about" },
+  ]),
 ];

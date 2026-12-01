@@ -1,5 +1,6 @@
 import Image from "next/image";
 import TrackingLink from "@/app/components/TrackingLink";
+import PageBreadcrumb from "@/app/components/PageBreadcrumb";
 import {
   FiArrowRight,
   FiCheckCircle,
@@ -18,6 +19,12 @@ export default function ServiceHero({ service }) {
       </div>
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <PageBreadcrumb
+          items={[
+            { name: "Home", href: "/" },
+            { name: service.title, href: `/services/${service.slug}` },
+          ]}
+        />
         <div className="grid gap-6 lg:grid-cols-2 lg:items-center lg:gap-12">
           {/* Left */}
           <div className="order-2 lg:order-1">

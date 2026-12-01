@@ -1,4 +1,5 @@
 import ContactClient from "./ContactClient";
+import { contactSchema } from "@/schema/contactSchema";
 
 export const metadata = {
   title: "Contact Us",
@@ -32,5 +33,18 @@ export const metadata = {
 };
 
 export default function ContactPage() {
-  return <ContactClient />;
+  return (
+    <>
+      {contactSchema.map((schema, index) => (
+        <script
+          key={schema["@id"] || index}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(schema),
+          }}
+        />
+      ))}
+      <ContactClient />
+    </>
+  );
 }

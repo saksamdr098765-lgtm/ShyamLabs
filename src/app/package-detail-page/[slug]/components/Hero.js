@@ -9,6 +9,7 @@ import {
   FiCheckCircle,
 } from "react-icons/fi";
 import { SITE_CONFIG } from "@/app/siteConfig";
+import PageBreadcrumb from "@/app/components/PageBreadcrumb";
 
 const fadeUp = {
   initial: {
@@ -65,7 +66,13 @@ Thank you.`;
       <div className="absolute right-0 bottom-0 h-72 w-72 rounded-full bg-green-100/40 blur-3xl" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6">
-
+        <PageBreadcrumb
+          items={[
+            { name: "Home", href: "/" },
+            { name: "Health Packages", href: "/packages" },
+            { name: pkg.name, href: `/package-detail-page/${pkg.slug}` },
+          ]}
+        />
         <div className="grid gap-10 lg:grid-cols-[1.1fr_.9fr] lg:items-center">
 
           {/* LEFT */}

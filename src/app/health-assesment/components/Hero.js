@@ -1,3 +1,4 @@
+import PageBreadcrumb from "@/app/components/PageBreadcrumb";
 import {
   FiActivity,
   FiArrowDown,
@@ -31,6 +32,12 @@ export default function Hero() {
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,#dbeafe_0%,transparent_45%)] opacity-70" />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6">
+        <PageBreadcrumb
+          items={[
+            { name: "Home", href: "/" },
+            { name: "Health Assessment", href: "/health-assesment" },
+          ]}
+        />
         <div className="max-w-4xl">
           {/* Badge */}
           <div className="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-white px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#0A4F8A] shadow-2xs">

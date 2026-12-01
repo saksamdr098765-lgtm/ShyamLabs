@@ -1,89 +1,47 @@
 import SITE_CONFIG from "@/app/siteConfig";
+import {
+  BASE_URL,
+  BUSINESS_ID,
+  makeWebPageSchema,
+  makeBreadcrumbSchema,
+  makeFaqSchema,
+  toAbsoluteUrl,
+} from "./schemaHelpers";
 
 export function getServiceSchema(service) {
+  const url = `${BASE_URL}/services/${service.slug}`;
+
   const schemas = [
-    // Medical WebPage
-    {
-      "@context": "https://schema.org",
-      "@type": "MedicalWebPage",
-      "@id": `${SITE_CONFIG.url}/services/${service.slug}#webpage`,
-      url: `${SITE_CONFIG.url}/services/${service.slug}`,
+    makeWebPageSchema({
+      url,
+      type: "WebPage",
       name: service.title,
       description: service.description,
-      inLanguage: "en-IN",
-      isPartOf: {
-        "@id": `${SITE_CONFIG.url}/#website`,
-      },
-      about: {
-        "@id": `${SITE_CONFIG.url}/#medicalbusiness`,
-      },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: `${SITE_CONFIG.url}${service.coverImage || "/logo.png"}`,
-      },
-    },
-
-    // Medical Service
+      image: service.coverImage,
+      mainEntity: { "@id": `${url}#service` },
+    }),
     {
       "@context": "https://schema.org",
-      "@type": "MedicalProcedure",
-      "@id": `${SITE_CONFIG.url}/services/${service.slug}#service`,
+      "@type": "Service",
+      "@id": `${url}#service`,
       name: service.title,
       description: service.description,
-      image: `${SITE_CONFIG.url}${service.coverImage || "/logo.png"}`,
-      url: `${SITE_CONFIG.url}/services/${service.slug}`,
-      provider: {
-        "@type": "MedicalOrganization",
-        "@id": `${SITE_CONFIG.url}/#medicalbusiness`,
-      },
-      availableService: {
-        "@type": "MedicalTest",
-        name: service.title,
-      },
+      image: toAbsoluteUrl(service.coverImage),
+      url,
+      provider: { "@id": BUSINESS_ID },
+      areaServed: (SITE_CONFIG.confirmedServiceAreas || ["Panchkula"]).map((city) => ({
+        "@type": "City",
+        name: city,
+      })),
     },
-
-    // Breadcrumb
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${SITE_CONFIG.url}/services/${service.slug}#breadcrumb`,
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: SITE_CONFIG.url,
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Diagnostic Services",
-          item: `${SITE_CONFIG.url}/services`,
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: service.title,
-          item: `${SITE_CONFIG.url}/services/${service.slug}`,
-        },
-      ],
-    },
+    makeBreadcrumbSchema(url, [
+      { name: "Home", href: "/" },
+      { name: service.title, href: `/services/${service.slug}` },
+    ]),
   ];
 
   if (service.faq?.length) {
-    schemas.push({
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${SITE_CONFIG.url}/services/${service.slug}#faq`,
-      mainEntity: service.faq.map((item) => ({
-        "@type": "Question",
-        name: item.question,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: item.answer,
-        },
-      })),
-    });
+    schemas.push(makeFaqSchema(url, service.faq));
   }
 
   return schemas;

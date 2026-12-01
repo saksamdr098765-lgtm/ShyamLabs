@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import PackageDetailPage from "./packagedetailpageClient";
 import packagesData from "@/app/packagesData";
+import { getPackageDetailSchema } from "@/schema/packageDetailSchema";
 
 const EXCLUDED_PACKAGE_SLUGS = new Set([
   "home-sample-collection",
@@ -84,37 +85,19 @@ export default async function Page({ params }) {
     notFound();
   }
 
+  const schemas = getPackageDetailSchema(packageData);
+
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              {
-                "@type": "ListItem",
-                position: 1,
-                name: "Home",
-                item: "https://www.shyambudgetfriendlylabs.com/",
-              },
-              {
-                "@type": "ListItem",
-                position: 2,
-                name: "Health Packages",
-                item: "https://www.shyambudgetfriendlylabs.com/packages",
-              },
-              {
-                "@type": "ListItem",
-                position: 3,
-                name: packageData.name,
-                item: `https://www.shyambudgetfriendlylabs.com/package-detail-page/${packageData.slug}`,
-              },
-            ],
-          }),
-        }}
-      />
+      {schemas.map((schema, index) => (
+        <script
+          key={schema["@id"] || index}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(schema),
+          }}
+        />
+      ))}
       <PackageDetailPage packageData={packageData} />
     </>
   );

@@ -2,6 +2,7 @@ import TrackingLink from "@/app/components/TrackingLink";
 import TrackedPhoneLink from "@/app/components/TrackedPhoneLink";
 import TrackedWhatsappLink from "@/app/components/TrackedWhatsappLink";
 import SITE_CONFIG from "@/app/siteConfig";
+import PageBreadcrumb from "@/app/components/PageBreadcrumb";
 import { tests } from "@/app/data/tests";
 import {
   FiMapPin,
@@ -33,6 +34,13 @@ export default function Hero({ location }) {
       </div>
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <PageBreadcrumb
+          dark={true}
+          items={[
+            { name: "Home", href: "/" },
+            { name: location.title, href: `/locations/${location.slug}` },
+          ]}
+        />
         <div className="grid items-center gap-6 lg:grid-cols-[1.1fr_400px] lg:gap-10">
           {/* Left */}
           <div>

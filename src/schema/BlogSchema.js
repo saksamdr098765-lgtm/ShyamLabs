@@ -1,106 +1,61 @@
-import SITE_CONFIG from "@/app/siteConfig";
+import {
+  BASE_URL,
+  BUSINESS_ID,
+  makeWebPageSchema,
+  makeBreadcrumbSchema,
+  makeFaqSchema,
+  toAbsoluteUrl,
+  toIso8601IST,
+} from "./schemaHelpers";
 
 export function getBlogSchema(blog) {
+  const url = `${BASE_URL}/blogs/${blog.slug}`;
+  const published = toIso8601IST(blog.publishedAt);
+  const modified = toIso8601IST(blog.updatedAt || blog.publishedAt, published);
+
   const schemas = [
-    // Blog Article
     {
       "@context": "https://schema.org",
       "@type": "BlogPosting",
-      "@id": `${SITE_CONFIG.url}/blogs/${blog.slug}#article`,
+      "@id": `${url}#article`,
       mainEntityOfPage: {
         "@type": "WebPage",
-        "@id": `${SITE_CONFIG.url}/blogs/${blog.slug}`,
+        "@id": `${url}#webpage`,
       },
       headline: blog.title,
       description: blog.excerpt,
-      image: [`${SITE_CONFIG.url}${blog.coverImage}`],
-      datePublished: blog.publishedAt || "2026-11-30T10:00:00+05:30",
-      dateModified: blog.updatedAt || blog.publishedAt || "2026-11-30T10:00:00+05:30",
+      image: [toAbsoluteUrl(blog.coverImage)],
+      datePublished: published,
+      dateModified: modified,
       inLanguage: "en-IN",
       author: {
         "@type": "Organization",
-        name: SITE_CONFIG.fullName,
-        url: SITE_CONFIG.url,
+        "@id": BUSINESS_ID,
       },
       publisher: {
-        "@type": "MedicalOrganization",
-        "@id": `${SITE_CONFIG.url}/#medicalbusiness`,
-        name: SITE_CONFIG.name,
-        logo: {
-          "@type": "ImageObject",
-          url: SITE_CONFIG.logo,
-        },
+        "@type": "Organization",
+        "@id": BUSINESS_ID,
       },
       keywords: blog.tags,
       articleSection: blog.category,
-      articleBody: blog.content
-        ?.filter((block) => block.type === "paragraph")
-        .map((block) => block.text)
-        .join("\n\n"),
-      url: `${SITE_CONFIG.url}/blogs/${blog.slug}`,
+      url,
     },
-    // Medical WebPage
-    {
-      "@context": "https://schema.org",
-      "@type": "MedicalWebPage",
-      "@id": `${SITE_CONFIG.url}/blogs/${blog.slug}#webpage`,
-      url: `${SITE_CONFIG.url}/blogs/${blog.slug}`,
+    makeWebPageSchema({
+      url,
+      type: "WebPage",
       name: blog.title,
       description: blog.excerpt,
-      isPartOf: {
-        "@id": `${SITE_CONFIG.url}/#website`,
-      },
-      about: {
-        "@id": `${SITE_CONFIG.url}/#medicalbusiness`,
-      },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: `${SITE_CONFIG.url}${blog.coverImage}`,
-      },
-      inLanguage: "en-IN",
-    },
-    // Breadcrumb
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${SITE_CONFIG.url}/blogs/${blog.slug}#breadcrumb`,
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: SITE_CONFIG.url,
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Health Blog",
-          item: `${SITE_CONFIG.url}/blogs`,
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: blog.title,
-          item: `${SITE_CONFIG.url}/blogs/${blog.slug}`,
-        },
-      ],
-    },
+      image: blog.coverImage,
+    }),
+    makeBreadcrumbSchema(url, [
+      { name: "Home", href: "/" },
+      { name: "Blogs", href: "/blogs" },
+      { name: blog.title, href: `/blogs/${blog.slug}` },
+    ]),
   ];
 
   if (blog.faq?.length) {
-    schemas.push({
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${SITE_CONFIG.url}/blogs/${blog.slug}#faq`,
-      mainEntity: blog.faq.map((item) => ({
-        "@type": "Question",
-        name: item.question,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: item.answer,
-        },
-      })),
-    });
+    schemas.push(makeFaqSchema(url, blog.faq));
   }
 
   return schemas;

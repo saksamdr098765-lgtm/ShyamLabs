@@ -3,6 +3,7 @@ import TrackingLink from "@/app/components/TrackingLink";
 import TrackedPhoneLink from "@/app/components/TrackedPhoneLink";
 import TrackedWhatsappLink from "@/app/components/TrackedWhatsappLink";
 import SITE_CONFIG from "@/app/siteConfig";
+import PageBreadcrumb from "@/app/components/PageBreadcrumb";
 import {
   FiArrowRight,
   FiCheckCircle,
@@ -24,6 +25,13 @@ export default function Hero({ hero, priceCard, slug }) {
       </div>
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <PageBreadcrumb
+          items={[
+            { name: "Home", href: "/" },
+            { name: "Diagnostic Tests", href: "/tests" },
+            { name: hero.title, href: `/prices/${slug}` },
+          ]}
+        />
         <div className="grid items-center gap-6 lg:grid-cols-2 lg:gap-10">
           {/* Left - Mobile-first order-2 */}
           <div className="order-2 lg:order-1">

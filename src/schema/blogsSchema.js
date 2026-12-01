@@ -1,51 +1,30 @@
 import { blogs } from "@/app/data/blogs";
 import SITE_CONFIG from "@/app/siteConfig";
+import { BASE_URL, makeWebPageSchema, makeBreadcrumbSchema } from "./schemaHelpers";
+
+const url = `${BASE_URL}/blogs`;
 
 export const blogsSchema = [
-  {
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "@id": `${SITE_CONFIG.url}/blogs#webpage`,
-    url: `${SITE_CONFIG.url}/blogs`,
-    name: "Health Blog",
-    description: `Read expert health articles, wellness tips, disease prevention guides, diagnostic test information, and preventive healthcare insights from ${SITE_CONFIG.name}.`,
-    isPartOf: {
-      "@id": `${SITE_CONFIG.url}/#website`,
-    },
-    about: {
-      "@id": `${SITE_CONFIG.url}/#medicalbusiness`,
-    },
-    inLanguage: "en-IN",
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "@id": `${SITE_CONFIG.url}/blogs#breadcrumb`,
-    itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: "Home",
-        item: SITE_CONFIG.url,
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: "Health Blog",
-        item: `${SITE_CONFIG.url}/blogs`,
-      },
-    ],
-  },
+  makeWebPageSchema({
+    url,
+    type: "CollectionPage",
+    name: "Health Blogs",
+    description: `Read educational articles on blood tests, normal reference ranges, and diagnostic screening guidance from ${SITE_CONFIG.name}.`,
+  }),
+  makeBreadcrumbSchema(url, [
+    { name: "Home", href: "/" },
+    { name: "Blogs", href: "/blogs" },
+  ]),
   {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "@id": `${SITE_CONFIG.url}/blogs#articles`,
+    "@id": `${url}#articles`,
     name: "Health Articles",
     numberOfItems: blogs ? blogs.length : 0,
     itemListElement: (blogs || []).map((blog, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      url: `${SITE_CONFIG.url}/blogs/${blog.slug}`,
+      url: `${BASE_URL}/blogs/${blog.slug}`,
       name: blog.title,
     })),
   },

@@ -3,6 +3,8 @@ import Image from "next/image";
 import { blogs } from "@/app/data/blogs";
 import { FaArrowRight } from "react-icons/fa";
 import SITE_CONFIG from "@/app/siteConfig";
+import PageBreadcrumb from "@/app/components/PageBreadcrumb";
+import { blogsSchema } from "@/schema/blogsSchema";
 
 export const metadata = {
   title: "Health Blogs & Diagnostic Insights",
@@ -40,6 +42,15 @@ export const metadata = {
 export default function BlogPage() {
   return (
     <main className="bg-white min-h-screen">
+      {blogsSchema.map((schema, index) => (
+        <script
+          key={schema["@id"] || index}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(schema),
+          }}
+        />
+      ))}
       {/* Grid Background */}
       <div
         className="fixed inset-0 opacity-[0.04] pointer-events-none"
@@ -53,6 +64,12 @@ export default function BlogPage() {
       {/* Hero */}
       <section className="pt-28 pb-12 sm:pt-32 sm:pb-16 lg:pt-36 relative">
         <div className="max-w-7xl mx-auto px-5">
+          <PageBreadcrumb
+            items={[
+              { name: "Home", href: "/" },
+              { name: "Blogs", href: "/blogs" },
+            ]}
+          />
           <span className="text-xs font-bold uppercase tracking-wider text-[#78BE43]">
             SHYAM LABS
           </span>
