@@ -34,7 +34,7 @@ const whyUsItems = [
   {
     icon: FiCheckCircle,
     title: "Collection Centre",
-    text: "Booth No. 199, Sector 21, Panchkula (Daily 8 AM – 5 PM).",
+    text: `${SITE_CONFIG.address.line1}, ${SITE_CONFIG.address.city} (${SITE_CONFIG.openingHoursShort}).`,
   },
 ];
 

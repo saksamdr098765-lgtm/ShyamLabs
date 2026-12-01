@@ -125,7 +125,7 @@ export const locations = [
       {
         "title": "Crossing Housing Board Chowk for Walk-In Sampling",
         "content": [
-          "Morning commuters leaving Sector 26, Sector 7, or IT Park can submit fasting tubes directly at Sector 21 Panchkula between 08:00 AM and 05:00 PM."
+          `Morning commuters leaving Sector 26, Sector 7, or IT Park can submit fasting tubes directly at Sector 21 Panchkula during ${SITE_CONFIG.hoursShort}.`
         ]
       }
     ],
@@ -165,7 +165,7 @@ export const locations = [
       },
       {
         "label": "Daily Hours",
-        "value": "08:00 AM – 05:00 PM"
+        "value": SITE_CONFIG.hoursShort
       }
     ],
     "tags": [
@@ -751,7 +751,7 @@ export const locations = [
       },
       {
         "question": "Can Focal Point employees drop samples on their Tricity commute?",
-        "answer": "Yes, walk-in drop-offs run 8 AM–5 PM at Sector 21 Panchkula."
+        "answer": `Yes, walk-in drop-offs run ${SITE_CONFIG.hoursShort} at Sector 21 Panchkula.`
       }
     ],
     "facts": [
@@ -769,7 +769,7 @@ export const locations = [
       },
       {
         "label": "Open Hours",
-        "value": "8 AM – 5 PM (All Days)"
+        "value": SITE_CONFIG.openingHoursShort
       }
     ],
     "tags": [
@@ -861,7 +861,7 @@ export const locations = [
       "heading": "Diagnostic Blood Tests & Home Sample Collection in Panchkula",
       "paragraphs": [
         "Shyam Budget Friendly Labs operates its central collection centre at Booth No. 199, Sector 21, Panchkula (Near Doon Public School, 134117). We provide transparent pricing, professional sample collection, and convenient digital report delivery on WhatsApp for individuals, families, and senior citizens throughout Panchkula.",
-        "Our Sector 21 centre is open daily (including Sunday) from 08:00 AM to 05:00 PM for walk-in sample submission. For patients who prefer testing at home, we provide dedicated doorstep phlebotomy across Panchkula (with home collection in Chandigarh, Mohali, and Zirakpur available on request). Samples are collected and processed at a partner laboratory.",
+        `Our Sector 21 centre is open ${SITE_CONFIG.openingHoursDisplay} for walk-in sample submission. For patients who prefer testing at home, we provide dedicated doorstep phlebotomy across Panchkula (with home collection in Chandigarh, Mohali, and Zirakpur available on request). Samples are collected and processed at a partner laboratory.`,
         "Most requested diagnostic blood tests in Panchkula include:\n• Complete Blood Count (CBC) — ₹200 (Measures Hb, RBC, WBC, and Platelet count)\n• Thyroid Profile (T3, T4, TSH) — ₹360 (Screens for hypo- and hyperthyroidism)\n• Lipid Profile (Cholesterol Panel) — ₹450 (Total Cholesterol, HDL, LDL, Triglycerides)\n• Fasting / Postprandial Blood Sugar — ₹49 (Routine glucose screening)\n• HbA1c (3-Month Sugar) — ₹350 (Glycated hemoglobin monitoring)\n• Vitamin D (25-OH) — ₹450 & Vitamin B12 — ₹400 (Nutritional deficiency assessment)\n• Kidney Function Test (KFT) — ₹500 & Liver Function Test (LFT) — ₹350\n• Rapid Fever Screening: Malaria MP Antigen (₹150), Widal (₹200), and Typhidot (₹400)",
         "Booking your test is straightforward: call or WhatsApp us at +91 9914899300 to choose your test and select a convenient morning home collection time slot. Digital pathology reports are delivered directly to your WhatsApp and email typically within 24 hours."
       ],
@@ -1054,7 +1054,7 @@ export const locations = [
       },
       {
         "label": "Hours",
-        "value": "08:00 AM – 05:00 PM Daily"
+        "value": SITE_CONFIG.openingHoursShort
       },
       {
         "label": "Home Collection",
@@ -1336,7 +1336,7 @@ export const locations = [
       "heading": "Adjacent Society Access Across Peer Muchalla & Dhakoli",
       "paragraphs": [
         "Apartment complexes across Peer Muchalla, Dhakoli, Baltana, and Gazipur sit immediately across the Sector 20 dividing road—closer to Sector 21 Panchkula than many distant Tricity neighbourhoods.",
-        "Although Shyam Budget Friendly Labs does not maintain an office inside Zirakpur municipal limits, residents regularly drive across in 5 to 15 minutes for walk-in sampling between 8 AM and 5 PM.",
+        `Although Shyam Budget Friendly Labs does not maintain an office inside Zirakpur municipal limits, residents regularly drive across in 5 to 15 minutes for walk-in sampling during ${SITE_CONFIG.hoursShort}.`,
         "Society home pickups along VIP Road, Lohgarh, and Patiala Highway are arranged on request. Ring +91 9914899300 beforehand to verify gate clearance and morning slot times."
       ],
       "highlights": [
@@ -1465,7 +1465,7 @@ export const locations = [
       },
       {
         "label": "Open Daily",
-        "value": "8:00 AM – 5:00 PM"
+        "value": SITE_CONFIG.hoursShort
       }
     ],
     "tags": [
@@ -1642,7 +1642,7 @@ export const locations = [
       {
         "title": "Amravati Enclave & Surajpur Morning Timing",
         "content": [
-          "Morning highway traffic moves directly toward Sector 21, allowing commuters to complete fasting walk-in draws cleanly between 08:00 AM and 05:00 PM."
+          `Morning highway traffic moves directly toward Sector 21, allowing commuters to complete fasting walk-in draws cleanly during ${SITE_CONFIG.hoursShort}.`
         ]
       }
     ],
@@ -1662,7 +1662,7 @@ export const locations = [
       },
       {
         "label": "Hours",
-        "value": "8 AM – 5 PM Daily"
+        "value": SITE_CONFIG.openingHoursShort
       }
     ],
     "tags": [
@@ -1877,7 +1877,7 @@ export const locations = [
       },
       {
         "label": "Daily Window",
-        "value": "08:00 AM – 05:00 PM"
+        "value": SITE_CONFIG.hoursShort
       }
     ],
     "nearbyAreas": [

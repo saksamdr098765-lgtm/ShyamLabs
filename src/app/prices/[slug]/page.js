@@ -24,7 +24,7 @@ export async function generateMetadata({ params }) {
 
   if (!priceData) return {};
 
-  const url = `${SITE_CONFIG.url}${priceData.seo?.canonical || `/prices/${priceData.slug}`}`;
+  const url = `${SITE_CONFIG.url}/prices/${priceData.slug}`;
   const rawTitle = priceData.seo?.title || priceData.hero?.title;
   const cleanTitle = rawTitle
     .replace(/\s*\|\s*(Shyam Labs|Shyam Budget Friendly Labs|Shyam Pathology Lab)\s*$/i, "")
@@ -36,6 +36,10 @@ export async function generateMetadata({ params }) {
     description,
     alternates: {
       canonical: url,
+    },
+    robots: {
+      index: false,
+      follow: true,
     },
     openGraph: {
       title: cleanTitle,

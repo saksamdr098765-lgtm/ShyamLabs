@@ -120,7 +120,7 @@ export default function WhyChooseUs({ location }) {
 
               <div className="rounded-xl bg-white/10 p-3 backdrop-blur">
                 <p className="text-xl font-black text-white sm:text-2xl">Daily</p>
-                <p className="text-[10px] text-blue-100 sm:text-xs">08 AM – 05 PM</p>
+                <p className="text-[10px] text-blue-100 sm:text-xs">{SITE_CONFIG.hoursShort}</p>
               </div>
             </div>
           </div>

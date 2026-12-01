@@ -14,6 +14,8 @@ export const SITE_CONFIG = {
   ogImage: "/og-default.jpg",
   favicon: "/favicon.ico",
   hours: "08:00-17:00",
+  hoursShort: "08:00 AM – 05:00 PM",
+  openingHoursShort: "Daily: 08:00 AM – 05:00 PM",
   openingHoursDisplay: "Daily (Including Sunday): 08:00 AM – 05:00 PM",
   openingHoursSchema: "Mo-Su 08:00-17:00",
   openingHoursSpecification: [
@@ -74,7 +76,7 @@ export const SITE_CONFIG = {
     trainedPhlebotomistsClaim: false,
     equipmentClaim: null,
     qualityControlClaim: null,
-    hoursConfirmed: true,
+    hoursConfirmed: false,
   },
 
   // Safe factual fallback copy

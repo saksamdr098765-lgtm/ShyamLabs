@@ -232,6 +232,20 @@ for (const file of files) {
       errors++;
     }
   }
+
+  // 7. Check areaServed only includes confirmedServiceAreas ("Panchkula")
+  for (const n of nodes) {
+    if (n.areaServed) {
+      const areas = Array.isArray(n.areaServed) ? n.areaServed : [n.areaServed];
+      for (const a of areas) {
+        const areaName = typeof a === "string" ? a : a?.name;
+        if (areaName && areaName.toLowerCase() !== "panchkula") {
+          console.error(`[ERROR] ${rel}: Unconfirmed areaServed "${areaName}" in schema`);
+          errors++;
+        }
+      }
+    }
+  }
 }
 
 console.log(`Validated ${files.length} built HTML pages (${totalNodes} JSON-LD blocks).`);

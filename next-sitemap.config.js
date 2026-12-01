@@ -16,6 +16,20 @@ function getNonIndexableTestPaths() {
   return excluded;
 }
 
+function getNonIndexablePricePaths() {
+  const pricesPath = path.join(__dirname, "src", "app", "data", "prices.js");
+  const content = fs.readFileSync(pricesPath, "utf8");
+  const slugs = [...content.matchAll(/slug:\s*"([^"]+)"/g)].map((m) => m[1]);
+  return slugs.map((slug) => `/prices/${slug}`);
+}
+
+function getNonIndexableProgrammaticLocationPaths() {
+  const locPath = path.join(__dirname, "src", "app", "data", "locations.js");
+  const content = fs.readFileSync(locPath, "utf8");
+  const slugs = [...content.matchAll(/"?slug"?:\s*"([^"]+-in-chandigarh)"/g)].map((m) => m[1]);
+  return slugs.map((slug) => `/locations/${slug}`);
+}
+
 module.exports = {
   siteUrl: "https://www.shyambudgetfriendlylabs.com",
   generateRobotsTxt: true,
@@ -26,6 +40,8 @@ module.exports = {
     "/apple-icon.png",
     "/manifest.json",
     ...getNonIndexableTestPaths(),
+    ...getNonIndexablePricePaths(),
+    ...getNonIndexableProgrammaticLocationPaths(),
   ],
   robotsTxtOptions: {
     policies: [

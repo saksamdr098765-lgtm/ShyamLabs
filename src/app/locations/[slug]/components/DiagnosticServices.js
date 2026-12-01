@@ -21,7 +21,7 @@ export default function DiagnosticServices({ location }) {
     "Digital Reports on WhatsApp",
     "Collection Centre in Panchkula",
     "Clear Price Listing",
-    "Open Daily 8 AM – 5 PM",
+    `Open ${SITE_CONFIG.openingHoursDisplay}`,
   ];
 
   return (
