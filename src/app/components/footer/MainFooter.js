@@ -15,10 +15,11 @@ export default function MainFooter({links,packages}) {
               <div className="flex items-center gap-4">
                 <div className="h-16 w-16 rounded-full overflow-hidden border border-slate-200 bg-white shadow-sm">
                   <Image
-                    src="/logo.png"
+                    src="/logo.webp"
                     alt="Shyam Labs"
                     width={64}
                     height={64}
+                    loading="lazy"
                     className="h-full w-full object-cover"
                   />
                 </div>
@@ -108,21 +109,21 @@ export default function MainFooter({links,packages}) {
 
                 <div className="space-y-5">
                   <div className="flex items-start gap-3">
-                    <FaPhoneAlt className="text-[#0A4F8A] mt-1" />
-                    <span className="text-slate-600">
+                    <FaPhoneAlt className="text-[#0A4F8A] mt-1 shrink-0" aria-hidden="true" />
+                    <a href={`tel:${phone}`} className="text-slate-600 hover:text-[#0A4F8A] transition">
                       {phone}
-                    </span>
+                    </a>
                   </div>
 
                   <div className="flex items-start gap-3">
-                    <FaEnvelope className="text-[#0A4F8A] mt-1 shrink-0" />
-                    <span className="text-slate-600">
-                     {email}
-                    </span>
+                    <FaEnvelope className="text-[#0A4F8A] mt-1 shrink-0" aria-hidden="true" />
+                    <a href={`mailto:${email}`} className="break-all text-slate-600 hover:text-[#0A4F8A] transition">
+                      {email}
+                    </a>
                   </div>
 
                   <div className="flex items-start gap-3">
-                    <FaMapMarkerAlt className="text-[#0A4F8A] mt-1 shrink-0" />
+                    <FaMapMarkerAlt className="text-[#0A4F8A] mt-1 shrink-0" aria-hidden="true" />
                     <span className="text-slate-600">
                       {typeof address === "object" ? (address.full || `${address.line1}, ${address.city}`) : address}
                     </span>

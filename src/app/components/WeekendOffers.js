@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import {
   FaGift,
   FaArrowRight,
@@ -35,7 +34,7 @@ export default function WeekendOffers() {
       <div className="max-w-7xl mx-auto px-5 relative">
         {/* Header */}
         <div className="text-center">
-          <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-green-50 border border-green-100 text-[#78BE43] font-semibold">
+          <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-green-50 border border-green-100 text-[#15803d] font-semibold">
             <FaGift />
             WEEKEND SPECIAL OFFERS
           </span>
@@ -57,10 +56,7 @@ export default function WeekendOffers() {
         <div className="mt-14 grid lg:grid-cols-3 gap-6">
 
           {/* Sugar Offer */}
-          <motion.div
-            whileHover={{ y: -8 }}
-            className="rounded-[32px] bg-white border border-slate-100 p-8 shadow-sm"
-          >
+          <div className="rounded-[32px] bg-white border border-slate-100 p-8 shadow-sm transition-transform duration-300 hover:-translate-y-2">
             <div className="flex items-center gap-3">
               <FaFlask className="text-[#0A4F8A]" />
               <span className="font-bold text-[#0A4F8A]">
@@ -97,13 +93,10 @@ export default function WeekendOffers() {
             >
               Claim Offer <FaArrowRight />
             </button>
-          </motion.div>
+          </div>
 
           {/* Vitamin Package */}
-          <motion.div
-            whileHover={{ y: -8 }}
-            className="rounded-[32px] bg-gradient-to-br from-yellow-50 to-orange-50 border border-yellow-100 p-8"
-          >
+          <div className="rounded-[32px] bg-gradient-to-br from-yellow-50 to-orange-50 border border-yellow-100 p-8 transition-transform duration-300 hover:-translate-y-2">
             <span className="text-sm font-semibold text-orange-600">
               VITAMIN PACKAGE
             </span>
@@ -140,13 +133,10 @@ export default function WeekendOffers() {
             >
               Book Package <FaArrowRight />
             </button>
-          </motion.div>
+          </div>
 
           {/* NIPT */}
-          <motion.div
-            whileHover={{ y: -8 }}
-            className="rounded-[32px] bg-gradient-to-br from-pink-50 to-rose-50 border border-pink-100 p-8"
-          >
+          <div className="rounded-[32px] bg-gradient-to-br from-pink-50 to-rose-50 border border-pink-100 p-8 transition-transform duration-300 hover:-translate-y-2">
             <div className="flex items-center gap-3">
               <FaBaby className="text-pink-500" />
               <span className="font-bold text-pink-600">
@@ -186,7 +176,7 @@ export default function WeekendOffers() {
             >
               Enquire Now <FaArrowRight />
             </button>
-          </motion.div>
+          </div>
         </div>
 
         {/* Bottom Banner */}

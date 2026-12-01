@@ -104,6 +104,8 @@ export default function GalleryClient() {
                   src={item.image}
                   alt={item.title}
                   fill
+                  loading="lazy"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   className="object-cover transition duration-700 group-hover:scale-110"
                 />
 

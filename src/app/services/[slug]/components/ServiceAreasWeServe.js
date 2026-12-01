@@ -50,7 +50,7 @@ export default function ServiceAreasWeServe({ service }) {
               return (
                 <TrackingLink
                   key={cityName}
-                  href="/locations/blood-test-in-panchkula"
+                  href="/locations/panchkula"
                   tracking="service-area-city-panchkula"
                   className="group flex flex-col justify-between rounded-xl border border-blue-300 bg-blue-50/50 p-3 text-left shadow-2xs transition hover:-translate-y-0.5 hover:border-blue-500 hover:bg-blue-100/50 hover:shadow-md"
                 >

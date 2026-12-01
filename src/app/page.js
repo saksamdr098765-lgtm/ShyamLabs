@@ -1,14 +1,16 @@
-import Blogs from "./components/Blogs";
-import CTA from "./components/CTA";
-import DiagnosticTechnology from "./components/DaignosticTechnology";
+import dynamic from "next/dynamic";
 import Hero from "./components/Hero";
 import PopularTests from "./components/PopularTests";
-import PopularPackages from "./components/PopularPackages";
-import TestCategories from "./components/TestCategories";
-import Testimonials from "./components/Testimonials";
-import WeekendOffers from "./components/WeekendOffers";
 import WhyShyamLabs from "./components/WhyShyamLabs";
+import DiagnosticTechnology from "./components/DaignosticTechnology";
+import Blogs from "./components/Blogs";
+import Testimonials from "./components/Testimonials";
 import { homeSchema } from "@/schema/homeSchema";
+
+const WeekendOffers = dynamic(() => import("./components/WeekendOffers"));
+const PopularPackages = dynamic(() => import("./components/PopularPackages"));
+const TestCategories = dynamic(() => import("./components/TestCategories"));
+const CTA = dynamic(() => import("./components/CTA"));
 
 export const metadata = {
   title: {

@@ -35,6 +35,35 @@ const nextConfig = {
       { source: '/package-detail-page/home-sample-collection', destination: '/services/home-sample-collection', permanent: true },
     ];
   },
+
+  async headers() {
+    return [
+      {
+        source: '/sitemap.xml',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=0, must-revalidate' },
+        ],
+      },
+      {
+        source: '/sitemap-0.xml',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=0, must-revalidate' },
+        ],
+      },
+      {
+        source: '/robots.txt',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=0, must-revalidate' },
+        ],
+      },
+      {
+        source: '/:path*.(webp|png|jpg|jpeg|avif|svg|ico|woff2)',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=86400' },
+        ],
+      },
+    ];
+  },
 };
 
 export default nextConfig;

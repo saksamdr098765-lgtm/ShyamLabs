@@ -1,4 +1,4 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Script from "next/script";
@@ -6,15 +6,11 @@ import { SITE_CONFIG } from "./siteConfig";
 import FloatingButtons from "./components/FixedButtons";
 import Footer from "./components/Footer";
 import { layoutSchema } from "@/schema/layoutSchema";
+
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
-});
-
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  display: "swap",
 });
 
 export const metadata = {
@@ -53,10 +49,10 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      lang="en-IN"
+      className={`${geistSans.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col pb-20 sm:pb-0">
          <Script
         src={`https://www.googletagmanager.com/gtag/js?id=G-GD0EY5KGY1`}
         strategy="afterInteractive"

@@ -284,7 +284,7 @@ export default function AboutClient() {
                     "Hello, I want to book a blood test / health package."
                   )
                 }
-                className="flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-[#78BE43] text-white font-bold text-sm hover:bg-[#68a73a] transition cursor-pointer shadow-md shrink-0 w-full lg:w-auto"
+                className="flex min-h-[44px] items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-[#15803d] text-white font-bold text-sm hover:bg-[#166534] transition cursor-pointer shadow-md shrink-0 w-full lg:w-auto"
               >
                 <FaWhatsapp size={18} />
                 <span>Book Diagnostic Test</span>

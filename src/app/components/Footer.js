@@ -54,6 +54,14 @@ const links = [
     name: "Gallery",
     path: "/gallery",
   },
+  {
+    name: "Privacy Policy",
+    path: "/privacy-policy",
+  },
+  {
+    name: "Medical Disclaimer",
+    path: "/medical-disclaimer",
+  },
 ];
 const year = new Date().getFullYear();
 const {address,map,fullName}=SITE_CONFIG

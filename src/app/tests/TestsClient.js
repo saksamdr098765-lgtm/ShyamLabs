@@ -180,17 +180,20 @@ export default function TestsClient({ tests = [] }) {
           />
           <input
             type="text"
+            aria-label="Search diagnostic tests by name or parameter"
             placeholder="Search test by name or parameter (e.g. CBC, Thyroid, Sugar)..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            className="w-full rounded-2xl border border-slate-200 bg-white py-3 pl-11 pr-10 text-sm text-slate-800 placeholder-slate-400 shadow-2xs transition focus:border-[#0A4F8A] focus:outline-hidden focus:ring-2 focus:ring-[#0A4F8A]/20"
+            className="w-full rounded-2xl border border-slate-200 bg-white py-3 pl-11 pr-12 text-sm text-slate-800 placeholder-slate-500 shadow-2xs transition focus:border-[#0A4F8A] focus:outline-hidden focus:ring-2 focus:ring-[#0A4F8A]/20"
           />
           {searchQuery && (
             <button
+              type="button"
+              aria-label="Clear search query"
               onClick={() => setSearchQuery("")}
-              className="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600"
+              className="absolute right-1 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-xl text-slate-500 hover:text-slate-700 cursor-pointer"
             >
-              <FiX size={16} />
+              <FiX size={16} aria-hidden="true" />
             </button>
           )}
         </div>
@@ -212,8 +215,9 @@ export default function TestsClient({ tests = [] }) {
           return (
             <button
               key={cat}
+              type="button"
               onClick={() => setSelectedCategory(cat)}
-              className={`shrink-0 rounded-xl px-4 py-2 text-xs font-bold transition-all cursor-pointer ${
+              className={`shrink-0 min-h-[44px] rounded-xl px-4 py-2 text-xs font-bold transition-all cursor-pointer ${
                 isActive
                   ? "bg-[#0A4F8A] text-white shadow-xs shadow-[#0A4F8A]/30"
                   : "bg-slate-100 text-slate-700 hover:bg-slate-200"
@@ -308,27 +312,30 @@ export default function TestsClient({ tests = [] }) {
                     <div className="grid grid-cols-[1fr_auto] gap-2">
                       <Link
                         href={`/tests/${test.slug}`}
-                        className="flex items-center justify-center gap-1.5 rounded-xl bg-[#0A4F8A] px-3.5 py-2.5 text-xs font-bold text-white transition hover:bg-[#08345c]"
+                        className="flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-[#0A4F8A] px-3.5 py-2.5 text-xs font-bold text-white transition hover:bg-[#08345c]"
                       >
                         <span>View Test Details</span>
-                        <FiArrowRight size={12} />
+                        <FiArrowRight size={12} aria-hidden="true" />
                       </Link>
                       <button
+                        type="button"
                         onClick={() => openWhatsApp(test.name, price)}
+                        aria-label={`Quick book ${test.name} on WhatsApp`}
                         title="Quick Book on WhatsApp"
-                        className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#78BE43] text-white transition hover:bg-[#68a73a] cursor-pointer"
+                        className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#15803d] text-white transition hover:bg-[#166534] cursor-pointer"
                       >
-                        <FaWhatsapp size={16} />
+                        <FaWhatsapp size={16} aria-hidden="true" />
                       </button>
                     </div>
                   ) : (
                     <button
+                      type="button"
                       onClick={() => openWhatsApp(test.name, price)}
-                      className="w-full cursor-pointer flex items-center justify-center gap-2 rounded-xl bg-[#78BE43] px-3.5 py-2.5 text-xs font-bold text-white transition hover:bg-[#68a73a]"
+                      className="w-full min-h-[44px] cursor-pointer flex items-center justify-center gap-2 rounded-xl bg-[#15803d] px-3.5 py-2.5 text-xs font-bold text-white transition hover:bg-[#166534]"
                     >
-                      <FaWhatsapp size={15} />
+                      <FaWhatsapp size={15} aria-hidden="true" />
                       <span>Book Test via WhatsApp</span>
-                      <FiArrowRight size={12} />
+                      <FiArrowRight size={12} aria-hidden="true" />
                     </button>
                   )}
                 </div>
@@ -342,7 +349,7 @@ export default function TestsClient({ tests = [] }) {
       <div className="mt-14 rounded-2xl border border-slate-200/80 bg-slate-50/80 p-6 sm:p-8">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
-            <span className="text-xs font-bold uppercase tracking-wider text-[#78BE43]">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#15803d]">
               Doorstep Phlebotomy in Panchkula
             </span>
             <h3 className="mt-1 text-lg sm:text-xl font-bold text-slate-900">
@@ -355,9 +362,9 @@ export default function TestsClient({ tests = [] }) {
           <div className="flex items-center gap-2.5 shrink-0">
             <a
               href={`tel:${SITE_CONFIG.phone}`}
-              className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-xs font-bold text-slate-700 hover:border-[#0A4F8A] hover:text-[#0A4F8A] transition shadow-2xs"
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-xs font-bold text-slate-700 hover:border-[#0A4F8A] hover:text-[#0A4F8A] transition shadow-2xs"
             >
-              <FiPhoneCall size={14} className="text-[#0A4F8A]" />
+              <FiPhoneCall size={14} className="text-[#0A4F8A]" aria-hidden="true" />
               <span>Call Lab</span>
             </a>
             <a
@@ -366,9 +373,9 @@ export default function TestsClient({ tests = [] }) {
               )}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl bg-[#78BE43] px-4 py-2.5 text-xs font-bold text-white hover:bg-[#68a73a] transition shadow-2xs"
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-[#15803d] px-4 py-2.5 text-xs font-bold text-white hover:bg-[#166534] transition shadow-2xs"
             >
-              <FaWhatsapp size={15} />
+              <FaWhatsapp size={15} aria-hidden="true" />
               <span>WhatsApp Us</span>
             </a>
           </div>

@@ -24,9 +24,9 @@ export default function Step5Results({ assessment }) {
             <p className="text-xs text-blue-200 uppercase tracking-wider font-semibold">
               Assessment Complete
             </p>
-            <h1 className="text-2xl font-black sm:text-3xl">
-              Your Recommended Tests & Packages
-            </h1>
+            <h2 className="text-2xl font-black sm:text-3xl">
+              Your Recommended Tests &amp; Packages
+            </h2>
           </div>
         </div>
 

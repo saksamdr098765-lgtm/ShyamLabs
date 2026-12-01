@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
 import {
   FaHeartbeat,
   FaTemperatureHigh,
@@ -9,7 +8,6 @@ import {
   FaNotesMedical,
   FaArrowRight
 } from "react-icons/fa";
-import { useRouter } from "next/navigation";
 import { SITE_CONFIG } from "../siteConfig";
 import trackEvent from "../utils/Analytics";
 const categories = [
@@ -60,12 +58,11 @@ const categories = [
 
 
 export default function PopularPackages() {
-  const {whatsapp}=SITE_CONFIG
-   const openWhatsApp = (message) => {
+  const { whatsapp } = SITE_CONFIG
+  const openWhatsApp = (message) => {
     const url = `https://wa.me/${whatsapp}?text=${encodeURIComponent(message)}`;
     window.open(url, "_blank");
   };
-  const router=useRouter()
   const [active, setActive] = useState(categories[0]);
 
   return (
@@ -76,7 +73,7 @@ export default function PopularPackages() {
       <div className="relative max-w-7xl mx-auto px-5">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto">
-          <span className="inline-flex px-4 py-2 rounded-full bg-green-50 border border-green-100 text-[#78BE43] text-sm font-semibold">
+          <span className="inline-flex px-4 py-2 rounded-full bg-green-50 border border-green-100 text-[#15803d] text-sm font-semibold">
             HEALTH PACKAGES
           </span>
 
@@ -136,15 +133,10 @@ export default function PopularPackages() {
           </div>
 
           {/* Right Showcase */}
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={active.title}
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -30 }}
-              transition={{ duration: 0.3 }}
-              className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-[#0A4F8A] to-[#08345c] p-8 md:p-12 text-white"
-            >
+          <div
+            key={active.title}
+            className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-[#0A4F8A] to-[#08345c] p-8 md:p-12 text-white animate-fade-up"
+          >
               <div className="absolute top-0 right-0 text-[180px] font-black opacity-10 leading-none">
                 01
               </div>
@@ -178,8 +170,7 @@ export default function PopularPackages() {
                   <FaArrowRight />
                 </button>
               </div>
-            </motion.div>
-          </AnimatePresence>
+          </div>
         </div>
       </div>
     </section>

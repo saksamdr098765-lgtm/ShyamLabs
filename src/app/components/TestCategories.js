@@ -1,7 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { useRouter } from "next/navigation";
+import Link from "next/link";
 import {
   FaHeartbeat,
   FaBrain,
@@ -43,7 +42,6 @@ const categories = [
 ];
 
 export default function TestCategories() {
-  const router = useRouter();
   const { whatsapp } = SITE_CONFIG;
 
   const openWhatsApp = (message) => {
@@ -73,13 +71,8 @@ export default function TestCategories() {
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6">
         {/* Header */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="text-center max-w-3xl mx-auto"
-        >
-          <span className="inline-flex px-3.5 py-1.5 rounded-full border border-green-200 bg-green-50 text-[#78BE43] text-xs font-bold uppercase tracking-wider">
+        <div className="text-center max-w-3xl mx-auto">
+          <span className="inline-flex px-3.5 py-1.5 rounded-full border border-green-200 bg-green-50 text-[#15803d] text-xs font-bold uppercase tracking-wider">
             E-CLINIC SERVICES
           </span>
 
@@ -93,17 +86,12 @@ export default function TestCategories() {
           <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed font-medium">
             Access expert medical advice &amp; diagnostic consultation through secure video appointments.
           </p>
-        </motion.div>
+        </div>
 
         {/* Main Grid Layout */}
         <div className="mt-10 sm:mt-14 grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           {/* Featured Hero Card */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="lg:col-span-6 rounded-3xl bg-gradient-to-br from-[#0A4F8A] via-[#08345c] to-slate-900 overflow-hidden p-6 sm:p-10 relative text-white flex flex-col justify-between shadow-xl"
-          >
+          <div className="lg:col-span-6 rounded-3xl bg-gradient-to-br from-[#0A4F8A] via-[#08345c] to-slate-900 overflow-hidden p-6 sm:p-10 relative text-white flex flex-col justify-between shadow-xl">
             <div>
               <span className="inline-flex rounded-full bg-emerald-400/20 text-emerald-300 border border-emerald-400/30 px-3 py-1 text-xs font-bold uppercase tracking-wider">
                 ✨ Digital Health Service
@@ -133,40 +121,37 @@ export default function TestCategories() {
             </div>
 
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
-              <button
-                onClick={() => router.push("/contact")}
-                className="flex items-center justify-center gap-2 bg-white text-[#0A4F8A] px-6 py-3.5 rounded-2xl font-bold text-sm shadow-md hover:bg-slate-100 transition cursor-pointer"
+              <Link
+                href="/contact"
+                className="flex min-h-[44px] items-center justify-center gap-2 bg-white text-[#0A4F8A] px-6 py-3.5 rounded-2xl font-bold text-sm shadow-md hover:bg-slate-100 transition"
               >
                 <span>Book Consultation</span>
-                <FaArrowRight size={13} />
-              </button>
+                <FaArrowRight size={13} aria-hidden="true" />
+              </Link>
 
               <button
+                type="button"
                 onClick={() =>
                   openWhatsApp(
                     "Hello, I would like to inquire about booking an online doctor consultation."
                   )
                 }
-                className="flex items-center justify-center gap-2 bg-[#78BE43] text-white px-5 py-3.5 rounded-2xl font-bold text-sm hover:bg-[#68a73a] transition cursor-pointer"
+                className="flex min-h-[44px] items-center justify-center gap-2 bg-[#15803d] text-white px-5 py-3.5 rounded-2xl font-bold text-sm hover:bg-[#166534] transition cursor-pointer"
               >
-                <FaWhatsapp size={16} />
+                <FaWhatsapp size={16} aria-hidden="true" />
                 <span>WhatsApp Inquiry</span>
               </button>
             </div>
-          </motion.div>
+          </div>
 
           {/* Speciality Cards Grid */}
           <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
-            {categories.map((item, idx) => {
+            {categories.map((item) => {
               const Icon = item.icon;
 
               return (
-                <motion.div
+                <div
                   key={item.title}
-                  initial={{ opacity: 0, y: 15 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: idx * 0.05 }}
                   className="group rounded-2xl border border-slate-200/90 bg-white p-5 shadow-2xs transition-all duration-300 hover:border-[#0A4F8A]/30 hover:shadow-md flex flex-col justify-between"
                 >
                   <div>
@@ -194,7 +179,7 @@ export default function TestCategories() {
                     <span>Inquire Specialty</span>
                     <FaArrowRight size={10} className="transition-transform group-hover:translate-x-1" />
                   </button>
-                </motion.div>
+                </div>
               );
             })}
           </div>

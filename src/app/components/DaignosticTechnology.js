@@ -1,6 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
 import {
   FaFlask,
   FaMicroscope,
@@ -51,12 +48,8 @@ export default function DiagnosticTechnology() {
       <div className="relative max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left Content */}
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-          >
-            <span className="inline-flex px-4 py-2 rounded-full border border-green-100 bg-green-50 text-[#78BE43] text-xs sm:text-sm font-semibold">
+          <div>
+            <span className="inline-flex px-4 py-2 rounded-full border border-green-100 bg-green-50 text-[#15803d] text-xs sm:text-sm font-semibold">
               DIAGNOSTIC PROCESS
             </span>
 
@@ -93,14 +86,10 @@ export default function DiagnosticTechnology() {
                 </div>
               ))}
             </div>
-          </motion.div>
+          </div>
 
           {/* Workflow Card */}
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-          >
+          <div>
             <div className="rounded-[32px] border border-slate-100 bg-white shadow-[0_30px_80px_rgba(10,79,138,0.08)] p-5 md:p-8">
               <div className="space-y-4">
                 {workflow.map((step, index) => {
@@ -134,16 +123,11 @@ export default function DiagnosticTechnology() {
                 })}
               </div>
             </div>
-          </motion.div>
+          </div>
         </div>
 
         {/* Bottom Trust Strip */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="mt-16 md:mt-24"
-        >
+        <div className="mt-16 md:mt-24">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
               "Partner Lab Processing",
@@ -161,7 +145,7 @@ export default function DiagnosticTechnology() {
               </div>
             ))}
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

@@ -87,7 +87,7 @@ export default function CTA({ location }) {
                 <TrackingLink
                   href="/packages"
                   tracking={`location-cta-packages-${location.city}`}
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#78BE43] px-5 py-3 text-xs font-bold text-white transition hover:bg-green-600 sm:text-sm"
+                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#15803d] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#166534] sm:text-sm"
                 >
                   View Packages
                   <FiArrowRight />

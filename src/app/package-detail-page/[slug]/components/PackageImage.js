@@ -1,7 +1,4 @@
-"use client";
-
 import Image from "next/image";
-import { motion } from "framer-motion";
 import {
   FiCheckCircle,
   FiClock,
@@ -27,14 +24,9 @@ export default function PackageImage({ pkg }) {
 
         {/* Heading */}
 
-        <motion.div
-          initial={{ opacity: 0, y: 25 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="mx-auto max-w-3xl text-center"
-        >
+        <div className="mx-auto max-w-3xl text-center">
 
-          <span className="inline-flex rounded-full border border-green-200 bg-green-50 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#78BE43]">
+          <span className="inline-flex rounded-full border border-green-200 bg-green-50 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#15803d]">
             Package Overview
           </span>
 
@@ -46,17 +38,11 @@ export default function PackageImage({ pkg }) {
             Everything included in your health package at a glance.
           </p>
 
-        </motion.div>
+        </div>
 
         {/* Card */}
 
-        <motion.div
-          initial={{ opacity: 0, y: 25 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.1 }}
-          className="mt-10 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xl"
-        >
+        <div className="mt-10 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xl">
 
           {/* Image */}
 
@@ -68,7 +54,8 @@ export default function PackageImage({ pkg }) {
                 src={pkg.posterImage || pkg.image}
                 alt={pkg.name}
                 fill
-                priority
+                loading="lazy"
+                sizes="(max-width: 1024px) 100vw, 896px"
                 className="object-contain"
               />
 
@@ -110,7 +97,7 @@ export default function PackageImage({ pkg }) {
 
           </div>
 
-        </motion.div>
+        </div>
 
       </div>
 

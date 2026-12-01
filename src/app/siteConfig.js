@@ -77,6 +77,7 @@ export const SITE_CONFIG = {
     equipmentClaim: null,
     qualityControlClaim: null,
     hoursConfirmed: false,
+    legalPagesConfirmed: false,
   },
 
   // Safe factual fallback copy

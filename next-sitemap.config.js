@@ -30,6 +30,15 @@ function getNonIndexableProgrammaticLocationPaths() {
   return slugs.map((slug) => `/locations/${slug}`);
 }
 
+function getUnconfirmedLegalPaths() {
+  const cfgPath = path.join(__dirname, "src", "app", "siteConfig.js");
+  const content = fs.readFileSync(cfgPath, "utf8");
+  if (/legalPagesConfirmed:\s*true/.test(content)) {
+    return [];
+  }
+  return ["/terms", "/refund-cancellation"];
+}
+
 module.exports = {
   siteUrl: "https://www.shyambudgetfriendlylabs.com",
   generateRobotsTxt: true,
@@ -42,6 +51,7 @@ module.exports = {
     ...getNonIndexableTestPaths(),
     ...getNonIndexablePricePaths(),
     ...getNonIndexableProgrammaticLocationPaths(),
+    ...getUnconfirmedLegalPaths(),
   ],
   robotsTxtOptions: {
     policies: [

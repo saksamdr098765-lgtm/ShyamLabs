@@ -93,7 +93,7 @@ export default function WhyChooseUs({ location }) {
                 <TrackingLink
                   href="/contact"
                   tracking={`location-why-choose-book-${location.city}`}
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#78BE43] px-5 py-3 text-xs font-bold text-white transition hover:bg-green-600 sm:text-sm"
+                  className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-[#15803d] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#166534] sm:text-sm"
                 >
                   Schedule Appointment
                   <FiArrowRight />

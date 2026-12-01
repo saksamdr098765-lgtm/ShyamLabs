@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { motion } from "framer-motion";
 import { FiArrowRight, FiHome, FiStar } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { SITE_CONFIG } from "../siteConfig";
@@ -42,13 +41,8 @@ export default function PackageCard({ pkg, featured = false }) {
   const totalTestsCount = pkg.testsCount || includedTestsList.length || 0;
 
   return (
-    <motion.article
-      initial={{ opacity: 0, y: 12 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      whileHover={{ y: -4 }}
-      viewport={{ once: true }}
-      transition={{ duration: 0.25 }}
-      className="group relative flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-slate-200/90 bg-white p-3.5 shadow-sm transition-all duration-300 hover:border-[#0A4F8A]/40 hover:shadow-xl"
+    <article
+      className="group relative flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-slate-200/90 bg-white p-3.5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#0A4F8A]/40 hover:shadow-xl"
     >
       {/* Top Brand Accent Line */}
       <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#0A4F8A] via-[#08345c] to-[#78BE43] opacity-0 group-hover:opacity-100 transition-opacity" />
@@ -61,12 +55,12 @@ export default function PackageCard({ pkg, featured = false }) {
               src={pkg.image}
               alt={pkg.name}
               fill
-              priority={featured}
+              loading="lazy"
               className="object-cover transition duration-500 group-hover:scale-105"
               sizes="96px"
             />
             {discount > 0 && (
-              <span className="absolute left-1 top-1 rounded-md bg-[#78BE43] px-1.5 py-0.5 text-[9px] font-black text-white shadow-2xs">
+              <span className="absolute left-1 top-1 rounded-md bg-[#15803d] px-1.5 py-0.5 text-[9px] font-black text-white shadow-2xs">
                 {discount}% OFF
               </span>
             )}
@@ -152,20 +146,22 @@ export default function PackageCard({ pkg, featured = false }) {
       <div className="mt-3 grid grid-cols-[1fr_auto] gap-2 pt-1 border-t border-slate-100">
         <Link
           href={`/package-detail-page/${pkg.slug}`}
-          className="group/btn flex items-center justify-center gap-1.5 rounded-xl bg-[#0A4F8A] px-3 py-2 text-xs font-bold text-white transition-all duration-200 hover:bg-[#08345c]"
+          className="group/btn flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-[#0A4F8A] px-3 py-2 text-xs font-bold text-white transition-all duration-200 hover:bg-[#08345c]"
         >
           <span>View Details</span>
-          <FiArrowRight size={12} className="transition-transform group-hover/btn:translate-x-1" />
+          <FiArrowRight size={12} className="transition-transform group-hover/btn:translate-x-1" aria-hidden="true" />
         </Link>
 
         <button
+          type="button"
           onClick={openWhatsApp}
+          aria-label={`Quick book ${pkg.name} via WhatsApp`}
           title="Quick Book via WhatsApp"
-          className="flex h-8 w-9 items-center justify-center rounded-xl bg-[#78BE43] text-white transition-all duration-200 hover:bg-[#68a73a] cursor-pointer"
+          className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#15803d] text-white transition-all duration-200 hover:bg-[#166534] cursor-pointer"
         >
-          <FaWhatsapp size={15} />
+          <FaWhatsapp size={16} aria-hidden="true" />
         </button>
       </div>
-    </motion.article>
+    </article>
   );
 }

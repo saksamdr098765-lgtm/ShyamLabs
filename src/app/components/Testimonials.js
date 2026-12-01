@@ -1,6 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
 import {
   FaQuoteRight,
   FaStar,
@@ -54,12 +51,7 @@ export default function Testimonials() {
 
         <div className="relative max-w-7xl mx-auto px-5">
           {/* Main Commitment Banner */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="rounded-[36px] border border-slate-100 bg-white shadow-xl p-8 md:p-14"
-          >
+          <div className="rounded-[36px] border border-slate-100 bg-white shadow-xl p-8 md:p-14">
             <div className="flex flex-col lg:flex-row items-center justify-between gap-10">
               <div>
                 <span className="inline-flex px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-[#0A4F8A] text-xs font-bold uppercase tracking-wider">
@@ -106,16 +98,11 @@ export default function Testimonials() {
                 )}
               </div>
             </div>
-          </motion.div>
+          </div>
 
           {/* Pillars of Patient Trust */}
           <div className="grid md:grid-cols-3 gap-6 mt-10">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="rounded-3xl border border-slate-100 bg-white shadow-sm p-7"
-            >
+            <div className="rounded-3xl border border-slate-100 bg-white shadow-sm p-7">
               <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-50 text-[#0A4F8A]">
                 <FaShieldAlt size={22} />
               </div>
@@ -125,16 +112,10 @@ export default function Testimonials() {
               <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
                 Hygienic sample collection arranged at your doorstep in Panchkula at your preferred time slot.
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.1 }}
-              className="rounded-3xl border border-slate-100 bg-white shadow-sm p-7"
-            >
-              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 text-[#78BE43]">
+            <div className="rounded-3xl border border-slate-100 bg-white shadow-sm p-7">
+              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 text-[#15803d]">
                 <FaClock size={22} />
               </div>
               <h3 className="mt-4 text-lg font-bold text-slate-900">
@@ -143,15 +124,9 @@ export default function Testimonials() {
               <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
                 Standard reporting typically within 24 hours depending on the test, delivered directly via WhatsApp and Email.
               </p>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.2 }}
-              className="rounded-3xl border border-slate-100 bg-white shadow-sm p-7"
-            >
+            <div className="rounded-3xl border border-slate-100 bg-white shadow-sm p-7">
               <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-sky-50 text-[#0A4F8A]">
                 <FaHeartbeat size={22} />
               </div>
@@ -161,7 +136,7 @@ export default function Testimonials() {
               <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
                 Affordable diagnostic rates for individual blood tests and health checkup packages.
               </p>
-            </motion.div>
+            </div>
           </div>
 
           {/* Bottom Trust Strip */}
@@ -204,12 +179,7 @@ export default function Testimonials() {
 
       <div className="relative max-w-7xl mx-auto px-5">
         {/* Trust Banner */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="rounded-[36px] border border-slate-100 bg-white shadow-xl p-8 md:p-14"
-        >
+        <div className="rounded-[36px] border border-slate-100 bg-white shadow-xl p-8 md:p-14">
           <div className="flex flex-col lg:flex-row items-center justify-between gap-10">
             <div>
               <div className="flex items-center gap-2 text-[#78BE43]">
@@ -230,17 +200,12 @@ export default function Testimonials() {
               </p>
             </div>
           </div>
-        </motion.div>
+        </div>
 
         {/* Reviews */}
         <div className="grid lg:grid-cols-3 gap-6 mt-12">
           {/* Featured */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="lg:col-span-2 rounded-[36px] bg-gradient-to-br from-[#0A4F8A] to-[#08345c] p-10 text-white relative overflow-hidden"
-          >
+          <div className="lg:col-span-2 rounded-[36px] bg-gradient-to-br from-[#0A4F8A] to-[#08345c] p-10 text-white relative overflow-hidden">
             <FaQuoteRight className="text-6xl text-white/10" />
 
             <p className="mt-8 text-2xl leading-relaxed max-w-3xl">
@@ -252,16 +217,13 @@ export default function Testimonials() {
                 {testimonials[0].name}
               </h4>
             </div>
-          </motion.div>
+          </div>
 
           {/* Side Reviews */}
           <div className="space-y-6">
             {testimonials.slice(1).map((item) => (
-              <motion.div
+              <div
                 key={item.name}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
                 className="rounded-[30px] border border-slate-100 bg-white shadow-md p-7"
               >
                 <FaQuoteRight className="text-[#0A4F8A]" />
@@ -275,7 +237,7 @@ export default function Testimonials() {
                     {item.name}
                   </p>
                 </div>
-              </motion.div>
+              </div>
             ))}
           </div>
         </div>

@@ -69,52 +69,61 @@ Sent from Shyam Labs Website`;
   onSubmit={handleSubmit}
   className="mt-8 space-y-5"
 >
+  <label htmlFor="contact-name" className="sr-only">Full Name</label>
   <input
+    id="contact-name"
     type="text"
     name="name"
     value={formData.name}
     onChange={handleChange}
     placeholder="Full Name"
     required
-    className="w-full h-14 px-5 rounded-2xl border border-slate-200 outline-none focus:border-[#0A4F8A]"
+    className="w-full h-14 px-5 rounded-2xl border border-slate-200 text-slate-900 placeholder:text-slate-500 outline-none focus:border-[#0A4F8A]"
   />
 
+  <label htmlFor="contact-phone" className="sr-only">Phone Number</label>
   <input
+    id="contact-phone"
     type="tel"
     name="phone"
     value={formData.phone}
     onChange={handleChange}
     placeholder="Phone Number"
     required
-    className="w-full h-14 px-5 rounded-2xl border border-slate-200 outline-none focus:border-[#0A4F8A]"
+    className="w-full h-14 px-5 rounded-2xl border border-slate-200 text-slate-900 placeholder:text-slate-500 outline-none focus:border-[#0A4F8A]"
   />
 
+  <label htmlFor="contact-email" className="sr-only">Email Address</label>
   <input
+    id="contact-email"
     type="email"
     name="email"
     value={formData.email}
     onChange={handleChange}
     placeholder="Email Address"
-    className="w-full h-14 px-5 rounded-2xl border border-slate-200 outline-none focus:border-[#0A4F8A]"
+    className="w-full h-14 px-5 rounded-2xl border border-slate-200 text-slate-900 placeholder:text-slate-500 outline-none focus:border-[#0A4F8A]"
   />
+
+  <label htmlFor="contact-package" className="sr-only">Test or Package Name</label>
   <input
+    id="contact-package"
     type="text"
-   name="package"
+    name="package"
     value={formData.package}
     onChange={handleChange}
     placeholder="Enter test name"
-    className="w-full h-14 px-5 rounded-2xl border border-slate-200 outline-none focus:border-[#0A4F8A]"
+    className="w-full h-14 px-5 rounded-2xl border border-slate-200 text-slate-900 placeholder:text-slate-500 outline-none focus:border-[#0A4F8A]"
   />
 
-
-
+  <label htmlFor="contact-message" className="sr-only">Message or Requirements</label>
   <textarea
+    id="contact-message"
     rows={5}
     name="message"
     value={formData.message}
     onChange={handleChange}
     placeholder="Tell us about your requirements..."
-    className="w-full p-5 rounded-2xl border border-slate-200 placeholder:text-black outline-none resize-none focus:border-[#0A4F8A]"
+    className="w-full p-5 rounded-2xl border border-slate-200 text-slate-900 placeholder:text-slate-500 outline-none resize-none focus:border-[#0A4F8A]"
   />
 
   <button

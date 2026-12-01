@@ -12,10 +12,11 @@ export default function MobileMenu({ links }) {
       <button
         type="button"
         aria-label={open ? "Close menu" : "Open menu"}
+        aria-expanded={open}
         onClick={() => setOpen((prev) => !prev)}
-        className="text-slate-700 text-xl"
+        className="flex h-11 w-11 items-center justify-center rounded-xl text-slate-700 text-xl hover:bg-slate-100 transition cursor-pointer"
       >
-        {open ? <FaTimes /> : <FaBars />}
+        {open ? <FaTimes aria-hidden="true" /> : <FaBars aria-hidden="true" />}
       </button>
 
       <div

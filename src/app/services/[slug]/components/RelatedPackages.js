@@ -52,7 +52,7 @@ export default function RelatedPackages({ service }) {
               <TrackingLink
                 href="/packages"
                 tracking={`service-related-packages-explore-all-${service.slug}`}
-                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#78BE43] px-5 py-3 text-xs font-semibold text-white transition hover:bg-green-600 sm:w-auto sm:px-6 sm:py-3.5 sm:text-sm"
+                className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl bg-[#15803d] px-5 py-3 text-xs font-semibold text-white transition hover:bg-[#166534] sm:w-auto sm:px-6 sm:py-3.5 sm:text-sm"
               >
                 Explore All Packages
                 <FiArrowRight />

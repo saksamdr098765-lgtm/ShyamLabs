@@ -57,9 +57,10 @@ export default function Blogs() {
           {/* Image */}
           <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-50 flex items-center justify-center p-2">
             <Image
-              src={blog.coverImage || blog.image || "/logo.png"}
+              src={blog.coverImage || blog.image || "/logo.webp"}
               alt={blog.title}
               fill
+              loading="lazy"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               className="object-contain p-1 transition-transform duration-500 group-hover:scale-105"
             />

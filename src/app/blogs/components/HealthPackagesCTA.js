@@ -76,7 +76,7 @@ export default function HealthPackagesCTA() {
               <TrackingLink
                 href="/packages"
                 tracking="blog-cta-packages"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-[#78BE43] px-6 py-3.5 font-semibold text-white transition hover:scale-[1.02] hover:bg-green-600 sm:w-auto"
+                className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-2xl bg-[#15803d] px-6 py-3.5 font-semibold text-white transition hover:scale-[1.02] hover:bg-[#166534] sm:w-auto"
               >
                 Explore Packages
                 <FiArrowRight />

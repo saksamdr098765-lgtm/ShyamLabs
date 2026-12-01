@@ -88,7 +88,7 @@ export default function BlogSidebar({
         <TrackingLink
           href="/packages"
           tracking="sidebar-cta-packages"
-          className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#78BE43] px-5 py-3 font-semibold text-white transition-all hover:scale-[1.02] hover:bg-green-600 sm:w-auto"
+          className="mt-6 inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl bg-[#15803d] px-5 py-3 font-semibold text-white transition-all hover:scale-[1.02] hover:bg-[#166534] sm:w-auto"
         >
           View Packages
           <FiArrowRight />

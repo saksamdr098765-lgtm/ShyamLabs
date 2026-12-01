@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import { motion } from "framer-motion";
 import {
   FaSearch,
   FaArrowRight,
@@ -98,11 +97,7 @@ function TestCardNoImage({ test, openWhatsApp }) {
   const fastingLabel = typeof test.fasting === "string" ? test.fasting : isFastingRequired ? "10-12 Hrs Fasting" : "Fasting Not Required";
 
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 12 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true }}
-      transition={{ duration: 0.25 }}
+    <div
       className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-slate-200/90 bg-white p-4 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#0A4F8A]/30 hover:shadow-xl"
     >
       {/* Top Gradient Accent Line */}
@@ -172,13 +167,14 @@ function TestCardNoImage({ test, openWhatsApp }) {
         {isPublished ? (
           <Link
             href={`/tests/${test.slug}`}
-            className="w-full cursor-pointer flex items-center justify-center gap-1.5 py-2 rounded-xl bg-[#0A4F8A] text-white hover:bg-[#08345c] transition font-bold text-xs shadow-2xs"
+            className="w-full min-h-[44px] cursor-pointer flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-[#0A4F8A] text-white hover:bg-[#08345c] transition font-bold text-xs shadow-2xs"
           >
             <span>View Test Details</span>
-            <FaArrowRight size={11} />
+            <FaArrowRight size={11} aria-hidden="true" />
           </Link>
         ) : (
           <button
+            type="button"
             onClick={() => {
               trackEvent(`whatsApp_click`, {
                 page_location: typeof window !== "undefined" ? window.location.href : "",
@@ -187,14 +183,14 @@ function TestCardNoImage({ test, openWhatsApp }) {
                 `Hello, I want to book the *${test.name}* test (${formattedPrice || "Price on request"}). Please provide details and availability.`
               );
             }}
-            className="w-full cursor-pointer flex items-center justify-center gap-1.5 py-2 rounded-xl bg-[#78BE43] text-white hover:bg-[#68a73a] transition font-bold text-xs shadow-2xs"
+            className="w-full min-h-[44px] cursor-pointer flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-[#15803d] text-white hover:bg-[#166534] transition font-bold text-xs shadow-2xs"
           >
             <span>Book Test via WhatsApp</span>
-            <FaArrowRight size={11} />
+            <FaArrowRight size={11} aria-hidden="true" />
           </button>
         )}
       </div>
-    </motion.div>
+    </div>
   );
 }
 
@@ -518,7 +514,7 @@ export default function PackagesClient() {
                       "Hello, I would like to book a Home Sample Collection. Please share the available slots."
                     )
                   }
-                  className="flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-[#78BE43] text-white font-bold text-sm hover:bg-[#68a73a] transition cursor-pointer shadow-md"
+                  className="flex min-h-[44px] items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-[#15803d] text-white font-bold text-sm hover:bg-[#166534] transition cursor-pointer shadow-md"
                 >
                   <FaWhatsapp size={18} />
                   <span>Book Home Collection</span>

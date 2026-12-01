@@ -1,15 +1,13 @@
 "use client";
 
 import Image from "next/image";
-import { motion } from "framer-motion";
+import Link from "next/link";
 import { FaArrowRight, FaWhatsapp, FaPhoneAlt, FaSearch } from "react-icons/fa";
 import { FiShield, FiClock, FiHome, FiCheckCircle } from "react-icons/fi";
-import { useRouter } from "next/navigation";
 import { SITE_CONFIG } from "../siteConfig";
 import trackEvent from "../utils/Analytics";
 
 export default function Hero() {
-  const router = useRouter();
   const { whatsapp, phone } = SITE_CONFIG;
 
   const openWhatsApp = (message) => {
@@ -48,16 +46,11 @@ export default function Hero() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Hero Content */}
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4 }}
-            className="lg:col-span-7 text-left"
-          >
+          <div className="lg:col-span-7 text-left animate-fade-up">
             {/* Quality Standard Pill */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-emerald-300/80 bg-emerald-50/90 text-emerald-800 text-xs font-bold shadow-2xs">
-              <span className="flex h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
-              <FiShield size={14} className="text-[#78BE43]" />
+              <span className="flex h-2 w-2 rounded-full bg-emerald-600 animate-pulse" aria-hidden="true" />
+              <FiShield size={14} className="text-[#15803d]" aria-hidden="true" />
               <span>
                 {SITE_CONFIG.trustFlags?.nablStatus
                   ? "NABL Quality Assured • Budget Friendly Pathology"
@@ -87,47 +80,48 @@ export default function Hero() {
 
             {/* Quick Search Chips */}
             <div className="mt-4 sm:mt-5 flex flex-wrap items-center gap-2">
-              <span className="text-xs font-bold text-slate-500 flex items-center gap-1">
-                <FaSearch size={11} /> Popular:
+              <span className="text-xs font-bold text-slate-600 flex items-center gap-1">
+                <FaSearch size={11} aria-hidden="true" /> Popular:
               </span>
               {quickSearchTags.map((tag, idx) => (
-                <button
+                <Link
                   key={idx}
-                  onClick={() => router.push(tag.path)}
-                  className="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-semibold text-slate-700 hover:border-[#0A4F8A] hover:text-[#0A4F8A] hover:bg-blue-50/50 transition cursor-pointer"
+                  href={tag.path}
+                  className="inline-flex min-h-[36px] items-center px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-semibold text-slate-700 hover:border-[#0A4F8A] hover:text-[#0A4F8A] hover:bg-blue-50/50 transition"
                 >
                   {tag.label}
-                </button>
+                </Link>
               ))}
             </div>
 
             {/* Mobile-first Call-To-Actions */}
             <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
               <button
+                type="button"
                 onClick={() =>
                   openWhatsApp(
                     "Hello Shyam Labs, I want to book a Health Checkup / Blood Test with Free Home Collection."
                   )
                 }
-                className="flex items-center justify-center gap-2.5 rounded-2xl bg-gradient-to-r from-[#0A4F8A] to-[#083d6c] px-7 py-4 text-sm sm:text-base font-bold text-white shadow-xl shadow-[#0A4F8A]/25 hover:shadow-2xl hover:scale-[1.01] active:scale-[0.99] transition cursor-pointer"
+                className="flex min-h-[48px] items-center justify-center gap-2.5 rounded-2xl bg-gradient-to-r from-[#0A4F8A] to-[#083d6c] px-7 py-4 text-sm sm:text-base font-bold text-white shadow-xl shadow-[#0A4F8A]/25 hover:shadow-2xl hover:scale-[1.01] active:scale-[0.99] transition cursor-pointer"
               >
-                <FaWhatsapp size={20} className="text-emerald-400" />
+                <FaWhatsapp size={20} className="text-emerald-300" aria-hidden="true" />
                 <span>Book Free Home Collection</span>
               </button>
 
-              <button
-                onClick={() => router.push("/packages")}
-                className="flex items-center justify-center gap-2 rounded-2xl border-2 border-slate-200 bg-white px-6 py-4 text-sm sm:text-base font-bold text-slate-700 hover:border-[#0A4F8A] hover:text-[#0A4F8A] hover:bg-blue-50/30 transition cursor-pointer"
+              <Link
+                href="/packages"
+                className="flex min-h-[48px] items-center justify-center gap-2 rounded-2xl border-2 border-slate-200 bg-white px-6 py-4 text-sm sm:text-base font-bold text-slate-700 hover:border-[#0A4F8A] hover:text-[#0A4F8A] hover:bg-blue-50/30 transition"
               >
                 <span>View All Packages</span>
-                <FaArrowRight size={14} />
-              </button>
+                <FaArrowRight size={14} aria-hidden="true" />
+              </Link>
 
               <a
                 href={`tel:${phone}`}
-                className="flex items-center justify-center gap-2 sm:hidden rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-xs font-bold text-slate-700 hover:bg-slate-100 transition"
+                className="flex min-h-[44px] items-center justify-center gap-2 sm:hidden rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-xs font-bold text-slate-700 hover:bg-slate-100 transition"
               >
-                <FaPhoneAlt size={12} className="text-[#0A4F8A]" />
+                <FaPhoneAlt size={12} className="text-[#0A4F8A]" aria-hidden="true" />
                 <span>Call Lab Support</span>
               </a>
             </div>
@@ -166,15 +160,10 @@ export default function Hero() {
                 </div>
               </div>
             </div>
-          </motion.div>
+          </div>
 
           {/* Right Column: Clean, Perfectly Aligned Logo Card */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.96 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.5, delay: 0.1 }}
-            className="lg:col-span-5 flex justify-center items-center mt-4 lg:mt-0"
-          >
+          <div className="lg:col-span-5 flex justify-center items-center mt-4 lg:mt-0 animate-fade-up">
             <div className="relative w-full max-w-[340px] sm:max-w-[380px] rounded-3xl border border-slate-200/80 bg-white p-6 sm:p-8 shadow-xl text-center">
               {/* Soft Radial Ambient Backdrop Glow */}
               <div className="absolute inset-0 rounded-3xl bg-radial from-blue-100/40 via-emerald-50/20 to-transparent pointer-events-none" />
@@ -183,7 +172,7 @@ export default function Hero() {
               <div className="relative z-10 flex flex-col items-center justify-center">
                 <div className="relative h-44 sm:h-52 w-full max-w-[260px] sm:max-w-[280px]">
                   <Image
-                    src="/logo.png"
+                    src="/logo.webp"
                     alt="Shyam Budget Friendly Labs"
                     fill
                     sizes="(max-width: 640px) 260px, 280px"
@@ -196,13 +185,13 @@ export default function Hero() {
                   <span className="inline-block rounded-full bg-blue-50 border border-blue-100 px-3.5 py-1 text-xs font-bold text-[#0A4F8A]">
                     Shyam Budget Friendly Labs
                   </span>
-                  <p className="text-xs text-slate-500 font-medium">
-                    Sector 21, Panchkula • Serving Chandigarh & Tricity
+                  <p className="text-xs text-slate-600 font-medium">
+                    Sector 21, Panchkula • Serving Chandigarh &amp; Tricity
                   </p>
                 </div>
               </div>
             </div>
-          </motion.div>
+          </div>
 
         </div>
       </div>

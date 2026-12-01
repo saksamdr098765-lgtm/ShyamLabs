@@ -67,7 +67,7 @@ export default function Hero({ location }) {
               <TrackingLink
                 href="/packages"
                 tracking={`location-hero-packages-${location.city}`}
-                className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#78BE43] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-green-600 sm:px-6 sm:py-3 sm:text-sm"
+                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#15803d] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#166534] sm:px-6 sm:py-3 sm:text-sm"
               >
                 View Packages
                 <FiArrowRight />

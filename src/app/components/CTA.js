@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import Link from "next/link";
 import {
   FaArrowRight,
   FaPhoneAlt,
@@ -8,11 +8,9 @@ import {
 } from "react-icons/fa";
 import { FiCheckCircle } from "react-icons/fi";
 import { SITE_CONFIG } from "../siteConfig";
-import { useRouter } from "next/navigation";
 import trackEvent from "../utils/Analytics";
 
 export default function CTA() {
-  const router = useRouter();
   const { phone, whatsapp } = SITE_CONFIG;
 
   const openWhatsApp = () => {
@@ -40,15 +38,10 @@ export default function CTA() {
       />
 
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6">
-        <motion.div
-          initial={{ opacity: 0, y: 25 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="rounded-3xl sm:rounded-[36px] overflow-hidden border border-slate-200/90 bg-gradient-to-br from-white via-blue-50/30 to-slate-50 p-6 sm:p-12 text-center shadow-xl"
-        >
+        <div className="rounded-3xl sm:rounded-[36px] overflow-hidden border border-slate-200/90 bg-gradient-to-br from-white via-blue-50/30 to-slate-50 p-6 sm:p-12 text-center shadow-xl">
           {/* Badge */}
-          <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-green-50 border border-green-200 text-[#78BE43] text-xs font-bold uppercase tracking-wider">
-            <FiCheckCircle size={13} /> BOOK YOUR TEST TODAY
+          <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-green-50 border border-green-200 text-[#15803d] text-xs font-bold uppercase tracking-wider">
+            <FiCheckCircle size={13} aria-hidden="true" /> BOOK YOUR TEST TODAY
           </span>
 
           {/* Heading */}
@@ -66,28 +59,29 @@ export default function CTA() {
 
           {/* Mobile First Buttons */}
           <div className="flex flex-col sm:flex-row justify-center gap-3 mt-8">
-            <button
-              onClick={() => router.push("/packages")}
-              className="flex items-center justify-center gap-2 rounded-2xl bg-[#0A4F8A] px-7 py-4 text-sm font-bold text-white shadow-md hover:bg-[#08345c] transition cursor-pointer"
+            <Link
+              href="/packages"
+              className="flex min-h-[48px] items-center justify-center gap-2 rounded-2xl bg-[#0A4F8A] px-7 py-4 text-sm font-bold text-white shadow-md hover:bg-[#08345c] transition"
             >
               <span>Explore All Packages</span>
-              <FaArrowRight size={13} />
-            </button>
+              <FaArrowRight size={13} aria-hidden="true" />
+            </Link>
 
             <button
+              type="button"
               onClick={openWhatsApp}
-              className="flex items-center justify-center gap-2 rounded-2xl bg-[#78BE43] px-6 py-4 text-sm font-bold text-white shadow-md hover:bg-[#68a73a] transition cursor-pointer"
+              className="flex min-h-[48px] items-center justify-center gap-2 rounded-2xl bg-[#15803d] px-6 py-4 text-sm font-bold text-white shadow-md hover:bg-[#166534] transition cursor-pointer"
             >
-              <FaWhatsapp size={18} />
+              <FaWhatsapp size={18} aria-hidden="true" />
               <span>WhatsApp Booking</span>
             </button>
 
             <a
               href={`tel:${phone}`}
               onClick={() => trackEvent?.("phone_click")}
-              className="flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-6 py-4 text-sm font-bold text-slate-700 hover:border-[#0A4F8A] hover:text-[#0A4F8A] transition cursor-pointer"
+              className="flex min-h-[48px] items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-6 py-4 text-sm font-bold text-slate-700 hover:border-[#0A4F8A] hover:text-[#0A4F8A] transition"
             >
-              <FaPhoneAlt size={13} className="text-[#0A4F8A]" />
+              <FaPhoneAlt size={13} className="text-[#0A4F8A]" aria-hidden="true" />
               <span>Call Lab Now</span>
             </a>
           </div>
@@ -113,7 +107,7 @@ export default function CTA() {
               </span>
             </div>
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

@@ -59,7 +59,7 @@ export default function ServiceCTA() {
                 <TrackingLink
                   href="/packages"
                   tracking="service-cta-explore-packages"
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#78BE43] px-5 py-3 text-xs font-semibold text-white transition hover:bg-green-600 sm:w-auto sm:text-sm"
+                  className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl bg-[#15803d] px-5 py-3 text-xs font-semibold text-white transition hover:bg-[#166534] sm:w-auto sm:text-sm"
                 >
                   Explore Health Packages
                   <FiArrowRight />
