@@ -2,6 +2,7 @@ import TrackingLink from "@/app/components/TrackingLink";
 import TrackedPhoneLink from "@/app/components/TrackedPhoneLink";
 import TrackedWhatsappLink from "@/app/components/TrackedWhatsappLink";
 import SITE_CONFIG from "@/app/siteConfig";
+import { tests } from "@/app/data/tests";
 import {
   FiArrowRight,
   FiPhone,
@@ -13,8 +14,8 @@ import {
 import { FaWhatsapp } from "react-icons/fa";
 
 const benefits = [
-  "Comprehensive Blood Tests",
-  "Health Packages",
+  "Published Blood Test List",
+  "Preventive Health Packages",
   "Home Sample Collection",
   "Digital Reports",
 ];
@@ -22,22 +23,26 @@ const benefits = [
 const whyUsItems = [
   {
     icon: FiShield,
-    title: "Reliable Diagnostics",
-    text: "Partner laboratory testing with standardized handling.",
+    title: "Partner Lab Processing",
+    text: "Tests are processed at a partner laboratory.",
   },
   {
     icon: FiClock,
-    title: "Fast Report Delivery",
-    text: "Quick turnaround time with secure digital reporting.",
+    title: "Digital Report Delivery",
+    text: SITE_CONFIG.trustFlags.reportTimeText,
   },
   {
     icon: FiCheckCircle,
-    title: "Affordable Healthcare",
-    text: "Quality pathology services at transparent pricing.",
+    title: "Collection Centre",
+    text: "Booth No. 199, Sector 21, Panchkula (Daily 8 AM – 5 PM).",
   },
 ];
 
 export default function CTA({ location }) {
+  const isConfirmedCity = (SITE_CONFIG.confirmedServiceAreas || ["Panchkula"])
+    .map((c) => c.toLowerCase())
+    .includes((location.city || "").toLowerCase());
+
   return (
     <section className="bg-white py-8 sm:py-12 lg:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -50,7 +55,7 @@ export default function CTA({ location }) {
             {/* Left */}
             <div>
               <span className="inline-flex items-center rounded-full bg-white/15 px-3 py-1 text-xs font-semibold backdrop-blur">
-                Trusted Diagnostic Laboratory
+                Collection Centre &amp; Partner Lab Processing
               </span>
 
               <h2 className="mt-3 text-2xl font-black leading-tight text-white sm:text-3xl lg:text-4xl">
@@ -59,7 +64,9 @@ export default function CTA({ location }) {
               </h2>
 
               <p className="mt-3 text-xs leading-5 text-blue-100 sm:text-base sm:leading-7">
-                Whether you need routine blood tests, health packages, or home sample collection, we deliver reliable diagnostics with patient-first care.
+                {isConfirmedCity
+                  ? "Visit Booth No. 199, Sector 21, Panchkula or schedule home sample collection across Panchkula."
+                  : `Home sample collection in ${location.city} is available on request. Call or WhatsApp to confirm availability.`}
               </p>
 
               {/* Benefits */}
@@ -143,16 +150,16 @@ export default function CTA({ location }) {
               <div className="mt-4 grid grid-cols-2 gap-2 border-t border-white/15 pt-3 text-center">
                 <div>
                   <span className="block text-xl font-black sm:text-2xl">
-                    100+
+                    {tests.length}
                   </span>
-                  <p className="text-[10px] text-blue-100">Lab Tests</p>
+                  <p className="text-[10px] text-blue-100">Tests Listed</p>
                 </div>
 
                 <div>
                   <span className="block text-xl font-black sm:text-2xl">
-                    100%
+                    Digital
                   </span>
-                  <p className="text-[10px] text-blue-100">Patient Care</p>
+                  <p className="text-[10px] text-blue-100">WhatsApp Reports</p>
                 </div>
               </div>
             </div>

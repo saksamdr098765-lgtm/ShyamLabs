@@ -60,7 +60,7 @@ export default function ServiceAreasWeServe({ service }) {
                         <FiMapPin className="text-xs" />
                       </span>
                       <span className="rounded-full bg-blue-200 px-1.5 py-0.5 text-[10px] font-bold text-[#0A4F8A]">
-                        Main Hub
+                        Collection Centre
                       </span>
                     </div>
 

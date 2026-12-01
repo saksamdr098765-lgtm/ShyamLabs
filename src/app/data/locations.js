@@ -2,48 +2,116 @@ import SITE_CONFIG from "../siteConfig";
 import { getTestPrice } from "./tests";
 
 export const locations = [
-
-  {
-  id: 1,
-  slug: "chandigarh",
-  city: "Chandigarh",
-  state: "Chandigarh",
-
-  title: "Blood Test in Chandigarh",
-
-  shortDescription:
-    "Home sample collection in Chandigarh available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
-
-
-  hours: SITE_CONFIG.hours,
-
-  areas: [
-    "Sector 17",
-    "Sector 22",
-    "Sector 34",
-    "Sector 35",
-    "Sector 43",
-    "Manimajra",
-    "Industrial Area",
-    "IT Park Chandigarh"
-  ],
-
-  services: [
-    "cbc-test",
-    "thyroid-test-panchkula",
-    "vitamin-d-test-panchkula",
-    "hba1c-test",
-   
-  ],
-
-  seo: {
-    title:
-      "Blood Test in Chandigarh | Home Sample Collection & Health Checkups",
-
-    description:
-      "Looking for a blood test in Chandigarh? Shyam Budget Friendly Labs offers affordable pathology services, home sample collection, CBC tests, thyroid tests, diabetes screening, vitamin tests, and full body health checkups with accurate reports.",
-
-    keywords: [
+{
+    "id": 1,
+    "slug": "chandigarh",
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "title": "Blood Test in Chandigarh",
+    "shortDescription": "Home sample collection in Chandigarh available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
+    "hours": SITE_CONFIG.hours,
+    "areas": [
+      "Sector 17",
+      "Sector 22",
+      "Sector 34",
+      "Sector 35",
+      "Sector 43",
+      "Manimajra",
+      "IT Park Chandigarh",
+      "Sector 15"
+    ],
+    "services": [
+      "home-sample-collection"
+    ],
+    "seo": {
+      "title": "Blood Test in Chandigarh | On-Request Home Collection",
+      "description": "Inquiring about blood tests from Chandigarh? Pickup in Chandigarh is arranged on request—call +91 9914899300 to verify slot availability.",
+      "keywords": [
+        "Blood Test in Chandigarh",
+        "CBC Test in Chandigarh",
+        "Thyroid Test Chandigarh",
+        "Vitamin D Test Chandigarh",
+        "Home Sample Collection Chandigarh"
+      ]
+    },
+    "overview": {
+      "heading": "Serving Chandigarh Sectors via Border Access & On-Request Visits",
+      "paragraphs": [
+        "Patients living across Chandigarh—from Manimajra, Kishangarh, and Rajiv Gandhi IT Park to Sectors 15, 17, 22, 34, 35, and 43—often ask whether fasting panels can be drawn without standing in hospital outpatient lines near PGIMER or GMCH-32.",
+        "Shyam Budget Friendly Labs does not operate a storefront clinic inside Chandigarh UT. Our collection booth sits just across Madhya Marg at Booth No. 199, Sector 21, Panchkula, which motorists reach in roughly 10 to 20 minutes from Housing Board Chowk.",
+        "Home visits inside Chandigarh sectors are handled strictly by prior request rather than guaranteed daily routes. Ring +91 9914899300 beforehand so a coordinator can confirm time-slot availability for your sector. Specimens undergo analysis at an external partner laboratory."
+      ],
+      "highlights": [
+        "Short Drive from Manimajra",
+        "Sector Visits on Request",
+        "External Lab Analysis",
+        "WhatsApp PDF Reports"
+      ]
+    },
+    "popularTests": {
+      "heading": "Requested Blood & Urine Tests for Chandigarh Residents",
+      "test": [
+        "cbc-test",
+        "thyroid-profile-test",
+        "lipid-profile",
+        "hba1c-test",
+        "vitamin-d-test",
+        "vitamin-b12-test",
+        "liver-function-test",
+        "kidney-function-test",
+        "blood-sugar-test",
+        "urine-examination"
+      ]
+    },
+    "packages": [
+      "swasthya-mitra-premium-package",
+      "executive-full-body-checkup",
+      "aarogyam-b-pro",
+      "vitamin-d-b12-combo",
+      "jaanch-heart-screening"
+    ],
+    "process": {
+      "heading": "Steps for Chandigarh Residents",
+      "steps": [
+        {
+          "title": "Verify Sector Slot",
+          "description": "Dial +91 9914899300 with your UT sector number and test list."
+        },
+        {
+          "title": "Confirm Draw Timing",
+          "description": "Receive an approved home pickup window or walk-in direction."
+        },
+        {
+          "title": "External Lab Assay",
+          "description": "Tubes are dispatched to an affiliate testing facility."
+        },
+        {
+          "title": "Electronic PDF",
+          "description": "Receive your report directly on your mobile phone."
+        }
+      ]
+    },
+    "healthConditions": [
+      "Diabetes Monitoring",
+      "Thyroid Disorders",
+      "Vitamin D Deficiency",
+      "Vitamin B12 Deficiency",
+      "High Cholesterol",
+      "Anemia Detection",
+      "Liver Function Assessment",
+      "Kidney Health Monitoring"
+    ],
+    "whoShouldGetTested": [
+      "Working Professionals",
+      "Government Employees",
+      "Senior Citizens",
+      "Students",
+      "Fitness Enthusiasts",
+      "Women Seeking Preventive Care",
+      "Diabetes Patients",
+      "Individuals with Family Health Risks"
+    ],
+    "popularSearches": [
       "Blood Test in Chandigarh",
       "CBC Test in Chandigarh",
       "Thyroid Test in Chandigarh",
@@ -52,707 +120,403 @@ export const locations = [
       "Full Body Checkup Chandigarh",
       "Home Sample Collection Chandigarh",
       "Diagnostic Lab Near Me Chandigarh"
-    ]
-  },
-
-  overview: {
-    heading:
-      "Affordable Blood Tests & Home Sample Collection in Chandigarh",
-
-    paragraphs: [
-      `Chandigarh is known for its planned infrastructure, high literacy rate, and strong healthcare ecosystem. The city attracts residents, students, government employees, IT professionals, and retirees who increasingly prioritize preventive healthcare and routine medical screening.
-
-With growing awareness about lifestyle-related conditions such as diabetes, thyroid disorders, obesity, and vitamin deficiencies, regular diagnostic testing has become an important part of healthcare management. Residents across Chandigarh frequently seek convenient access to blood tests, annual health checkups, and home sample collection services.
-
-Shyam Budget Friendly Labs supports the healthcare needs of Chandigarh residents by providing affordable pathology testing, doorstep sample collection, and timely report delivery across major sectors and surrounding areas.`,
-
-      `Chandigarh is one of India's most well-planned cities and serves as the capital of both Punjab and Haryana. Known for its modern infrastructure, educational institutions, healthcare facilities, government offices, and thriving business community, Chandigarh attracts residents from across North India seeking quality healthcare services and better living standards.
-
-As the city continues to grow, awareness about preventive healthcare and routine medical screening has increased significantly. Working professionals, students, senior citizens, entrepreneurs, and government employees are increasingly choosing regular health checkups to monitor their overall well-being. Conditions such as diabetes, thyroid disorders, vitamin deficiencies, high cholesterol, liver disorders, and cardiovascular risks have become common lifestyle-related concerns among urban populations.
-
-Shyam Budget Friendly Labs provides reliable pathology and diagnostic testing services throughout Chandigarh, making healthcare more accessible and convenient. Patients across Sector 17, Sector 22, Sector 34, Sector 35, Sector 43, Manimajra, Industrial Area, and IT Park frequently use our services for routine blood testing, preventive health packages, and specialized diagnostics.
-
-Our home sample collection service is particularly valuable for busy professionals who may not have time to visit a diagnostic center during working hours. Senior citizens and patients with mobility challenges also benefit from doorstep blood collection services that eliminate unnecessary travel while maintaining the highest standards of hygiene and safety.
-
-Many residents regularly book CBC Tests, Thyroid Profiles, Vitamin D Tests, Vitamin B12 Tests, Lipid Profiles, Liver Function Tests, Kidney Function Tests, HbA1c Diabetes Screening, and comprehensive Full Body Checkups. These tests play an important role in identifying health issues at an early stage and supporting timely medical intervention.
-
-At Shyam Budget Friendly Labs, we focus on delivering accurate diagnostics, affordable pricing, professional sample collection, and timely digital report delivery. Our commitment is to help Chandigarh residents make informed healthcare decisions through dependable pathology services and convenient diagnostic solutions.`
     ],
-
-    highlights: [
-      "Convenient Home Sample Collection",
-      "Ideal for Busy Professionals",
-      "Comprehensive Health Screening",
-      "Fast Digital Reports",
-      "Doorstep Collection Across Chandigarh",
-      "Comprehensive Diagnostic Tests",
-      "Doorstep Sample Pickup",
-      "Online & WhatsApp Reports"
-    ]
-  },
-
-  popularTests: {
-    heading: "Popular Blood Tests in Chandigarh",
-
-    test: [
-      "CBC Blood Test Chandigarh",
-      "Full Body Checkup Chandigarh",
-      "HbA1c Test Chandigarh",
-      "Vitamin D Test Chandigarh",
-      "Thyroid Profile Chandigarh",
-      "Lipid Profile Chandigarh",
-      "Kidney Function Test Chandigarh",
-      "Liver Function Test Chandigarh",
-      "Blood Sugar Test Chandigarh",
-      "Vitamin B12 Test Chandigarh"
-    ]
-  },
-
-  packages: [
-    "executive-full-body-checkup",
-    "aarogyam-b-pro",
-    "aarogyam-tax-saver-basic-utsh",
-    "jaanch-heart-screening",
-    "vitamin-d-b12-combo",
-    "lipid-profile-test",
-    "home-sample-collection"
-  ],
-
-  process: {
-    heading: "How to Get a Blood Test in Chandigarh",
-
-    steps: [
+    "sections": [
       {
-        title: "Book Your Test",
-        description:
-          "Book pathology tests from the comfort of your home with quick sample collection, reliable diagnostic testing, and fast report delivery."
-      },
-      {
-        title: "Schedule Home Collection",
-        description:
-          "Schedule blood tests from any sector in Chandigarh without visiting a diagnostic center."
-      },
-      {
-        title: "Sample Collection",
-        description:
-          "Trained phlebotomists follow strict safety and hygiene standards during every collection visit."
-      },
-      {
-        title: "Receive Digital Reports",
-        description:
-          "Receive pathology reports quickly through WhatsApp, email, and online access."
+        "title": "Crossing Housing Board Chowk for Walk-In Sampling",
+        "content": [
+          "Morning commuters leaving Sector 26, Sector 7, or IT Park can submit fasting tubes directly at Sector 21 Panchkula between 08:00 AM and 05:00 PM."
+        ]
       }
-    ]
+    ],
+    "nearbyAreas": [
+      "Sector 17",
+      "Sector 22",
+      "Sector 34",
+      "Sector 35",
+      "Sector 43",
+      "Manimajra",
+      "IT Park Chandigarh",
+      "Sector 15"
+    ],
+    "testimonials": [],
+    "faq": [
+      {
+        "question": "Is there a physical branch inside Chandigarh UT?",
+        "answer": "No storefront exists inside Chandigarh; walk-ins take place in Sector 21, Panchkula."
+      },
+      {
+        "question": "How do Sector 17 or Sector 34 callers confirm pickup?",
+        "answer": "Speak with +91 9914899300 prior to fasting to confirm whether a phlebotomist slot is open."
+      }
+    ],
+    "facts": [
+      {
+        "label": "UT Status",
+        "value": "Pickup on prior request"
+      },
+      {
+        "label": "Closest Counter",
+        "value": "Sector 21, Panchkula"
+      },
+      {
+        "label": "Scheduling Desk",
+        "value": "+91 9914899300"
+      },
+      {
+        "label": "Daily Hours",
+        "value": "08:00 AM – 05:00 PM"
+      }
+    ],
+    "tags": [
+      "Blood Test in Chandigarh",
+      "Pathology Lab Chandigarh",
+      "Diagnostic Centre Chandigarh",
+      "CBC Test Chandigarh",
+      "Thyroid Test Chandigarh",
+      "Home Sample Collection Chandigarh",
+      "Full Body Checkup Chandigarh",
+      "Diabetes Test Chandigarh",
+      "Vitamin D Test Chandigarh",
+      "Health Checkup Packages Chandigarh",
+      "Preventive Health Screening Chandigarh",
+      "Medical Lab Chandigarh"
+    ],
+    "cta": {
+      "title": "Ask About Chandigarh Sampling Slots",
+      "description": "Ring +91 9914899300 to verify whether an on-request draw can be scheduled in your Chandigarh sector."
+    },
+    "author": "Shyam Budget Friendly Labs",
+    "image": "/locations/chandigarh.jpeg",
+    "heroTitle": "Blood Tests for Chandigarh Residents — Collection on Request",
+    "heroSubtitle": "Check listed test prices, call +91 9914899300 to check pickup feasibility in Chandigarh, or walk in at Sector 21 Panchkula.",
+    "whyChoose": {
+      "features": [
+        {
+          "title": "Clear UT Status",
+          "description": "Doorstep visits inside Chandigarh UT require advance confirmation.",
+          "icon": "check"
+        },
+        {
+          "title": "Madhya Marg Proximity",
+          "description": "Manimajra and East UT sectors sit minutes from Panchkula.",
+          "icon": "shield"
+        },
+        {
+          "title": "No Return Queue",
+          "description": "Electronic report sharing avoids repeat travel.",
+          "icon": "clock"
+        }
+      ]
+    }
   },
-
-  healthConditions: [
-    "Diabetes Monitoring",
-    "Thyroid Disorders",
-    "Vitamin D Deficiency",
-    "Vitamin B12 Deficiency",
-    "High Cholesterol",
-    "Anemia Detection",
-    "Liver Function Assessment",
-    "Kidney Health Monitoring"
-  ],
-
-  whoShouldGetTested: [
-    "Working Professionals",
-    "Government Employees",
-    "Senior Citizens",
-    "Students",
-    "Fitness Enthusiasts",
-    "Women Seeking Preventive Care",
-    "Diabetes Patients",
-    "Individuals with Family Health Risks"
-  ],
-
-  popularSearches: [
-    "Blood Test in Chandigarh",
-    "CBC Test in Chandigarh",
-    "Thyroid Test in Chandigarh",
-    "Vitamin D Test in Chandigarh",
-    "HbA1c Test in Chandigarh",
-    "Full Body Checkup Chandigarh",
-    "Home Sample Collection Chandigarh",
-    "Diagnostic Lab Near Me Chandigarh"
-  ],
-
-  sections: [
-    {
-      title: "Diagnostic Testing Services Across Chandigarh",
-      content: [
-        "Residents across Chandigarh trust Shyam Budget Friendly Labs for routine and preventive diagnostic testing.",
-        "We provide pathology services designed for working professionals, families, senior citizens, and patients requiring regular health monitoring."
+  {
+    "id": 2,
+    "slug": "ambala",
+    "city": "Ambala",
+    "state": "Haryana",
+    "title": "Blood Test in Ambala",
+    "shortDescription": "Home sample collection in Ambala available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
+    "hours": SITE_CONFIG.hours,
+    "areas": [
+      "Ambala Cantt",
+      "Ambala City",
+      "Mahesh Nagar",
+      "Model Town Ambala",
+      "Sadar Bazaar",
+      "Sector 7 Ambala",
+      "Baldev Nagar"
+    ],
+    "services": [
+      "home-sample-collection"
+    ],
+    "seo": {
+      "title": "Blood Test in Ambala | On-Request Inquiries & Tariffs",
+      "description": "Checking blood test tariffs from Ambala Cantt or Ambala City? Visits to Ambala happen only on special request due to highway distance. Ring +91 9914899300.",
+      "keywords": [
+        "Blood Test in Ambala",
+        "Ambala Cantt Diagnostic Inquiry",
+        "Ambala City Blood Test"
       ]
     },
-    {
-      title: "Doorstep Blood Collection in Chandigarh",
-      content: [
-        "Our home sample collection service allows patients to schedule blood tests from their homes without waiting at diagnostic centres.",
-        "Trained phlebotomists follow strict safety and hygiene standards during every collection visit."
+    "overview": {
+      "heading": "Highway Corridor Context for Ambala Families",
+      "paragraphs": [
+        "Households in Ambala Cantonment, Sadar Bazaar, Mahesh Nagar, and Baldev Nagar occasionally review published test rates before travelling up NH-152 toward Zirakpur or Panchkula.",
+        "We operate zero walk-in booths inside Ambala district. Any patient wishing to submit samples in person visits our counter across the Haryana border in Panchkula.",
+        "Given the 45-kilometre highway commute, doorstep phlebotomy in Ambala is never an automatic guarantee; coordinator approval at +91 9914899300 is mandatory first, especially for multi-member family panels."
+      ],
+      "highlights": [
+        "45 km Down NH-152",
+        "Coordinator Approval Needed",
+        "Zero Ambala Walk-In Booth",
+        "Affiliate Lab Processing"
       ]
     },
-    {
-      title: "Preventive Health Screening for Chandigarh Residents",
-      content: [
-        "Preventive health checkups help identify diseases before symptoms become severe.",
-        "Our health packages include tests for diabetes, thyroid disorders, cholesterol levels, liver function, kidney function, and nutritional deficiencies."
+    "popularTests": {
+      "heading": "Common Investigations Requested from Ambala",
+      "test": [
+        "cbc-test",
+        "hba1c-test",
+        "thyroid-profile-test",
+        "lipid-profile",
+        "kidney-function-test",
+        "liver-function-test",
+        "widal-test",
+        "dengue-test"
       ]
     },
-    {
-      title: "Why Chandigarh Patients Choose Shyam Labs",
-      content: [
-        "Affordable pricing, accurate reporting, modern testing processes, and reliable customer support make us a preferred diagnostic partner.",
-        "Our focus on convenience and quality healthcare helps patients receive timely diagnostic insights."
+    "packages": [
+      "swasthya-mitra-basic",
+      "swasthya-mitra-premium-package",
+      "senior-citizen-male-package",
+      "fever-panel-basic",
+      "essential-health-tests"
+    ],
+    "process": {
+      "heading": "How Ambala Callers Proceed",
+      "steps": [
+        {
+          "title": "Route Check",
+          "description": "Ask +91 9914899300 whether highway routing is open for your locality."
+        },
+        {
+          "title": "Confirm Eligibility",
+          "description": "Verify minimum test details and timing before fasting."
+        },
+        {
+          "title": "Specimen Dispatch",
+          "description": "Draws are transferred securely to an affiliate laboratory."
+        },
+        {
+          "title": "Online Report",
+          "description": "Completed sheets arrive digitally on WhatsApp or email."
+        }
       ]
-    }
-  ],
-
-  nearbyAreas: [
-    "Sector 17",
-    "Sector 22",
-    "Sector 34",
-    "Sector 35",
-    "Sector 43",
-    "Manimajra",
-    "Industrial Area",
-    "IT Park Chandigarh"
-  ],
-
-  testimonials: [
-    {
-      name: "Karan Sharma",
-      review:
-        "Booked a CBC Test from Sector 22 Chandigarh. Home collection was punctual and reports arrived the same day."
     },
-    {
-      name: "Neha Verma",
-      review:
-        "Very professional service and affordable pricing compared to other diagnostic centres."
-    },
-    {
-      name: "Harpreet Singh",
-      review:
-        "Excellent option for senior citizens who need blood tests without visiting a lab."
-    }
-  ],
-
-  faq: [
-    {
-      question:
-        "Which areas of Chandigarh are covered for home sample collection?",
-      answer:
-        "We provide doorstep blood sample collection across Sector 17, Sector 22, Sector 34, Sector 35, Sector 43, Manimajra, IT Park, Industrial Area, and surrounding sectors."
-    },
-    {
-      question: "Can I book a blood test online in Chandigarh?",
-      answer:
-        "Yes, patients can schedule blood tests online or by phone and choose a convenient collection time."
-    },
-    {
-      question: "Which health checkups are most popular in Chandigarh?",
-      answer:
-        "Full Body Checkups, CBC Tests, Thyroid Profiles, Diabetes Screening, Lipid Profiles, and Vitamin D Tests are frequently booked."
-    },
-    {
-      question:
-        "Do working professionals in Chandigarh use home collection services?",
-      answer:
-        "Yes, many professionals prefer early morning home collection before office hours."
-    },
-    {
-      question: "Is fasting required before a lipid profile test?",
-      answer:
-        "Depending on the doctor's recommendation, fasting may be required. Our team provides instructions during booking."
-    },
-    {
-      question: "Do you provide services near Chandigarh IT Park?",
-      answer:
-        "Yes, we serve patients living and working around Chandigarh IT Park and nearby residential sectors."
-    },
-    {
-      question: "Can senior citizens book tests from home?",
-      answer:
-        "Yes, our home collection service is ideal for elderly patients who prefer avoiding travel."
-    },
-    {
-      question: "How are reports delivered?",
-      answer:
-        "Reports are delivered through WhatsApp, email, and online access."
-    },
-    {
-      question: "Are preventive health packages available?",
-      answer:
-        "Yes, we offer affordable preventive screening packages for individuals and families."
-    },
-    {
-      question: "Can I book thyroid and diabetes tests together?",
-      answer:
-        "Yes, multiple tests can be booked during a single home collection visit."
-    },
-    {
-      question: "How quickly are routine reports available?",
-      answer:
-        "Many routine pathology reports are available within 24 hours."
-    },
-    {
-      question: "Why choose Shyam Budget Friendly Labs in Chandigarh?",
-      answer:
-        "Patients choose us for affordable pricing, reliable diagnostics, doorstep collection, and timely reporting."
-    }
-  ],
-
-
-
-  facts: [
-    {
-      label: "Areas Served",
-      value: "Doorstep Collection Across Chandigarh"
-    },
-    {
-      label: "Tests Available",
-      value: "Comprehensive Diagnostic Tests"
-    },
-    {
-      label: "Collection Service",
-      value: "Doorstep Sample Pickup"
-    },
-    {
-      label: "Report Delivery",
-      value: "Online & WhatsApp Reports"
-    }
-  ],
-
-  tags: [
-    "Blood Test in Chandigarh",
-    "Pathology Lab Chandigarh",
-    "Diagnostic Centre Chandigarh",
-    "CBC Test Chandigarh",
-    "Thyroid Test Chandigarh",
-    "Home Sample Collection Chandigarh",
-    "Full Body Checkup Chandigarh",
-    "Diabetes Test Chandigarh",
-    "Vitamin D Test Chandigarh",
-    "Health Checkup Packages Chandigarh",
-    "Preventive Health Screening Chandigarh",
-    "Medical Lab Chandigarh"
-  ],
-
-  cta: {
-    title: "Book a Blood Test in Chandigarh Today",
-    description:
-      "Schedule home sample collection anywhere in Chandigarh and receive accurate pathology reports from a trusted diagnostic laboratory."
-  },
-
-  author: "Shyam Budget Friendly Labs",
-
-  image: "/locations/chandigarh.jpeg",
-
-  heroTitle:
-    "Affordable Blood Tests & Home Sample Collection in Chandigarh",
-
-  heroSubtitle:
-    "Book pathology tests from the comfort of your home with quick sample collection, reliable diagnostic testing, and fast report delivery."
-},
-{
-  id: 2,
-  slug: "ambala",
-  city: "Ambala",
-  state: "Haryana",
-
-  title: "Blood Test in Ambala",
-
-  shortDescription:
-    "Home sample collection in Ambala available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
-
-
-
- hours: SITE_CONFIG.hours,
-
-  areas: [
-    "Ambala City",
-    "Ambala Cantt",
-    "Saha",
-    "Barara",
-    "Naraingarh",
-    "Mahesh Nagar",
-    "Babyal",
-    "Jagadhri Road"
-  ],
-
-  services: [
-    "cbc-test",
-    "thyroid-test-panchkula",
-    "vitamin-d-test-panchkula",
-    "liver-function-test-panchkula",
-    "lipid-profile-test"
-  ],
-
-  seo: {
-    title:
-      "Affordable Blood Test in Ambala | Home Sample Collection & Lab Reports",
-
-    description:
-      "Book blood tests in Ambala with convenient home sample collection. Get CBC, Thyroid, Diabetes, Vitamin D, Lipid Profile, and Full Body Checkups with accurate reports from Shyam Budget Friendly Labs.",
-
-    keywords: [
+    "healthConditions": [
+      "Diabetes Monitoring",
+      "Thyroid Disorders",
+      "Vitamin D Deficiency",
+      "Vitamin B12 Deficiency",
+      "High Cholesterol",
+      "Anemia Detection",
+      "Liver Function Assessment",
+      "Kidney Health Monitoring"
+    ],
+    "whoShouldGetTested": [
+      "Defence Personnel Families",
+      "Senior Citizens",
+      "Business Owners",
+      "Working Professionals",
+      "Women Seeking Preventive Care",
+      "Diabetes Patients",
+      "Patients with Thyroid Conditions",
+      "Preventive Health Checkup Seekers"
+    ],
+    "popularSearches": [
       "Blood Test in Ambala",
       "CBC Test in Ambala",
-      "Thyroid Test in Ambala",
-      "Vitamin D Test in Ambala",
-      "HbA1c Test in Ambala",
-      "Full Body Checkup Ambala",
-      "Home Sample Collection Ambala",
-      "Diagnostic Lab Near Me Ambala"
-    ]
-  },
-
-  overview: {
-    heading:
-      "Affordable Blood Tests & Home Sample Collection in Ambala",
-
-    paragraphs: [
-      `Ambala serves as an important transportation, defence, and commercial center in Haryana. The city's diverse population includes defence personnel, business owners, working professionals, students, and senior citizens who increasingly prioritize preventive healthcare and routine medical screening.
-
-As healthcare awareness continues to increase, many families in Ambala regularly undergo preventive health screening to monitor blood sugar levels, cholesterol, thyroid health, liver function, kidney health, and nutritional deficiencies. Regular diagnostic testing can help identify potential health concerns early and support timely medical care.`,
-
-      `Ambala is widely recognized for Ambala Cantt, one of India's prominent military cantonments, along with its active business community, educational institutions, commercial areas, and growing residential population. Residents from Ambala City, Ambala Cantt, Saha, Barara, Naraingarh, Babyal, Mahesh Nagar, Jagadhri Road, and nearby regions increasingly seek convenient access to reliable diagnostic services.
-
-Lifestyle-related conditions such as diabetes, thyroid disorders, high cholesterol, nutritional deficiencies, anemia, and cardiovascular risk factors are important health concerns for many urban and semi-urban populations. Routine blood testing and preventive health checkups can support early detection and ongoing health monitoring.
-
-Shyam Budget Friendly Labs provides affordable pathology and diagnostic testing services throughout Ambala, helping patients access healthcare without unnecessary travel or delays. Our home sample collection service allows patients to schedule blood tests from the comfort of their homes and receive reports digitally through WhatsApp, email, or online access.
-
-Home collection is particularly convenient for defence personnel and their families living in Ambala Cantt, as well as working professionals, business owners, senior citizens, and patients who prefer doorstep healthcare services. Professional sample collection helps patients save time while maintaining appropriate hygiene and safety standards.
-
-Commonly requested investigations include CBC, Thyroid Profile, HbA1c, Blood Sugar Testing, Vitamin D, Vitamin B12, Lipid Profile, Liver Function Tests, Kidney Function Tests, and comprehensive Full Body Checkups. These tests help monitor overall health and support informed medical decisions.
-
-At Shyam Budget Friendly Labs, we focus on affordable pricing, dependable diagnostic reporting, professional sample collection, and convenient digital report delivery. Our goal is to make quality diagnostic healthcare more accessible to families throughout Ambala and surrounding areas.`
-    ],
-
-    highlights: [
-      "Convenient Home Sample Collection",
-      "Ideal for Defence Families",
-      "Comprehensive Health Screening",
-      "Affordable Diagnostic Testing",
-      "Comprehensive Diagnostic Tests",
-      "Doorstep Sample Pickup",
-      "Online & WhatsApp Reports",
-      "Coverage Across Ambala City & Cantt"
-    ]
-  },
-
-  popularTests: {
-    heading: "Popular Blood Tests in Ambala",
-
-    test: [
-      "CBC Blood Test Ambala",
-      "Full Body Checkup Ambala",
-      "HbA1c Test Ambala",
+      "Thyroid Profile Test Ambala",
+      "Diabetes Test in Ambala",
       "Vitamin D Test Ambala",
-      "Thyroid Profile Ambala",
-      "Lipid Profile Ambala",
-      "Kidney Function Test Ambala",
-      "Liver Function Test Ambala",
-      "Blood Sugar Test Ambala",
-      "Vitamin B12 Test Ambala"
-    ]
-  },
-
-  packages: [
-
-    "swasthya-mitra-basic",
-    "executive-full-body-checkup",
-    "lipid-profile-test",
-    "fasting-blood-sugar",
-    "vitamin-d-b12-combo",
-    "senior-citizen-male-package",
-    "home-sample-collection"
-  ],
-
-  process: {
-    heading: "How to Get a Blood Test in Ambala",
-
-    steps: [
+      "Full Body Checkup Ambala",
+      "Home Blood Collection Ambala",
+      "Pathology Lab in Ambala"
+    ],
+    "sections": [
       {
-        title: "Book Your Test",
-        description:
-          "Book pathology tests from the comfort of your home with convenient sample collection and reliable diagnostic testing."
-      },
-      {
-        title: "Schedule Home Collection",
-        description:
-          "Choose a convenient collection time for blood tests across Ambala City, Ambala Cantt, and nearby areas."
-      },
-      {
-        title: "Sample Collection",
-        description:
-          "Trained collection professionals follow appropriate safety and hygiene standards during every home sample collection visit."
-      },
-      {
-        title: "Receive Digital Reports",
-        description:
-          "Receive pathology reports through WhatsApp, email, and secure online access for convenient viewing."
+        "title": "Highway Commuters & Family Panel Bookings",
+        "content": [
+          "Daily commuters heading north past Derabassi can drop samples during morning office hours and inspect results online without returning."
+        ]
       }
-    ]
+    ],
+    "nearbyAreas": [
+      "Ambala Cantt",
+      "Ambala City",
+      "Mahesh Nagar",
+      "Model Town Ambala",
+      "Sadar Bazaar",
+      "Sector 7 Ambala",
+      "Baldev Nagar"
+    ],
+    "testimonials": [],
+    "faq": [
+      {
+        "question": "Are walk-in counters open in Ambala Sadar Bazaar?",
+        "answer": "No facility exists in Ambala district; walk-in sampling runs solely at Panchkula Sector 21."
+      },
+      {
+        "question": "Will someone definitely visit Mahesh Nagar tomorrow morning?",
+        "answer": "Not automatically—you must call +91 9914899300 beforehand to check if an outstation trip is possible."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Ambala Routing",
+        "value": "Special request only"
+      },
+      {
+        "label": "Highway Gap",
+        "value": "~45 km south via NH-152"
+      },
+      {
+        "label": "Desk Phone",
+        "value": "+91 9914899300"
+      },
+      {
+        "label": "Report Mode",
+        "value": "Electronic PDF"
+      }
+    ],
+    "tags": [
+      "Blood Test in Ambala",
+      "Pathology Lab Ambala",
+      "Diagnostic Centre Ambala",
+      "CBC Test Ambala",
+      "Thyroid Test Ambala",
+      "Home Sample Collection Ambala",
+      "Full Body Checkup Ambala",
+      "Diabetes Test Ambala",
+      "Vitamin D Test Ambala",
+      "Health Checkup Packages Ambala",
+      "Preventive Health Screening Ambala",
+      "Medical Lab Ambala",
+      "Home Blood Test Ambala",
+      "Affordable Lab Tests Ambala",
+      "Diagnostic Services Ambala"
+    ],
+    "cta": {
+      "title": "Verify Outstation Availability for Ambala",
+      "description": "Call +91 9914899300 to ask whether an exception visit can be arranged for Ambala Cantt or City."
+    },
+    "author": "Shyam Budget Friendly Labs",
+    "image": "/locations/ambala.webp",
+    "heroTitle": "Diagnostic Inquiries for Ambala Cantt & Ambala City",
+    "heroSubtitle": "Ambala lies roughly 45 km south down NH-152. Outstation draws in Ambala are arranged purely on special request after phone verification.",
+    "whyChoose": {
+      "features": [
+        {
+          "title": "Transparent Distance Policy",
+          "description": "Ambala sits outside routine coverage and requires advance sign-off.",
+          "icon": "check"
+        },
+        {
+          "title": "Group Inquiry Desk",
+          "description": "Senior-citizen and family panels discussed directly by phone.",
+          "icon": "users"
+        },
+        {
+          "title": "Digital Tracking",
+          "description": "No physical trip required to collect printed results.",
+          "icon": "clock"
+        }
+      ]
+    }
   },
-
-  healthConditions: [
-    "Diabetes Monitoring",
-    "Thyroid Disorders",
-    "Vitamin D Deficiency",
-    "Vitamin B12 Deficiency",
-    "High Cholesterol",
-    "Anemia Detection",
-    "Liver Function Assessment",
-    "Kidney Health Monitoring"
-  ],
-
-  whoShouldGetTested: [
-    "Defence Personnel Families",
-    "Senior Citizens",
-    "Business Owners",
-    "Working Professionals",
-    "Women Seeking Preventive Care",
-    "Diabetes Patients",
-    "Patients with Thyroid Conditions",
-    "Preventive Health Checkup Seekers"
-  ],
-
-  popularSearches: [
-    "Blood Test in Ambala",
-    "CBC Test in Ambala",
-    "Thyroid Profile Test Ambala",
-    "Diabetes Test in Ambala",
-    "Vitamin D Test Ambala",
-    "Full Body Checkup Ambala",
-    "Home Blood Collection Ambala",
-    "Pathology Lab in Ambala"
-  ],
-
-  sections: [
-    {
-      title: "Diagnostic Testing Services Across Ambala",
-      content: [
-        "Shyam Budget Friendly Labs provides diagnostic testing services for patients across Ambala City, Ambala Cantt, Saha, Naraingarh, Barara, and nearby areas.",
-        "Our pathology services support routine blood testing, preventive health screening, diabetes monitoring, thyroid assessment, nutritional health evaluation, and regular health monitoring."
+  {
+    "id": 3,
+    "slug": "patiala",
+    "city": "Patiala",
+    "state": "Punjab",
+    "title": "Blood Test in Patiala",
+    "shortDescription": "Home sample collection in Patiala available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
+    "hours": SITE_CONFIG.hours,
+    "areas": [
+      "Model Town Patiala",
+      "Urban Estate Patiala",
+      "Leela Bhawan",
+      "Tripuri",
+      "Sirhind Road",
+      "Rajpura Road"
+    ],
+    "services": [
+      "home-sample-collection"
+    ],
+    "seo": {
+      "title": "Blood Test Inquiries from Patiala | Outstation Availability",
+      "description": "Checking test costs from Leela Bhawan or Urban Estate Patiala? Patiala lies 65 km away; outstation visits are evaluated only on special phone request.",
+      "keywords": [
+        "Blood Test Patiala",
+        "Health Checkup Patiala",
+        "Diagnostic Rates Patiala"
       ]
     },
-
-    {
-      title: "Doorstep Blood Collection in Ambala",
-      content: [
-        "Our home sample collection service allows patients to schedule routine blood tests from their homes without waiting at diagnostic centres.",
-        "The service is especially beneficial for elderly individuals, busy professionals, defence personnel families, business owners, and patients who prefer convenient doorstep healthcare."
+    "overview": {
+      "heading": "Clarifying Geographical Reach for Patiala Callers",
+      "paragraphs": [
+        "Visitors near Leela Bhawan, Model Town, Tripuri, and Punjabi University frequently browse regional blood panel prices online while evaluating preventive packages across Punjab.",
+        "To keep expectations factual: Shyam Budget Friendly Labs has no storefront, counter, or resident technician stationed inside Patiala.",
+        "Any potential visit along the NH-7 highway (65 km from Panchkula) is treated as an exception for large family checkups and requires advance phone clearance. Patients visiting the Tricity for specialist consultations can also submit morning samples directly before returning home."
+      ],
+      "highlights": [
+        "65 km Along NH-7",
+        "Exception Basis Only",
+        "Zero Local Patiala Counter",
+        "Phone Consultation First"
       ]
     },
-
-    {
-      title: "Preventive Health Screening for Ambala Residents",
-      content: [
-        "Regular preventive health checkups can help identify potential health concerns before symptoms become severe.",
-        "Our diagnostic services include testing for diabetes, thyroid disorders, cholesterol levels, liver function, kidney function, vitamin deficiencies, and other common health concerns."
+    "popularTests": {
+      "heading": "Tests Enquired About from Patiala",
+      "test": [
+        "cbc-test",
+        "hba1c-test",
+        "thyroid-profile-test",
+        "lipid-profile",
+        "vitamin-d-test",
+        "liver-function-test",
+        "kidney-function-test"
       ]
     },
-
-    {
-      title: "Why Ambala Patients Choose Shyam Labs",
-      content: [
-        "Affordable pricing, dependable pathology reporting, professional sample collection, and convenient digital report delivery make our services accessible to individuals and families.",
-        "We focus on patient comfort, service convenience, and reliable diagnostic support throughout Ambala and surrounding areas."
+    "packages": [
+      "swasthya-mitra-premium-package",
+      "senior-citizen-female-package",
+      "aarogyam-a-pro",
+      "jaanch-thyroid-profile-advanced"
+    ],
+    "process": {
+      "heading": "Outstation Inquiry Workflow",
+      "steps": [
+        {
+          "title": "Outstation Request",
+          "description": "Discuss your Urban Estate or Model Town requirement on +91 9914899300."
+        },
+        {
+          "title": "Feasibility Review",
+          "description": "Our desk checks distance, travel feasibility, and panel count."
+        },
+        {
+          "title": "Affiliate Assay",
+          "description": "Samples are evaluated through an external laboratory partner."
+        },
+        {
+          "title": "Digital Receipt",
+          "description": "PDF files are transmitted straight to your WhatsApp."
+        }
       ]
-    }
-  ],
-
-  nearbyAreas: [
-    "Ambala Cantt",
-    "Ambala City",
-    "Saha",
-    "Barara",
-    "Naraingarh",
-    "Mahesh Nagar",
-    "Babyal",
-    "Jagadhri Road"
-  ],
-
-  testimonials: [
-    {
-      name: "Rakesh Kumar",
-      review:
-        "Booked a diabetes screening package from Ambala Cantt. Collection was on time and reports were delivered quickly."
     },
-    {
-      name: "Pooja Sharma",
-      review:
-        "Very affordable compared to other labs. The staff was professional and the entire process was smooth."
-    },
-    {
-      name: "Manoj Arora",
-      review:
-        "Excellent home sample collection service in Ambala City. Accurate reports and helpful support team."
-    }
-  ],
-
-  faq: [
-    {
-      question: "Which areas of Ambala are covered for home sample collection?",
-      answer:
-        "We provide doorstep blood sample collection across Ambala City, Ambala Cantt, Saha, Barara, Babyal, Mahesh Nagar, Naraingarh, Jagadhri Road, and nearby areas."
-    },
-    {
-      question: "Can I book a blood test online in Ambala?",
-      answer:
-        "Yes, patients can schedule blood tests online or by phone and choose a convenient home sample collection time."
-    },
-    {
-      question: "Do you offer home sample collection in Ambala Cantt?",
-      answer:
-        "Yes, we provide doorstep blood collection services throughout Ambala Cantt and Ambala City."
-    },
-    {
-      question: "Which health checkups are popular in Ambala?",
-      answer:
-        "Full Body Checkups, CBC Tests, Thyroid Profiles, Diabetes Screening, Lipid Profiles, Vitamin D Tests, and Vitamin B12 Tests are commonly booked."
-    },
-    {
-      question: "Are diagnostic services available for defence families in Ambala Cantt?",
-      answer:
-        "Yes, our home sample collection service is convenient for defence personnel and their families living in Ambala Cantt."
-    },
-    {
-      question: "Can I book a diabetes monitoring package?",
-      answer:
-        "Yes, diabetes-focused health screening can include blood sugar and HbA1c testing for regular diabetes monitoring."
-    },
-    {
-      question: "Do you provide early morning sample collection?",
-      answer:
-        "Yes, early morning appointments are available for patients who need fasting blood tests."
-    },
-    {
-      question: "Is fasting required before a lipid profile test?",
-      answer:
-        "Fasting requirements can depend on the specific test and medical recommendation. Our team provides relevant preparation instructions during booking."
-    },
-    {
-      question: "Can senior citizens book blood tests from home?",
-      answer:
-        "Yes, home sample collection is particularly convenient for senior citizens who prefer avoiding unnecessary travel to a diagnostic centre."
-    },
-    {
-      question: "How are pathology reports delivered?",
-      answer:
-        "Reports can be shared through WhatsApp, email, and secure online access."
-    },
-    {
-      question: "Can multiple family members be tested in one visit?",
-      answer:
-        "Yes, samples for multiple family members can be collected during the same scheduled home collection visit."
-    },
-    {
-      question: "Why choose Shyam Budget Friendly Labs in Ambala?",
-      answer:
-        "Patients choose us for affordable pricing, convenient doorstep collection, reliable diagnostic reporting, and responsive healthcare support."
-    }
-  ],
-
-
-
-  facts: [
-    {
-      label: "Areas Served",
-      value: "Ambala City & Ambala Cantt"
-    },
-    {
-      label: "Tests Available",
-      value: "Comprehensive Diagnostic Tests"
-    },
-    {
-      label: "Collection Service",
-      value: "Doorstep Blood Collection"
-    },
-    {
-      label: "Report Delivery",
-      value: "Online & WhatsApp Reports"
-    }
-  ],
-
-  tags: [
-    "Blood Test in Ambala",
-    "Pathology Lab Ambala",
-    "Diagnostic Centre Ambala",
-    "CBC Test Ambala",
-    "Thyroid Test Ambala",
-    "Home Sample Collection Ambala",
-    "Full Body Checkup Ambala",
-    "Diabetes Test Ambala",
-    "Vitamin D Test Ambala",
-    "Health Checkup Packages Ambala",
-    "Preventive Health Screening Ambala",
-    "Medical Lab Ambala",
-    "Home Blood Test Ambala",
-    "Affordable Lab Tests Ambala",
-    "Diagnostic Services Ambala"
-  ],
-
-  cta: {
-    title: "Book a Blood Test in Ambala Today",
-    description:
-      "Schedule affordable home sample collection anywhere in Ambala and receive reliable pathology reports from Shyam Budget Friendly Labs."
-  },
-
-  author: "Shyam Budget Friendly Labs",
-
-  image: "/locations/ambala.webp",
-
-  heroTitle:
-    "Affordable Blood Tests & Home Sample Collection in Ambala",
-
-  heroSubtitle:
-    "Book pathology tests from the comfort of your home with convenient sample collection, reliable testing, and fast digital report delivery."
-},
-{
-  id: 3,
-  slug: "patiala",
-  city: "Patiala",
-  state: "Punjab",
-
-  title: "Blood Test in Patiala",
-
-  shortDescription:
-    "Home sample collection in Patiala available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
-
-
-
-  hours: SITE_CONFIG.hours,
-
-  areas: [
-    "Urban Estate",
-    "Model Town",
-    "Tripuri",
-    "Rajpura Road",
-    "Sanaur Road",
-    "Lower Mall",
-    "New Lal Bagh Colony",
-    "Patiala City Centre"
-  ],
-
-  services: [
-    "cbc-test",
-    "thyroid-test-panchkula",
-    "vitamin-d-test-panchkula",
-    "liver-function-test-panchkula",
-    "lipid-profile-test"
-  ],
-
-  seo: {
-    title:
-      "Blood Test in Patiala | Home Sample Collection & Diagnostic Services",
-
-    description:
-      "Book blood tests in Patiala with home sample collection. Get CBC, Thyroid, Vitamin D, Diabetes, Lipid Profile, and Full Body Health Checkups with accurate reports and affordable pricing.",
-
-    keywords: [
+    "healthConditions": [
+      "Diabetes Management",
+      "Thyroid Disorders",
+      "Vitamin D & B12 Deficiencies",
+      "Anemia Detection",
+      "Liver Health Monitoring",
+      "Kidney Function Assessment",
+      "Cholesterol Disorders",
+      "Cardiovascular Risk Screening"
+    ],
+    "whoShouldGetTested": [
+      "College Students",
+      "Working Professionals",
+      "Senior Citizens",
+      "Families",
+      "Women Seeking Preventive Care",
+      "Patients Managing Chronic Diseases",
+      "Fitness-Conscious Individuals",
+      "Annual Health Checkup Patients"
+    ],
+    "popularSearches": [
       "Blood Test in Patiala",
       "CBC Test Patiala",
       "Thyroid Test Patiala",
@@ -761,354 +525,199 @@ At Shyam Budget Friendly Labs, we focus on affordable pricing, dependable diagno
       "Full Body Health Checkup Patiala",
       "Blood Sugar Test Patiala",
       "Home Sample Collection Patiala"
-    ]
-  },
-
-  overview: {
-    heading:
-      "Affordable Blood Tests & Home Sample Collection in Patiala",
-
-    paragraphs: [
-      `Patiala is one of Punjab's leading educational, cultural, and healthcare destinations. The city is home to students, government employees, business professionals, families, and senior citizens who increasingly recognize the importance of preventive healthcare and routine medical screening.
-
-Rising awareness of diabetes, thyroid imbalance, cardiovascular risk factors, nutritional deficiencies, and lifestyle-related health conditions has increased the demand for regular blood testing and health checkup packages. Routine screening can help identify potential health concerns at an early stage and support better long-term health management.`,
-
-      `Patiala is one of Punjab's most historically significant and culturally rich cities. The city is known for its educational institutions, healthcare facilities, government establishments, commercial areas, and rapidly developing residential neighborhoods. Thousands of students, professionals, business owners, and families call Patiala home, creating an increasing demand for convenient healthcare and diagnostic services.
-
-Modern lifestyles, changing dietary habits, and growing health awareness have made preventive healthcare an important part of everyday life. Residents increasingly choose routine blood testing and health screening packages to monitor conditions such as diabetes, thyroid imbalance, anemia, cholesterol disorders, vitamin deficiencies, kidney health, and liver function.
-
-Shyam Budget Friendly Labs provides comprehensive diagnostic services throughout Patiala, helping patients access reliable pathology testing with greater convenience. Patients across Urban Estate, Model Town, Tripuri, Lower Mall, Rajpura Road, Sanaur Road, and nearby neighborhoods can schedule blood tests through our home sample collection service.
-
-Home collection is particularly convenient for senior citizens, working professionals, students, and families who prefer healthcare services without unnecessary travel to hospitals or diagnostic centres. Trained collection professionals follow appropriate hygiene and safety practices while providing a comfortable sample collection experience.
-
-Commonly requested investigations include CBC, Thyroid Profile, Vitamin D, Vitamin B12, HbA1c, Lipid Profile, Liver Function Tests, Kidney Function Tests, Blood Sugar Tests, and Full Body Health Checkup Packages. These tests support routine health monitoring and can help patients discuss potential concerns with their healthcare providers.
-
-At Shyam Budget Friendly Labs, we focus on affordable pricing, dependable diagnostic reporting, professional sample collection, and convenient digital report delivery. Our goal is to make quality diagnostic healthcare more accessible to individuals and families throughout Patiala and nearby areas.`
     ],
-
-    highlights: [
-      "Convenient Home Sample Collection",
-      "Comprehensive Health Screening",
-      "Ideal for Families & Senior Citizens",
-      "Affordable Diagnostic Testing",
-      "Comprehensive Diagnostic Services",
-      "Doorstep Sample Pickup",
-      "Online & Mobile Reports",
-      "Coverage Across Patiala"
-    ]
-  },
-
-  popularTests: {
-    heading: "Popular Blood Tests in Patiala",
-
-    test: [
-      "CBC Blood Test Patiala",
-      "Full Body Health Checkup Patiala",
-      "HbA1c Test Patiala",
-      "Vitamin D Test Patiala",
-      "Thyroid Profile Patiala",
-      "Lipid Profile Patiala",
-      "Kidney Function Test Patiala",
-      "Liver Function Test Patiala",
-      "Blood Sugar Test Patiala",
-      "Vitamin B12 Test Patiala"
-    ]
-  },
-
-  packages: [
-
-    "swasthya-mitra-advance",
-    "executive-full-body-checkup",
-    "jaanch-heart-screening",
-    "lipid-profile-test",
-    "vitamin-d-b12-combo",
-    "senior-citizen-male-package",
-    "home-sample-collection"
-  ],
-
-  process: {
-    heading: "How to Get a Blood Test in Patiala",
-
-    steps: [
+    "sections": [
       {
-        title: "Book Your Test",
-        description:
-          "Book pathology tests from the comfort of your home with convenient sample collection and reliable diagnostic testing."
-      },
-      {
-        title: "Schedule Home Collection",
-        description:
-          "Choose a convenient collection time for blood tests across Patiala, including Urban Estate, Model Town, Tripuri, and nearby areas."
-      },
-      {
-        title: "Sample Collection",
-        description:
-          "Trained collection professionals follow appropriate safety and hygiene standards during every home sample collection visit."
-      },
-      {
-        title: "Receive Digital Reports",
-        description:
-          "Receive pathology reports through WhatsApp, email, and digital access for convenient viewing."
+        "title": "Visitors Travelling for Medical Appointments",
+        "content": [
+          "Patiala families already driving into Panchkula or Chandigarh can stop briefly during morning hours and read completed reports electronically later."
+        ]
       }
-    ]
+    ],
+    "nearbyAreas": [
+      "Model Town Patiala",
+      "Urban Estate Patiala",
+      "Leela Bhawan",
+      "Tripuri",
+      "Sirhind Road",
+      "Rajpura Road"
+    ],
+    "testimonials": [],
+    "faq": [
+      {
+        "question": "Is there any collection counter in Leela Bhawan Patiala?",
+        "answer": "No. Walk-ins are accepted solely in Sector 21, Panchkula."
+      },
+      {
+        "question": "Does routine daily home collection run in Tripuri or Sirhind Road?",
+        "answer": "No daily route runs in Patiala; only special outstation requests are evaluated via +91 9914899300."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Patiala Distance",
+        "value": "~65 km southwest via NH-7"
+      },
+      {
+        "label": "Local Presence",
+        "value": "None (Panchkula counter only)"
+      },
+      {
+        "label": "Special Request",
+        "value": "Call +91 9914899300"
+      },
+      {
+        "label": "Testing Lab",
+        "value": "External partner facility"
+      }
+    ],
+    "tags": [
+      "Blood Test in Patiala",
+      "Pathology Lab Patiala",
+      "Diagnostic Centre Patiala",
+      "CBC Test Patiala",
+      "Thyroid Test Patiala",
+      "Home Sample Collection Patiala",
+      "Full Body Checkup Patiala",
+      "Diabetes Test Patiala",
+      "Vitamin D Test Patiala",
+      "Health Checkup Packages Patiala",
+      "Preventive Health Screening Patiala",
+      "Medical Lab Patiala",
+      "Home Blood Test Patiala",
+      "Affordable Lab Tests Patiala",
+      "Diagnostic Services Patiala"
+    ],
+    "cta": {
+      "title": "Speak With Us Before Planning a Patiala Booking",
+      "description": "Call +91 9914899300 to check whether an outstation visit is possible in Patiala."
+    },
+    "author": "Shyam Budget Friendly Labs",
+    "image": "/locations/patiala.jpg",
+    "heroTitle": "Outstation Diagnostic Inquiries from Patiala",
+    "heroSubtitle": "Patiala sits 65 km southwest across NH-7. Regular phlebotomy does not operate there—call +91 9914899300 to discuss special outstation requests.",
+    "whyChoose": {
+      "features": [
+        {
+          "title": "Factual Distance Notice",
+          "description": "No misleading promise of 30-minute doorstep arrivals in Patiala.",
+          "icon": "shield"
+        },
+        {
+          "title": "Combined Family Panels",
+          "description": "Outstation logistics reviewed when multiple family panels are booked.",
+          "icon": "users"
+        },
+        {
+          "title": "Remote PDF Access",
+          "description": "Read results cleanly from Patiala on your smartphone.",
+          "icon": "clock"
+        }
+      ]
+    }
   },
-
-  healthConditions: [
-    "Diabetes Management",
-    "Thyroid Disorders",
-    "Vitamin D & B12 Deficiencies",
-    "Anemia Detection",
-    "Liver Health Monitoring",
-    "Kidney Function Assessment",
-    "Cholesterol Disorders",
-    "Cardiovascular Risk Screening"
-  ],
-
-  whoShouldGetTested: [
-    "College Students",
-    "Working Professionals",
-    "Senior Citizens",
-    "Families",
-    "Women Seeking Preventive Care",
-    "Patients Managing Chronic Diseases",
-    "Fitness-Conscious Individuals",
-    "Annual Health Checkup Patients"
-  ],
-
-  popularSearches: [
-    "Blood Test in Patiala",
-    "CBC Test Patiala",
-    "Thyroid Test Patiala",
-    "Vitamin D Test Patiala",
-    "HbA1c Test Patiala",
-    "Full Body Health Checkup Patiala",
-    "Blood Sugar Test Patiala",
-    "Home Sample Collection Patiala"
-  ],
-
-  sections: [
-    {
-      title: "Comprehensive Diagnostic Services in Patiala",
-      content: [
-        "Shyam Budget Friendly Labs offers a wide range of pathology and diagnostic services designed to support preventive healthcare and routine medical monitoring.",
-        "From blood sugar testing and thyroid assessment to liver function evaluation, kidney health testing, and vitamin deficiency screening, patients can access reliable diagnostics at affordable prices."
+  {
+    "id": 4,
+    "slug": "rajpura",
+    "city": "Rajpura",
+    "state": "Punjab",
+    "title": "Blood Test in Rajpura",
+    "shortDescription": "Home sample collection in Rajpura available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
+    "hours": SITE_CONFIG.hours,
+    "areas": [
+      "Rajpura Town",
+      "Patel Nagar",
+      "Dalima Vihar",
+      "Focal Point Rajpura",
+      "Banur Highway",
+      "Ambala Road"
+    ],
+    "services": [
+      "home-sample-collection"
+    ],
+    "seo": {
+      "title": "Blood Test Inquiries from Rajpura | Check Route Availability",
+      "description": "Comparing blood test pricing in Rajpura or Banur? Outstation collection along NH-7 (~40 km away) requires prior phone confirmation on +91 9914899300.",
+      "keywords": [
+        "Blood Test Rajpura",
+        "CBC Test Rajpura",
+        "Banur Highway Blood Test"
       ]
     },
-
-    {
-      title: "Doorstep Blood Collection Across Patiala",
-      content: [
-        "Our home sample collection service enables patients to schedule blood tests at their convenience without visiting a diagnostic centre.",
-        "Trained professionals ensure safe sample collection while maintaining appropriate hygiene standards and patient comfort."
+    "overview": {
+      "heading": "Highway Logistics for Rajpura Town & Focal Point",
+      "paragraphs": [
+        "Industrial staff at Focal Point and families living in Patel Nagar or Dalima Vihar frequently commute east past Banur toward Zirakpur.",
+        "We operate no physical collection office in Rajpura. Anyone wishing to give walk-in blood samples visits our Haryana collection desk directly.",
+        "Requests for doorstep collection in Rajpura town depend on technician routing toward Banur and Zirakpur; contact +91 9914899300 a day earlier so feasibility can be confirmed cleanly."
+      ],
+      "highlights": [
+        "Banur–Zirakpur Corridor",
+        "Advance Route Confirmation",
+        "No Rajpura Booth",
+        "Affiliate Lab Processing"
       ]
     },
-
-    {
-      title: "Health Checkup Packages for Patiala Families",
-      content: [
-        "Preventive healthcare packages can help identify potential health risks before symptoms become serious. Regular screening supports early detection and informed medical care.",
-        "Our health packages include diabetes screening, cholesterol evaluation, thyroid testing, kidney function analysis, liver health assessment, and nutritional screening."
+    "popularTests": {
+      "heading": "Tests Enquired About from Rajpura & Banur",
+      "test": [
+        "cbc-test",
+        "blood-sugar-test",
+        "hba1c-test",
+        "thyroid-profile-test",
+        "lipid-profile",
+        "mp-antigen-test",
+        "widal-test"
       ]
     },
-
-    {
-      title: "Why Patients in Patiala Choose Shyam Budget Friendly Labs",
-      content: [
-        "Patients choose our diagnostic services for affordable pricing, dependable reporting, patient-focused support, and convenient home collection options.",
-        "We focus on delivering accessible diagnostic services that help individuals and families manage their healthcare needs more conveniently."
+    "packages": [
+      "essential-health-tests",
+      "swasthya-mitra-basic",
+      "fever-panel-basic",
+      "vitamin-d-b12-combo"
+    ],
+    "process": {
+      "heading": "Booking Inquiry Steps for Rajpura",
+      "steps": [
+        {
+          "title": "Call Helpline",
+          "description": "Verify Banur-corridor availability via +91 9914899300."
+        },
+        {
+          "title": "Slot Confirmation",
+          "description": "Lock an approved time only after coordinator confirmation."
+        },
+        {
+          "title": "Partner Processing",
+          "description": "Specimens are routed to an affiliate testing lab."
+        },
+        {
+          "title": "Mobile Delivery",
+          "description": "View completed lab PDFs directly on WhatsApp."
+        }
       ]
-    }
-  ],
-
-  nearbyAreas: [
-    "Urban Estate",
-    "Model Town",
-    "Tripuri",
-    "Rajpura Road",
-    "Sanaur Road",
-    "Lower Mall",
-    "New Lal Bagh Colony",
-    "Patiala City Centre"
-  ],
-
-  testimonials: [
-    {
-      name: "Jaspreet Kaur",
-      review:
-        "Booked a full body health checkup from Urban Estate. Sample collection was smooth and reports arrived quickly."
     },
-    {
-      name: "Arvind Sharma",
-      review:
-        "Affordable blood testing service in Patiala with professional staff and accurate reports."
-    },
-    {
-      name: "Gurmeet Singh",
-      review:
-        "Very convenient for elderly family members. Home collection saved us a hospital visit."
-    }
-  ],
-
-  faq: [
-    {
-      question: "Which areas of Patiala are covered for home sample collection?",
-      answer:
-        "We provide doorstep blood sample collection across Urban Estate, Model Town, Tripuri, Rajpura Road, Sanaur Road, Lower Mall, New Lal Bagh Colony, Patiala City Centre, and surrounding areas."
-    },
-    {
-      question: "Can I book a blood test online in Patiala?",
-      answer:
-        "Yes, patients can schedule blood tests online or by phone and choose a convenient home sample collection time."
-    },
-    {
-      question: "Which health checkups are most popular in Patiala?",
-      answer:
-        "Full Body Checkups, Diabetes Screening, CBC Tests, Thyroid Profiles, Vitamin D Tests, Lipid Profiles, and HbA1c Tests are commonly booked."
-    },
-    {
-      question: "Do students in Patiala book diagnostic tests?",
-      answer:
-        "Yes, students can book routine blood tests, vitamin deficiency screening, and preventive health checkups."
-    },
-    {
-      question: "Can I schedule a weekend sample collection?",
-      answer:
-        "Availability may vary. Our team can help arrange a convenient appointment based on available collection slots."
-    },
-    {
-      question: "Are liver and kidney function tests available?",
-      answer:
-        "Yes, Liver Function Tests and Kidney Function Tests are available and can be scheduled with home sample collection."
-    },
-    {
-      question: "Can I receive reports on my phone?",
-      answer:
-        "Yes, reports can be delivered digitally through WhatsApp, email, and online access."
-    },
-    {
-      question: "Do you provide preventive health packages?",
-      answer:
-        "Yes, comprehensive health packages are available for adults, families, and senior citizens."
-    },
-    {
-      question: "How often should diabetes patients get tested?",
-      answer:
-        "Testing frequency depends on the individual's health condition and medical advice. Regular monitoring is important for diabetes management."
-    },
-    {
-      question: "Is home collection available in Urban Estate?",
-      answer:
-        "Yes, home sample collection is available throughout Urban Estate and nearby localities."
-    },
-    {
-      question: "Can I book tests for my parents living in Patiala?",
-      answer:
-        "Yes, appointments can be scheduled on behalf of family members and senior citizens."
-    },
-    {
-      question: "How quickly are routine reports generated?",
-      answer:
-        "Many routine pathology reports are delivered within 24 hours, depending on the specific test."
-    }
-  ],
-
-
-
-  facts: [
-    {
-      label: "Areas Served",
-      value: "Doorstep Collection Across Patiala"
-    },
-    {
-      label: "Tests Available",
-      value: "Comprehensive Diagnostic Services"
-    },
-    {
-      label: "Collection Service",
-      value: "Home Sample Collection"
-    },
-    {
-      label: "Report Delivery",
-      value: "Online & Mobile Access"
-    }
-  ],
-
-  tags: [
-    "Blood Test in Patiala",
-    "Pathology Lab Patiala",
-    "Diagnostic Centre Patiala",
-    "CBC Test Patiala",
-    "Thyroid Test Patiala",
-    "Home Sample Collection Patiala",
-    "Full Body Checkup Patiala",
-    "Diabetes Test Patiala",
-    "Vitamin D Test Patiala",
-    "Health Checkup Packages Patiala",
-    "Preventive Health Screening Patiala",
-    "Medical Lab Patiala",
-    "Home Blood Test Patiala",
-    "Affordable Lab Tests Patiala",
-    "Diagnostic Services Patiala"
-  ],
-
-  cta: {
-    title: "Book a Blood Test in Patiala Today",
-    description:
-      "Schedule affordable home sample collection anywhere in Patiala and receive reliable pathology reports from Shyam Budget Friendly Labs."
-  },
-
-  author: "Shyam Budget Friendly Labs",
-
-  image: "/locations/patiala.jpg",
-
-  heroTitle:
-    "Affordable Blood Tests & Home Sample Collection in Patiala",
-
-  heroSubtitle:
-    "Book pathology tests from the comfort of your home with convenient sample collection, reliable testing, and fast digital report delivery."
-}
-,{
-  id: 4,
-  slug: "rajpura",
-  city: "Rajpura",
-  state: "Punjab",
-
-  title: "Blood Test in Rajpura",
-
-  shortDescription:
-    "Home sample collection in Rajpura available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
-
-
-
-  hours: SITE_CONFIG.hours,
-
-  areas: [
-    "Rajpura Town",
-    "Patiala Road",
-    "Lalru",
-    "Banur",
-    "Gagan Chowk",
-    "New Grain Market Area",
-    "Derabassi Road",
-    "Rajpura City Centre"
-  ],
-
-  services: [
-    "cbc-test",
-    "thyroid-test-panchkula",
-    "vitamin-d-test-panchkula",
-    "liver-function-test-panchkula",
-    "lipid-profile-test"
-  ],
-
-  seo: {
-    title:
-      "Home Blood Test Services in Rajpura | Fast Reports & Sample Collection",
-
-    description:
-      "Schedule home blood collection in Rajpura for CBC Tests, Thyroid Profiles, Diabetes Screening, Vitamin D Tests, and full body health checkups.",
-
-    keywords: [
+    "healthConditions": [
+      "Diabetes Monitoring",
+      "Thyroid Health Issues",
+      "Vitamin D Deficiency",
+      "Vitamin B12 Deficiency",
+      "High Cholesterol",
+      "Anemia Detection",
+      "Liver Function Disorders",
+      "Kidney Health Concerns"
+    ],
+    "whoShouldGetTested": [
+      "Industrial Workers",
+      "Working Professionals",
+      "Senior Citizens",
+      "Women Seeking Preventive Care",
+      "Individuals with Lifestyle Diseases",
+      "Patients Requiring Routine Monitoring",
+      "Families Seeking Preventive Care",
+      "Fitness & Wellness Enthusiasts"
+    ],
+    "popularSearches": [
       "Blood Test in Rajpura",
       "CBC Test Rajpura",
       "Thyroid Test Rajpura",
@@ -1117,1823 +726,1169 @@ At Shyam Budget Friendly Labs, we focus on affordable pricing, dependable diagno
       "Full Body Checkup Rajpura",
       "Home Blood Collection Rajpura",
       "Diagnostic Centre Rajpura"
-    ]
-  },
-
-  overview: {
-    heading:
-      "Affordable Blood Tests & Home Sample Collection in Rajpura",
-
-    paragraphs: [
-      `Rajpura has rapidly evolved into a growing residential, industrial, and commercial town connecting major cities such as Chandigarh, Patiala, and Ambala. The area's expanding workforce and residential communities have created a growing need for accessible healthcare and diagnostic services.
-
-Working professionals, factory employees, business owners, students, and families increasingly rely on preventive blood testing to monitor common health concerns including diabetes, thyroid disorders, cholesterol imbalance, liver health, kidney function, and vitamin deficiencies. Routine screening can help identify potential health concerns early and support timely medical care.`,
-
-      `Rajpura has emerged as one of Punjab's growing residential and industrial towns due to its strategic location between Chandigarh, Patiala, and Ambala. The city's expanding infrastructure, industrial development, educational institutions, commercial activity, and residential communities have increased demand for accessible healthcare and diagnostic services.
-
-A large number of working professionals, factory employees, business owners, students, and families reside in Rajpura and nearby areas. As awareness about preventive healthcare continues to improve, more residents are choosing routine blood testing and health screening services to monitor chronic conditions and maintain long-term wellness.
-
-Shyam Budget Friendly Labs provides affordable pathology testing services throughout Rajpura, helping patients access reliable diagnostics without the inconvenience of traveling to larger cities. Our doorstep blood sample collection service allows patients to schedule tests from home and receive reports digitally through convenient channels.
-
-Patients frequently book CBC Tests, HbA1c Diabetes Screening, Thyroid Profiles, Vitamin D Tests, Vitamin B12 Tests, Lipid Profiles, Liver Function Tests, Kidney Function Tests, Blood Sugar Tests, and Full Body Health Checkups. These investigations support monitoring of common health concerns including diabetes, thyroid disorders, cholesterol abnormalities, nutritional deficiencies, and organ-related health conditions.
-
-Home sample collection is especially convenient for elderly patients, busy professionals, industrial workers, and individuals recovering from illness. Our trained collection professionals follow appropriate hygiene and safety practices while providing a comfortable sample collection experience.
-
-Shyam Budget Friendly Labs is committed to making quality diagnostic testing affordable and accessible for residents across Rajpura, Lalru, Banur, Patiala Road, Gagan Chowk, and nearby communities. Through dependable pathology services, convenient doorstep collection, and timely digital reporting, we help patients take proactive steps toward better health management.`
     ],
-
-    highlights: [
-      "Convenient Home Sample Collection",
-      "Ideal for Industrial Workers",
-      "Affordable Preventive Screening",
-      "Comprehensive Health Checkups",
-      "Comprehensive Lab Tests Available",
-      "Doorstep Sample Pickup",
-      "Online & WhatsApp Reports",
-      "Coverage Across Rajpura & Nearby Areas"
-    ]
-  },
-
-  popularTests: {
-    heading: "Popular Blood Tests in Rajpura",
-
-    test: [
-      "CBC Blood Test Rajpura",
-      "Full Body Checkup Rajpura",
-      "HbA1c Test Rajpura",
-      "Vitamin D Test Rajpura",
-      "Thyroid Profile Rajpura",
-      "Lipid Profile Rajpura",
-      "Kidney Function Test Rajpura",
-      "Liver Function Test Rajpura",
-      "Blood Sugar Test Rajpura",
-      "Vitamin B12 Test Rajpura"
-    ]
-  },
-
-  packages: [
-    "mega-health-checkup-advance-package",
-    "swasthya-mitra-basic",
-    "health-checkup-camp",
-    "lipid-profile-test",
-    "fasting-blood-sugar",
-    "vitamin-d3-vitamin-b12-screening",
-    "senior-citizen-female-package",
-    "home-sample-collection"
-  ],
-
-  process: {
-    heading: "How to Get a Blood Test in Rajpura",
-
-    steps: [
+    "sections": [
       {
-        title: "Book Your Test",
-        description:
-          "Book pathology tests from the comfort of your home with convenient sample collection and reliable diagnostic testing."
-      },
-      {
-        title: "Schedule Home Collection",
-        description:
-          "Choose a convenient collection time for blood tests across Rajpura, including Rajpura Town, Gagan Chowk, Patiala Road, and nearby areas."
-      },
-      {
-        title: "Sample Collection",
-        description:
-          "Trained collection professionals follow appropriate safety and hygiene standards during every home sample collection visit."
-      },
-      {
-        title: "Receive Digital Reports",
-        description:
-          "Receive pathology reports through WhatsApp, email, and online access for convenient viewing."
+        "title": "Banur Highway Commuters",
+        "content": [
+          "Working professionals travelling along NH-7 into Zirakpur or Panchkula can plan an early morning walk-in draw and receive PDF reports online."
+        ]
       }
-    ]
+    ],
+    "nearbyAreas": [
+      "Rajpura Town",
+      "Patel Nagar",
+      "Dalima Vihar",
+      "Focal Point Rajpura",
+      "Banur Highway",
+      "Ambala Road"
+    ],
+    "testimonials": [],
+    "faq": [
+      {
+        "question": "Do technicians patrol Patel Nagar Rajpura daily?",
+        "answer": "No daily patrol operates in Rajpura; visits happen strictly on prior request."
+      },
+      {
+        "question": "Can Focal Point employees drop samples on their Tricity commute?",
+        "answer": "Yes, walk-in drop-offs run 8 AM–5 PM at Sector 21 Panchkula."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Rajpura Access",
+        "value": "Prior request via NH-7"
+      },
+      {
+        "label": "Highway Span",
+        "value": "~40 km via Banur"
+      },
+      {
+        "label": "Verification",
+        "value": "+91 9914899300"
+      },
+      {
+        "label": "Open Hours",
+        "value": "8 AM – 5 PM (All Days)"
+      }
+    ],
+    "tags": [
+      "Blood Test in Rajpura",
+      "Pathology Lab Rajpura",
+      "Diagnostic Centre Rajpura",
+      "CBC Test Rajpura",
+      "Thyroid Test Rajpura",
+      "Home Sample Collection Rajpura",
+      "Full Body Checkup Rajpura",
+      "Diabetes Test Rajpura",
+      "Vitamin D Test Rajpura",
+      "Health Checkup Packages Rajpura",
+      "Preventive Health Screening Rajpura",
+      "Medical Lab Rajpura",
+      "Home Blood Test Rajpura",
+      "Affordable Lab Tests Rajpura",
+      "Diagnostic Services Rajpura"
+    ],
+    "cta": {
+      "title": "Check Rajpura Route Status Today",
+      "description": "Speak with +91 9914899300 to confirm whether a collection visit can cover Rajpura."
+    },
+    "author": "Shyam Budget Friendly Labs",
+    "image": "/locations/rajpura.jpg",
+    "heroTitle": "Blood Test Inquiries Along Rajpura & Banur",
+    "heroSubtitle": "Rajpura connects to Panchkula via Banur–Zirakpur (~40 km). Home collection is not automatic and requires advance telephone clearance.",
+    "whyChoose": {
+      "features": [
+        {
+          "title": "Honest Corridor Policy",
+          "description": "Rajpura requests are verified case by case rather than auto-promised.",
+          "icon": "check"
+        },
+        {
+          "title": "Affordable Tariffs",
+          "description": "Published rates apply cleanly across tests ordered.",
+          "icon": "activity"
+        },
+        {
+          "title": "Direct Support",
+          "description": "Fast answers over WhatsApp or voice call.",
+          "icon": "clock"
+        }
+      ]
+    }
   },
-
-  healthConditions: [
-    "Diabetes Monitoring",
-    "Thyroid Health Issues",
-    "Vitamin D Deficiency",
-    "Vitamin B12 Deficiency",
-    "High Cholesterol",
-    "Anemia Detection",
-    "Liver Function Disorders",
-    "Kidney Health Concerns"
-  ],
-
-  whoShouldGetTested: [
-    "Industrial Workers",
-    "Working Professionals",
-    "Senior Citizens",
-    "Women Seeking Preventive Care",
-    "Individuals with Lifestyle Diseases",
-    "Patients Requiring Routine Monitoring",
-    "Families Seeking Preventive Care",
-    "Fitness & Wellness Enthusiasts"
-  ],
-
-  popularSearches: [
-    "Blood Test in Rajpura",
-    "CBC Test Rajpura",
-    "Thyroid Test Rajpura",
-    "Diabetes Test Rajpura",
-    "Vitamin D Test Rajpura",
-    "Full Body Checkup Rajpura",
-    "Home Blood Collection Rajpura",
-    "Diagnostic Centre Rajpura"
-  ],
-
-  sections: [
-    {
-      title: "Professional Pathology Services in Rajpura",
-      content: [
-        "Shyam Budget Friendly Labs provides comprehensive pathology testing services designed for routine health monitoring, disease screening, and preventive healthcare.",
-        "Patients can access a wide range of diagnostic tests including blood investigations, diabetes monitoring, thyroid assessment, cholesterol screening, liver and kidney function testing, and nutritional health evaluation."
+  {
+    "id": 5,
+    "slug": "panchkula",
+    "city": "Panchkula",
+    "state": "Haryana",
+    "title": "Blood Test in Panchkula: Home Collection | Shyam Labs",
+    "shortDescription": "Book blood tests in Panchkula at Booth 199, Sector 21. Affordable CBC (₹200), Thyroid, Lipid, HbA1c, and doorstep sample collection in Panchkula.",
+    "hours": SITE_CONFIG.hours,
+    "areas": [
+      "Sector 21",
+      "Sector 5",
+      "Sector 7",
+      "Sector 8",
+      "Sector 10",
+      "Sector 11",
+      "Sector 12",
+      "Sector 20",
+      "MDC Sector 4",
+      "MDC Sector 5",
+      "Pinjore",
+      "Kalka"
+    ],
+    "services": [
+      "home-sample-collection"
+    ],
+    "seo": {
+      "title": "Blood Test in Panchkula: Home Collection | Shyam Labs",
+      "description": "Book diagnostic blood tests in Panchkula at Booth 199, Sector 21. Affordable CBC (₹200), Thyroid, Lipid, HbA1c & doorstep collection in Panchkula & Tricity.",
+      "keywords": [
+        "Blood Test in Panchkula",
+        "CBC Test in Panchkula",
+        "Thyroid Test in Panchkula",
+        "Vitamin D Test in Panchkula",
+        "HbA1c Test Panchkula",
+        "Lipid Profile Panchkula",
+        "Home Sample Collection Panchkula",
+        "Diagnostic Centre Panchkula Sector 21",
+        "Pathology Lab in Panchkula"
       ]
     },
-
-    {
-      title: "Convenient Home Sample Collection Across Rajpura",
-      content: [
-        "Home blood collection services allow patients to schedule diagnostic testing without visiting a laboratory. This service is especially useful for elderly individuals, busy professionals, industrial workers, and patients recovering from illness.",
-        "Our trained collection team follows appropriate safety and hygiene standards to provide a comfortable and convenient sample collection experience."
+    "overview": {
+      "heading": "Diagnostic Blood Tests & Home Sample Collection in Panchkula",
+      "paragraphs": [
+        "Shyam Budget Friendly Labs operates its central collection centre at Booth No. 199, Sector 21, Panchkula (Near Doon Public School, 134117). We provide transparent pricing, professional sample collection, and convenient digital report delivery on WhatsApp for individuals, families, and senior citizens throughout Panchkula.",
+        "Our Sector 21 centre is open daily (including Sunday) from 08:00 AM to 05:00 PM for walk-in sample submission. For patients who prefer testing at home, we provide dedicated doorstep phlebotomy across Panchkula (with home collection in Chandigarh, Mohali, and Zirakpur available on request). Samples are collected and processed at a partner laboratory.",
+        "Most requested diagnostic blood tests in Panchkula include:\n• Complete Blood Count (CBC) — ₹200 (Measures Hb, RBC, WBC, and Platelet count)\n• Thyroid Profile (T3, T4, TSH) — ₹360 (Screens for hypo- and hyperthyroidism)\n• Lipid Profile (Cholesterol Panel) — ₹450 (Total Cholesterol, HDL, LDL, Triglycerides)\n• Fasting / Postprandial Blood Sugar — ₹49 (Routine glucose screening)\n• HbA1c (3-Month Sugar) — ₹350 (Glycated hemoglobin monitoring)\n• Vitamin D (25-OH) — ₹450 & Vitamin B12 — ₹400 (Nutritional deficiency assessment)\n• Kidney Function Test (KFT) — ₹500 & Liver Function Test (LFT) — ₹350\n• Rapid Fever Screening: Malaria MP Antigen (₹150), Widal (₹200), and Typhidot (₹400)",
+        "Booking your test is straightforward: call or WhatsApp us at +91 9914899300 to choose your test and select a convenient morning home collection time slot. Digital pathology reports are delivered directly to your WhatsApp and email typically within 24 hours."
+      ],
+      "highlights": [
+        "Booth 199, Sector 21 Panchkula",
+        "Doorstep Home Sample Collection",
+        "Routine Tests Starting at ₹49",
+        "Same-Day Digital Reports on WhatsApp",
+        "Ideal for Senior Citizens & Families",
+        "Partner Laboratory Processing"
       ]
     },
-
-    {
-      title: "Preventive Health Screening for Rajpura Families",
-      content: [
-        "Routine health checkups can help identify potential medical conditions before symptoms become severe. Preventive diagnostics support early detection and informed healthcare decisions.",
-        "Our health packages include blood sugar testing, thyroid screening, liver and kidney function evaluation, cholesterol monitoring, and vitamin deficiency assessment."
+    "popularTests": {
+      "heading": "Popular Blood Tests in Panchkula",
+      "test": [
+        "cbc-test",
+        "hba1c-test",
+        "vitamin-d-test",
+        "thyroid-profile-test",
+        "lipid-profile",
+        "kidney-function-test",
+        "liver-function-test",
+        "blood-sugar-test",
+        "vitamin-b12-test",
+        "urine-examination"
       ]
     },
-
-    {
-      title: "Why Rajpura Residents Choose Shyam Budget Friendly Labs",
-      content: [
-        "Patients choose our diagnostic services for affordable pricing, dependable reporting, convenient home collection, and responsive customer support.",
-        "We focus on delivering accessible diagnostic services while making healthcare more convenient for families and individuals throughout Rajpura."
+    "packages": [
+      "swasthya-mitra-premium-package",
+      "senior-citizen-male-package",
+      "senior-citizen-female-package",
+      "swasthya-mitra-basic",
+      "vitamin-d-b12-combo",
+      "executive-full-body-checkup"
+    ],
+    "process": {
+      "heading": "How to Get a Blood Test in Panchkula",
+      "steps": [
+        {
+          "title": "Book Your Test",
+          "description": "Book pathology tests from the comfort of your home with convenient sample collection and reliable diagnostic testing."
+        },
+        {
+          "title": "Schedule Home Collection",
+          "description": "Choose a convenient collection time for blood tests from sectors across Panchkula and nearby localities."
+        },
+        {
+          "title": "Sample Collection",
+          "description": "Trained collection professionals follow appropriate safety and hygiene standards during every home sample collection visit."
+        },
+        {
+          "title": "Receive Digital Reports",
+          "description": "Receive pathology reports through WhatsApp, email, and secure online access for convenient viewing."
+        }
       ]
-    }
-  ],
-
-  nearbyAreas: [
-    "Rajpura Town",
-    "Patiala Road",
-    "Lalru",
-    "Banur",
-    "Gagan Chowk",
-    "New Grain Market Area",
-    "Derabassi Road",
-    "Rajpura City Centre"
-  ],
-
-  testimonials: [
-    {
-      name: "Sandeep Kumar",
-      review:
-        "Very convenient home collection service in Rajpura. Reports were accurate and delivered on time."
     },
-    {
-      name: "Ritu Arora",
-      review:
-        "Booked a thyroid test package for my parents. Professional staff and smooth experience."
-    },
-    {
-      name: "Navdeep Singh",
-      review:
-        "Affordable pricing and excellent support. One of the most reliable pathology services in Rajpura."
-    }
-  ],
-
-  faq: [
-    {
-      question: "Do you provide blood test services throughout Rajpura?",
-      answer:
-        "Yes, we offer diagnostic services across Rajpura and nearby localities including Lalru, Banur, Patiala Road, and surrounding areas."
-    },
-    {
-      question: "Can industrial workers in Rajpura book health checkups?",
-      answer:
-        "Yes, employees working in industrial areas can book preventive health screening packages and routine diagnostic tests."
-    },
-    {
-      question: "Which blood tests are commonly booked in Rajpura?",
-      answer:
-        "CBC, HbA1c, Thyroid Profile, Vitamin D, Lipid Profile, Blood Sugar Tests, and Full Body Checkups are among the most requested tests."
-    },
-    {
-      question: "Is home sample collection available near Gagan Chowk?",
-      answer:
-        "Yes, our collection service covers Gagan Chowk and nearby residential and commercial areas."
-    },
-    {
-      question: "Do you offer cholesterol screening?",
-      answer:
-        "Yes, Lipid Profile testing is available and can be scheduled with home sample collection."
-    },
-    {
-      question: "Can multiple tests be done with a single sample collection visit?",
-      answer:
-        "Yes, several compatible tests can be booked together during one scheduled home collection appointment."
-    },
-    {
-      question: "Are reports delivered online?",
-      answer:
-        "Yes, reports can be shared digitally through WhatsApp, email, and online access."
-    },
-    {
-      question: "Do senior citizens use home collection services in Rajpura?",
-      answer:
-        "Yes, many elderly patients prefer doorstep blood collection because it reduces the need for unnecessary travel."
-    },
-    {
-      question: "Are preventive health packages available?",
-      answer:
-        "Yes, preventive screening packages are available for individuals, families, working professionals, and senior citizens."
-    },
-    {
-      question: "Can I book a vitamin deficiency screening package?",
-      answer:
-        "Yes, Vitamin D and Vitamin B12 testing can be booked through available diagnostic packages and individual tests."
-    },
-    {
-      question: "How quickly can I get my blood sample collected?",
-      answer:
-        "Appointments are scheduled according to availability, with flexible timing options for home sample collection."
-    },
-    {
-      question: "Why do patients choose Shyam Budget Friendly Labs in Rajpura?",
-      answer:
-        "Patients value our affordable pricing, reliable reports, convenient home collection, professional service, and responsive support."
-    }
-  ],
-
-
-
-  facts: [
-    {
-      label: "Areas Served",
-      value: "Rajpura & Nearby Towns"
-    },
-    {
-      label: "Tests Available",
-      value: "Comprehensive Lab Tests"
-    },
-    {
-      label: "Collection Service",
-      value: "Doorstep Sample Collection"
-    },
-    {
-      label: "Report Delivery",
-      value: "Online & WhatsApp Delivery"
-    }
-  ],
-
-  tags: [
-    "Blood Test in Rajpura",
-    "Pathology Lab Rajpura",
-    "Diagnostic Centre Rajpura",
-    "CBC Test Rajpura",
-    "Thyroid Test Rajpura",
-    "Home Sample Collection Rajpura",
-    "Full Body Checkup Rajpura",
-    "Diabetes Test Rajpura",
-    "Vitamin D Test Rajpura",
-    "Health Checkup Packages Rajpura",
-    "Preventive Health Screening Rajpura",
-    "Medical Lab Rajpura",
-    "Home Blood Test Rajpura",
-    "Affordable Lab Tests Rajpura",
-    "Diagnostic Services Rajpura"
-  ],
-
-  cta: {
-    title: "Book a Blood Test in Rajpura Today",
-    description:
-      "Schedule affordable home sample collection anywhere in Rajpura and receive reliable pathology reports from Shyam Budget Friendly Labs."
-  },
-
-  author: "Shyam Budget Friendly Labs",
-
-  image: "/locations/rajpura.jpg",
-
-  heroTitle:
-    "Affordable Blood Tests & Home Sample Collection in Rajpura",
-
-  heroSubtitle:
-    "Book pathology tests from the comfort of your home with convenient sample collection, reliable testing, and fast digital report delivery."
-},
-{
-  id: 5,
-  slug: "panchkula",
-  city: "Panchkula",
-  state: "Haryana",
-
-  title: "Blood Test in Panchkula: Home Collection | Shyam Labs",
-
-  shortDescription:
-    "Book blood tests in Panchkula at Booth 199, Sector 21. Affordable CBC (₹200), Thyroid, Lipid, HbA1c, and doorstep sample collection in Panchkula.",
-
-  hours: SITE_CONFIG.hours,
-
-  areas: [
-    "Sector 21",
-    "Sector 5",
-    "Sector 7",
-    "Sector 8",
-    "Sector 10",
-    "Sector 11",
-    "Sector 12",
-    "Sector 20",
-    "MDC Sector 4",
-    "MDC Sector 5",
-    "Pinjore",
-    "Kalka"
-  ],
-
-  services: [
-    "cbc-test",
-    "thyroid-profile-test",
-    "lipid-profile",
-    "blood-sugar-test",
-    "hba1c-test",
-    "vitamin-d-test",
-    "vitamin-b12-test",
-    "kidney-function-test",
-    "liver-function-test",
-    "mp-antigen-test",
-    "widal-test",
-    "typhidot-test",
-    "urine-examination"
-  ],
-
-  seo: {
-    title:
-      "Blood Test in Panchkula: Home Collection | Shyam Labs",
-
-    description:
-      "Book diagnostic blood tests in Panchkula at Booth 199, Sector 21. Affordable CBC (₹200), Thyroid, Lipid, HbA1c & doorstep collection in Panchkula & Tricity.",
-
-    keywords: [
+    "healthConditions": [
+      "Diabetes Monitoring",
+      "Thyroid Disorders",
+      "Vitamin D Deficiency",
+      "Vitamin B12 Deficiency",
+      "High Cholesterol",
+      "Anemia Detection",
+      "Liver Function Assessment",
+      "Kidney Health Monitoring",
+      "Heart Health Screening",
+      "Preventive Wellness Monitoring"
+    ],
+    "whoShouldGetTested": [
+      "Working Professionals",
+      "Corporate Employees",
+      "Senior Citizens",
+      "Students",
+      "Women Seeking Preventive Care",
+      "Fitness Enthusiasts",
+      "Patients with Diabetes",
+      "Patients with Thyroid Disorders",
+      "Individuals with Family Health Risks",
+      "People Seeking Annual Health Checkups"
+    ],
+    "popularSearches": [
       "Blood Test in Panchkula",
       "CBC Test in Panchkula",
       "Thyroid Test in Panchkula",
       "Vitamin D Test in Panchkula",
       "HbA1c Test Panchkula",
-      "Lipid Profile Panchkula",
-      "Home Sample Collection Panchkula",
-      "Diagnostic Centre Panchkula Sector 21",
-      "Pathology Lab in Panchkula"
-    ]
-  },
-
-  overview: {
-    heading:
-      "Diagnostic Blood Tests & Home Sample Collection in Panchkula",
-
-    paragraphs: [
-      `Shyam Budget Friendly Labs operates its central collection centre at Booth No. 199, Sector 21, Panchkula (Near Doon Public School, 134117). We provide transparent pricing, professional sample collection, and convenient digital report delivery on WhatsApp for individuals, families, and senior citizens throughout Panchkula.`,
-
-      `Our Sector 21 centre is open daily (including Sunday) from 08:00 AM to 05:00 PM for walk-in sample submission. For patients who prefer testing at home, we provide dedicated doorstep phlebotomy across Panchkula (with home collection in Chandigarh, Mohali, and Zirakpur available on request). Samples are collected and processed at a partner laboratory.`,
-
-      `Most requested diagnostic blood tests in Panchkula include:
-• Complete Blood Count (CBC) — ₹200 (Measures Hb, RBC, WBC, and Platelet count)
-• Thyroid Profile (T3, T4, TSH) — ₹360 (Screens for hypo- and hyperthyroidism)
-• Lipid Profile (Cholesterol Panel) — ₹450 (Total Cholesterol, HDL, LDL, Triglycerides)
-• Fasting / Postprandial Blood Sugar — ₹49 (Routine glucose screening)
-• HbA1c (3-Month Sugar) — ₹350 (Glycated hemoglobin monitoring)
-• Vitamin D (25-OH) — ₹450 & Vitamin B12 — ₹400 (Nutritional deficiency assessment)
-• Kidney Function Test (KFT) — ₹500 & Liver Function Test (LFT) — ₹350
-• Rapid Fever Screening: Malaria MP Antigen (₹150), Widal (₹200), and Typhidot (₹400)`,
-
-      `Booking your test is straightforward: call or WhatsApp us at +91 9914899300 to choose your test and select a convenient morning home collection time slot. Digital pathology reports are delivered directly to your WhatsApp and email typically within 24 hours.`
-    ],
-
-    highlights: [
-      "Booth 199, Sector 21 Panchkula",
-      "Doorstep Home Sample Collection",
-      "Routine Tests Starting at ₹49",
-      "Same-Day Digital Reports on WhatsApp",
-      "Ideal for Senior Citizens & Families",
-      "Partner Laboratory Processing"
-    ]
-  },
-
-  popularTests: {
-    heading: "Popular Blood Tests in Panchkula",
-
-    test: [
-      "CBC Blood Test Panchkula",
       "Full Body Checkup Panchkula",
-      "HbA1c Test Panchkula",
+      "Home Sample Collection Panchkula",
+      "Diagnostic Lab Near Me Panchkula"
+    ],
+    "sections": [
+      {
+        "title": "Diagnostic Testing Services Across Panchkula",
+        "content": [
+          "Residents across Panchkula can access Shyam Budget Friendly Labs for routine and preventive diagnostic testing.",
+          "We provide pathology services designed for working professionals, families, senior citizens, and patients requiring regular health monitoring."
+        ]
+      },
+      {
+        "title": "Doorstep Blood Collection in Panchkula",
+        "content": [
+          "Our home sample collection service allows patients to schedule blood tests without visiting a diagnostic centre.",
+          "Trained collection professionals follow appropriate hygiene and safety standards during every collection visit."
+        ]
+      },
+      {
+        "title": "Preventive Health Screening for Panchkula Residents",
+        "content": [
+          "Preventive health checkups can help identify potential health concerns before symptoms become severe.",
+          "Our health packages include tests for diabetes, thyroid disorders, cholesterol levels, liver function, kidney function, and nutritional deficiencies."
+        ]
+      },
+      {
+        "title": "Why Panchkula Patients Choose Shyam Labs",
+        "content": [
+          "Affordable pricing, dependable reporting, professional sample collection, and responsive customer support make our diagnostic services convenient for individuals and families.",
+          "Our focus on accessibility and quality healthcare helps patients receive timely diagnostic information without unnecessary travel."
+        ]
+      }
+    ],
+    "nearbyAreas": [
+      "Sector 5",
+      "Sector 7",
+      "Sector 8",
+      "Sector 10",
+      "Sector 11",
+      "Sector 12",
+      "MDC Sector 4",
+      "MDC Sector 5",
+      "Peer Muchalla",
+      "Kalka",
+      "Pinjore",
+      "Sector 20"
+    ],
+    "testimonials": [],
+    "faq": [
+      {
+        "question": "Do you provide home sample collection across Panchkula?",
+        "answer": "Yes, we provide doorstep blood sample collection throughout Panchkula and nearby localities."
+      },
+      {
+        "question": "Which sectors in Panchkula are covered?",
+        "answer": "We serve Sector 5, Sector 7, Sector 8, Sector 10, Sector 11, Sector 12, MDC, Peer Muchalla, Kalka, Pinjore, Sector 20, and surrounding areas."
+      },
+      {
+        "question": "Which blood tests are commonly booked in Panchkula?",
+        "answer": "CBC, Thyroid Profile, HbA1c, Vitamin D, Vitamin B12, Lipid Profile, Blood Sugar Tests, and Full Body Checkups are among the most requested tests."
+      },
+      {
+        "question": "Can I schedule a blood test online in Panchkula?",
+        "answer": "Yes, patients can schedule blood tests online or by phone and select a convenient home collection time."
+      },
+      {
+        "question": "Do you offer diabetes screening packages?",
+        "answer": "Yes, diabetes screening can include blood sugar testing and HbA1c evaluation through available diagnostic packages."
+      },
+      {
+        "question": "Are thyroid profile tests available?",
+        "answer": "Yes, thyroid testing including T3, T4, and TSH assessment is available."
+      },
+      {
+        "question": "Do working professionals use home collection services?",
+        "answer": "Yes, many professionals prefer early morning home collection appointments before office hours."
+      },
+      {
+        "question": "Can senior citizens book blood tests from home?",
+        "answer": "Yes, doorstep collection is particularly convenient for elderly patients and individuals who prefer to avoid unnecessary travel."
+      },
+      {
+        "question": "How are pathology reports delivered?",
+        "answer": "Reports are delivered digitally through WhatsApp, email, and secure online access."
+      },
+      {
+        "question": "Do you offer preventive health checkup packages?",
+        "answer": "Yes, affordable preventive health packages are available for adults, families, women, and senior citizens."
+      },
+      {
+        "question": "Can multiple family members be tested during one visit?",
+        "answer": "Yes, samples for multiple family members can be collected during a single scheduled appointment."
+      },
+      {
+        "question": "How quickly are routine pathology reports available?",
+        "answer": "Many routine pathology reports are delivered within 24 hours depending on the selected tests."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Collection Centre",
+        "value": "Booth 199, Sector 21"
+      },
+      {
+        "label": "Hours",
+        "value": "08:00 AM – 05:00 PM Daily"
+      },
+      {
+        "label": "Home Collection",
+        "value": "Available in Panchkula"
+      },
+      {
+        "label": "Report Delivery",
+        "value": "WhatsApp & Email"
+      }
+    ],
+    "tags": [
+      "Blood Test in Panchkula",
+      "Pathology Lab Panchkula",
+      "Diagnostic Centre Panchkula",
+      "CBC Test Panchkula",
+      "Thyroid Test Panchkula",
+      "Home Sample Collection Panchkula",
+      "Full Body Checkup Panchkula",
+      "Diabetes Test Panchkula",
       "Vitamin D Test Panchkula",
-      "Thyroid Profile Panchkula",
+      "Vitamin B12 Test Panchkula",
       "Lipid Profile Panchkula",
       "Kidney Function Test Panchkula",
       "Liver Function Test Panchkula",
-      "Blood Sugar Test Panchkula",
-      "Vitamin B12 Test Panchkula"
-    ]
+      "Health Checkup Packages Panchkula",
+      "Preventive Health Screening Panchkula",
+      "Medical Lab Panchkula"
+    ],
+    "cta": {
+      "title": "Book a Blood Test in Panchkula Today",
+      "description": "Visit Booth No. 199, Sector 21, Panchkula or schedule doorstep sample collection across Panchkula. Tests are processed at a partner laboratory."
+    },
+    "author": "Shyam Budget Friendly Labs",
+    "image": "/locations/panchkula.jpg",
+    "heroTitle": "Affordable Blood Tests & Home Sample Collection in Panchkula",
+    "heroSubtitle": "Book pathology tests from the comfort of your home with convenient sample collection, reliable testing, and fast digital report delivery."
   },
-
-  packages: [
-    "senior-citizen-male-package",
-    "senior-citizen-female-package",
-  
-    "swasthya-mitra-basic",
-    "lipid-profile-test",
-    "vitamin-d-b12-combo",
-    "fasting-blood-sugar",
-    "home-sample-collection"
-  ],
-
-  process: {
-    heading: "How to Get a Blood Test in Panchkula",
-
-    steps: [
-      {
-        title: "Book Your Test",
-        description:
-          "Book pathology tests from the comfort of your home with convenient sample collection and reliable diagnostic testing."
-      },
-      {
-        title: "Schedule Home Collection",
-        description:
-          "Choose a convenient collection time for blood tests from sectors across Panchkula and nearby localities."
-      },
-      {
-        title: "Sample Collection",
-        description:
-          "Trained collection professionals follow appropriate safety and hygiene standards during every home sample collection visit."
-      },
-      {
-        title: "Receive Digital Reports",
-        description:
-          "Receive pathology reports through WhatsApp, email, and secure online access for convenient viewing."
-      }
-    ]
-  },
-
-  healthConditions: [
-    "Diabetes Monitoring",
-    "Thyroid Disorders",
-    "Vitamin D Deficiency",
-    "Vitamin B12 Deficiency",
-    "High Cholesterol",
-    "Anemia Detection",
-    "Liver Function Assessment",
-    "Kidney Health Monitoring",
-    "Heart Health Screening",
-    "Preventive Wellness Monitoring"
-  ],
-
-  whoShouldGetTested: [
-    "Working Professionals",
-    "Corporate Employees",
-    "Senior Citizens",
-    "Students",
-    "Women Seeking Preventive Care",
-    "Fitness Enthusiasts",
-    "Patients with Diabetes",
-    "Patients with Thyroid Disorders",
-    "Individuals with Family Health Risks",
-    "People Seeking Annual Health Checkups"
-  ],
-
-  popularSearches: [
-    "Blood Test in Panchkula",
-    "CBC Test in Panchkula",
-    "Thyroid Test in Panchkula",
-    "Vitamin D Test in Panchkula",
-    "HbA1c Test Panchkula",
-    "Full Body Checkup Panchkula",
-    "Home Sample Collection Panchkula",
-    "Diagnostic Lab Near Me Panchkula"
-  ],
-
-  sections: [
-    {
-      title: "Diagnostic Testing Services Across Panchkula",
-      content: [
-        "Residents across Panchkula can access Shyam Budget Friendly Labs for routine and preventive diagnostic testing.",
-        "We provide pathology services designed for working professionals, families, senior citizens, and patients requiring regular health monitoring."
+  {
+    "id": 6,
+    "slug": "mohali",
+    "city": "Mohali",
+    "state": "Punjab",
+    "title": "Blood Test in Mohali",
+    "shortDescription": "Home sample collection in Mohali available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
+    "hours": SITE_CONFIG.hours,
+    "areas": [
+      "Phase 3B2",
+      "Phase 5",
+      "Phase 7",
+      "Phase 10",
+      "Phase 11",
+      "Sector 68",
+      "Sector 70",
+      "Kharar Road",
+      "Airport Road Mohali"
+    ],
+    "services": [
+      "home-sample-collection"
+    ],
+    "seo": {
+      "title": "Blood Test in Mohali | On-Request Home Collection",
+      "description": "Inquiring about blood testing from Mohali Phases 1–11 or Airport Road? Pickup slots are arranged on request via +91 9914899300.",
+      "keywords": [
+        "Blood Test in Mohali",
+        "Mohali Phase 7 Diagnostic Inquiry",
+        "Thyroid Test Mohali"
       ]
     },
-
-    {
-      title: "Doorstep Blood Collection in Panchkula",
-      content: [
-        "Our home sample collection service allows patients to schedule blood tests without visiting a diagnostic centre.",
-        "Trained collection professionals follow appropriate hygiene and safety standards during every collection visit."
+    "overview": {
+      "heading": "PR-7 Airport Road Access & Mohali Inquiries",
+      "paragraphs": [
+        "IT staff near Quark City and Sector 82–83 alongside households in Phases 3B2, 5, 7, 10, 11, and Sector 70 regularly evaluate diagnostic tariffs across the Tricity.",
+        "We operate zero walk-in desks inside SAS Nagar (Mohali). Instead, motorists travelling along PR-7 Airport Road reach our Panchkula counter in roughly 20 to 25 minutes.",
+        "Doorstep sampling in Mohali phases is arranged strictly on prior request. Ping +91 9914899300 beforehand to verify whether an early-morning phlebotomist slot fits your phase before beginning an overnight fast."
+      ],
+      "highlights": [
+        "PR-7 / Airport Rd Link",
+        "SAS Nagar On Request",
+        "Zero Mohali Storefront",
+        "WhatsApp Reports"
       ]
     },
-
-    {
-      title: "Preventive Health Screening for Panchkula Residents",
-      content: [
-        "Preventive health checkups can help identify potential health concerns before symptoms become severe.",
-        "Our health packages include tests for diabetes, thyroid disorders, cholesterol levels, liver function, kidney function, and nutritional deficiencies."
+    "popularTests": {
+      "heading": "Tests Enquired About by Mohali Residents",
+      "test": [
+        "cbc-test",
+        "thyroid-profile-test",
+        "lipid-profile",
+        "vitamin-d-test",
+        "vitamin-b12-test",
+        "hba1c-test",
+        "liver-function-test",
+        "kidney-function-test"
       ]
     },
-
-    {
-      title: "Why Panchkula Patients Choose Shyam Labs",
-      content: [
-        "Affordable pricing, dependable reporting, professional sample collection, and responsive customer support make our diagnostic services convenient for individuals and families.",
-        "Our focus on accessibility and quality healthcare helps patients receive timely diagnostic information without unnecessary travel."
+    "packages": [
+      "executive-full-body-checkup",
+      "swasthya-mitra-advance",
+      "aarogyam-c-pro",
+      "jaanch-heart-advanced",
+      "women-basic-profile-utsh"
+    ],
+    "process": {
+      "heading": "Scheduling from SAS Nagar",
+      "steps": [
+        {
+          "title": "Message Phase",
+          "description": "Share your Mohali phase or sector on WhatsApp (+91 9914899300)."
+        },
+        {
+          "title": "Slot Reply",
+          "description": "Get confirmation on whether a technician can visit at your time."
+        },
+        {
+          "title": "External Testing",
+          "description": "Tubes are analysed carefully by an affiliate lab partner."
+        },
+        {
+          "title": "PDF Report",
+          "description": "Digital copies reach your inbox within roughly 24 hours."
+        }
       ]
-    }
-  ],
-
-  nearbyAreas: [
-    "Sector 5",
-    "Sector 7",
-    "Sector 8",
-    "Sector 10",
-    "Sector 11",
-    "Sector 12",
-    "MDC Sector 4",
-    "MDC Sector 5",
-    "Peer Muchalla",
-    "Kalka",
-    "Pinjore",
-    "Sector 20"
-  ],
-
-  testimonials: [
-    {
-      name: "Amit Verma",
-      review:
-        "Booked a full body checkup from Sector 10 Panchkula. Collection was on time and reports arrived the same day."
     },
-    {
-      name: "Priya Sharma",
-      review:
-        "Very professional service and affordable pricing. The booking process was simple and convenient."
-    },
-    {
-      name: "Rajesh Gupta",
-      review:
-        "Excellent option for senior citizens. Home sample collection saved us a trip to the diagnostic centre."
-    }
-  ],
-
-  faq: [
-    {
-      question: "Do you provide home sample collection across Panchkula?",
-      answer:
-        "Yes, we provide doorstep blood sample collection throughout Panchkula and nearby localities."
-    },
-    {
-      question: "Which sectors in Panchkula are covered?",
-      answer:
-        "We serve Sector 5, Sector 7, Sector 8, Sector 10, Sector 11, Sector 12, MDC, Peer Muchalla, Kalka, Pinjore, Sector 20, and surrounding areas."
-    },
-    {
-      question: "Which blood tests are commonly booked in Panchkula?",
-      answer:
-        "CBC, Thyroid Profile, HbA1c, Vitamin D, Vitamin B12, Lipid Profile, Blood Sugar Tests, and Full Body Checkups are among the most requested tests."
-    },
-    {
-      question: "Can I schedule a blood test online in Panchkula?",
-      answer:
-        "Yes, patients can schedule blood tests online or by phone and select a convenient home collection time."
-    },
-    {
-      question: "Do you offer diabetes screening packages?",
-      answer:
-        "Yes, diabetes screening can include blood sugar testing and HbA1c evaluation through available diagnostic packages."
-    },
-    {
-      question: "Are thyroid profile tests available?",
-      answer:
-        "Yes, thyroid testing including T3, T4, and TSH assessment is available."
-    },
-    {
-      question: "Do working professionals use home collection services?",
-      answer:
-        "Yes, many professionals prefer early morning home collection appointments before office hours."
-    },
-    {
-      question: "Can senior citizens book blood tests from home?",
-      answer:
-        "Yes, doorstep collection is particularly convenient for elderly patients and individuals who prefer to avoid unnecessary travel."
-    },
-    {
-      question: "How are pathology reports delivered?",
-      answer:
-        "Reports are delivered digitally through WhatsApp, email, and secure online access."
-    },
-    {
-      question: "Do you offer preventive health checkup packages?",
-      answer:
-        "Yes, affordable preventive health packages are available for adults, families, women, and senior citizens."
-    },
-    {
-      question: "Can multiple family members be tested during one visit?",
-      answer:
-        "Yes, samples for multiple family members can be collected during a single scheduled appointment."
-    },
-    {
-      question: "How quickly are routine pathology reports available?",
-      answer:
-        "Many routine pathology reports are delivered within 24 hours depending on the selected tests."
-    }
-  ],
-
-
-
-  facts: [
-    {
-      label: "Areas Served",
-      value: "30+ Panchkula Locations"
-    },
-    {
-      label: "Tests Available",
-      value: "Comprehensive Diagnostic Tests"
-    },
-    {
-      label: "Collection Service",
-      value: "Doorstep Sample Pickup"
-    },
-    {
-      label: "Report Delivery",
-      value: "Online & WhatsApp Reports"
-    }
-  ],
-
-  tags: [
-    "Blood Test in Panchkula",
-    "Pathology Lab Panchkula",
-    "Diagnostic Centre Panchkula",
-    "CBC Test Panchkula",
-    "Thyroid Test Panchkula",
-    "Home Sample Collection Panchkula",
-    "Full Body Checkup Panchkula",
-    "Diabetes Test Panchkula",
-    "Vitamin D Test Panchkula",
-    "Vitamin B12 Test Panchkula",
-    "Lipid Profile Panchkula",
-    "Kidney Function Test Panchkula",
-    "Liver Function Test Panchkula",
-    "Health Checkup Packages Panchkula",
-    "Preventive Health Screening Panchkula",
-    "Medical Lab Panchkula"
-  ],
-
-  cta: {
-    title: "Book a Blood Test in Panchkula Today",
-    description:
-      "Schedule home sample collection anywhere in Panchkula and receive accurate pathology reports from a trusted diagnostic laboratory."
-  },
-
-  author: "Shyam Budget Friendly Labs",
-
-  image: "/locations/panchkula.jpg",
-
-  heroTitle:
-    "Affordable Blood Tests & Home Sample Collection in Panchkula",
-
-  heroSubtitle:
-    "Book pathology tests from the comfort of your home with convenient sample collection, reliable testing, and fast digital report delivery."
-},
-{
-  id: 6,
-  slug: "mohali",
-  city: "Mohali",
-  state: "Punjab",
-
-  title: "Blood Test in Mohali",
-
-  shortDescription:
-    "Home sample collection in Mohali available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
-
- 
-
-  hours: SITE_CONFIG.hours,
-
-  areas: [
-    "Phase 3B2",
-    "Phase 5",
-    "Phase 7",
-    "Phase 10",
-    "Sector 68",
-    "Sector 70",
-    "Aerocity",
-    "Airport Road"
-  ],
-
-  services: [
-    "cbc-test",
-    "thyroid-test-panchkula",
-    "vitamin-d-test-panchkula",
-    "hba1c-test",
-   
-  ],
-
-  seo: {
-    title:
-      "Blood Test in Mohali | Home Sample Collection & Health Checkups",
-
-    description:
-      "Looking for a blood test in Mohali? Shyam Budget Friendly Labs offers affordable pathology services, home sample collection, CBC tests, thyroid tests, diabetes screening, vitamin tests, and full body health checkups with accurate reports.",
-
-    keywords: [
+    "healthConditions": [
+      "Diabetes Monitoring",
+      "Thyroid Disorders",
+      "Vitamin D Deficiency",
+      "Vitamin B12 Deficiency",
+      "High Cholesterol",
+      "Anemia Detection",
+      "Liver Function Assessment",
+      "Kidney Health Monitoring"
+    ],
+    "whoShouldGetTested": [
+      "IT Professionals",
+      "Working Professionals",
+      "Senior Citizens",
+      "Students",
+      "Women",
+      "Fitness Enthusiasts",
+      "Patients with Diabetes",
+      "Individuals Seeking Preventive Healthcare"
+    ],
+    "popularSearches": [
       "Blood Test in Mohali",
-      "CBC Test in Mohali",
-      "Thyroid Test in Mohali",
-      "Vitamin D Test in Mohali",
-      "HbA1c Test in Mohali",
+      "CBC Test Mohali",
+      "Thyroid Test Mohali",
+      "Vitamin D Test Mohali",
+      "HbA1c Test Mohali",
       "Full Body Checkup Mohali",
       "Home Sample Collection Mohali",
       "Diagnostic Lab Near Me Mohali"
-    ]
-  },
-
-  overview: {
-    heading:
-      "Affordable Blood Tests & Home Sample Collection in Mohali",
-
-    paragraphs: [
-      `Mohali, officially known as Sahibzada Ajit Singh Nagar, is one of Punjab's fastest-growing cities and an important part of the Chandigarh Tricity region. The city is home to IT companies, educational institutions, hospitals, business communities, and rapidly expanding residential sectors.
-
-With increasingly busy lifestyles and greater awareness of preventive healthcare, residents are increasingly choosing routine blood testing and annual health checkups to monitor diabetes, thyroid disorders, cholesterol levels, vitamin deficiencies, liver health, kidney function, and overall wellness.
-
-Shyam Budget Friendly Labs supports Mohali residents by providing affordable pathology testing, convenient doorstep sample collection, and timely digital report delivery across major sectors and surrounding areas.`,
-
-      `Mohali has emerged as one of North India's important IT, commercial, educational, and healthcare hubs. The city's growing workforce includes IT professionals, corporate employees, students, entrepreneurs, families, and senior citizens who increasingly prioritize preventive healthcare and regular health screening.
-
-Residents across Phase 3B2, Phase 5, Phase 7, Phase 10, Sector 68, Sector 70, Aerocity, Airport Road, and nearby areas regularly seek convenient access to blood tests and preventive health checkups. Routine diagnostic testing can help monitor common health concerns such as diabetes, thyroid disorders, high cholesterol, vitamin deficiencies, liver disorders, kidney-related conditions, and cardiovascular risk factors.
-
-Shyam Budget Friendly Labs provides reliable pathology services throughout Mohali with affordable pricing and professional home sample collection. Our doorstep collection service allows patients to schedule blood tests from home without unnecessary travel to a diagnostic centre.
-
-Popular investigations include CBC Tests, Thyroid Profiles, Vitamin D Tests, Vitamin B12 Tests, HbA1c Diabetes Screening, Lipid Profiles, Liver Function Tests, Kidney Function Tests, Blood Sugar Tests, and comprehensive Full Body Health Checkups.
-
-Home sample collection is particularly useful for busy professionals, senior citizens, families, and patients who prefer the convenience of testing from home. Trained collection professionals follow appropriate hygiene and safety practices while collecting samples.
-
-At Shyam Budget Friendly Labs, we focus on accurate diagnostics, affordable pricing, professional sample collection, and convenient digital report delivery to help Mohali residents make informed healthcare decisions.`
     ],
-
-    highlights: [
-      "Convenient Home Sample Collection",
-      "Ideal for IT & Corporate Professionals",
-      "Comprehensive Health Screening",
-      "Fast Digital Reports",
-      "35+ Mohali Locations",
-      "Comprehensive Diagnostic Tests",
-      "Doorstep Sample Pickup",
-      "Online & WhatsApp Reports"
-    ]
-  },
-
-  popularTests: {
-    heading: "Popular Blood Tests in Mohali",
-
-    test: [
-      "CBC Blood Test Mohali",
+    "sections": [
+      {
+        "title": "Prior Slot Check for Phases 1–11 & Sectors 66–82",
+        "content": [
+          "Morning availability across SAS Nagar fluctuates by daily schedule. Confirming a slot via WhatsApp ensures punctual sampling."
+        ]
+      }
+    ],
+    "nearbyAreas": [
+      "Phase 3B2",
+      "Phase 5",
+      "Phase 7",
+      "Phase 10",
+      "Phase 11",
+      "Sector 68",
+      "Sector 70",
+      "Kharar Road",
+      "Airport Road Mohali"
+    ],
+    "testimonials": [],
+    "faq": [
+      {
+        "question": "Do you maintain a collection booth near Phase 3B2 or Phase 7?",
+        "answer": "No branch operates inside SAS Nagar; our booth stands in Sector 21, Panchkula."
+      },
+      {
+        "question": "How do Aero City or Sector 70 residents request pickup?",
+        "answer": "Send your sector number and required test names to +91 9914899300 for confirmation."
+      }
+    ],
+    "facts": [
+      {
+        "label": "SAS Nagar Mode",
+        "value": "On prior request"
+      },
+      {
+        "label": "Road Link",
+        "value": "20–25 mins via PR-7"
+      },
+      {
+        "label": "Booking Number",
+        "value": "+91 9914899300"
+      },
+      {
+        "label": "Turnaround",
+        "value": "Typically ~24 hours"
+      }
+    ],
+    "tags": [
+      "Blood Test in Mohali",
+      "Pathology Lab Mohali",
+      "Diagnostic Centre Mohali",
+      "CBC Test Mohali",
+      "Thyroid Test Mohali",
+      "Home Sample Collection Mohali",
       "Full Body Checkup Mohali",
-      "HbA1c Test Mohali",
+      "Diabetes Test Mohali",
       "Vitamin D Test Mohali",
-      "Thyroid Profile Mohali",
+      "Vitamin B12 Test Mohali",
       "Lipid Profile Mohali",
       "Kidney Function Test Mohali",
       "Liver Function Test Mohali",
-      "Blood Sugar Test Mohali",
-      "Vitamin B12 Test Mohali"
-    ]
+      "Health Checkup Packages Mohali",
+      "Preventive Health Screening Mohali",
+      "Medical Lab Mohali"
+    ],
+    "cta": {
+      "title": "Verify a Mohali Slot Before Fasting",
+      "description": "Ping +91 9914899300 on WhatsApp to check on-request pickup timing in Mohali."
+    },
+    "author": "Shyam Budget Friendly Labs",
+    "image": "/locations/mohali.png",
+    "heroTitle": "Diagnostic Testing for Mohali — Visits on Request",
+    "heroSubtitle": "Serving inquiries from Phase 3B2, Phase 7, Phase 11, and IT City Mohali on prior request. Verify availability at +91 9914899300.",
+    "whyChoose": {
+      "features": [
+        {
+          "title": "SAS Nagar Transparency",
+          "description": "No unconfirmed promise of instant pickup without slot verification.",
+          "icon": "check"
+        },
+        {
+          "title": "PR-7 Highway Link",
+          "description": "Rapid drive from Phase 11 and Aero City via Airport Road.",
+          "icon": "shield"
+        },
+        {
+          "title": "Paperless Output",
+          "description": "Share lab PDFs easily with Mohali physicians.",
+          "icon": "clock"
+        }
+      ]
+    }
   },
-
-  packages: [
-  
-    "executive-full-body-checkup",
-    "swasthya-mitra-advance",
-    "lipid-profile-test",
-    "vitamin-d-b12-combo",
-    "hba1c-test",
-    "senior-citizen-male-package",
-    "home-sample-collection"
-  ],
-
-  process: {
-    heading: "How to Get a Blood Test in Mohali",
-
-    steps: [
-      {
-        title: "Book Your Test",
-        description:
-          "Book pathology tests from the comfort of your home with convenient sample collection and fast report delivery."
-      },
-      {
-        title: "Schedule Home Collection",
-        description:
-          "Choose a convenient appointment time for blood sample collection from any major area of Mohali."
-      },
-      {
-        title: "Sample Collection",
-        description:
-          "Trained collection professionals follow appropriate safety and hygiene standards during every home collection visit."
-      },
-      {
-        title: "Receive Digital Reports",
-        description:
-          "Receive pathology reports through WhatsApp, email, and secure online access."
-      }
-    ]
-  },
-
-  healthConditions: [
-    "Diabetes Monitoring",
-    "Thyroid Disorders",
-    "Vitamin D Deficiency",
-    "Vitamin B12 Deficiency",
-    "High Cholesterol",
-    "Anemia Detection",
-    "Liver Function Assessment",
-    "Kidney Health Monitoring"
-  ],
-
-  whoShouldGetTested: [
-    "IT Professionals",
-    "Working Professionals",
-    "Senior Citizens",
-    "Students",
-    "Women",
-    "Fitness Enthusiasts",
-    "Patients with Diabetes",
-    "Individuals Seeking Preventive Healthcare"
-  ],
-
-  popularSearches: [
-    "Blood Test in Mohali",
-    "CBC Test Mohali",
-    "Thyroid Test Mohali",
-    "Vitamin D Test Mohali",
-    "HbA1c Test Mohali",
-    "Full Body Checkup Mohali",
-    "Home Sample Collection Mohali",
-    "Diagnostic Lab Near Me Mohali"
-  ],
-
-  sections: [
-    {
-      title: "Diagnostic Testing Across Mohali",
-      content: [
-        "Residents across Mohali trust Shyam Budget Friendly Labs for routine blood investigations and preventive healthcare.",
-        "We provide diagnostic services for IT professionals, corporate employees, families, students, senior citizens, and patients requiring regular health monitoring."
+  {
+    "id": 7,
+    "slug": "zirakpur",
+    "city": "Zirakpur",
+    "state": "Punjab",
+    "title": "Blood Test in Zirakpur",
+    "shortDescription": "Home sample collection in Zirakpur available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
+    "hours": SITE_CONFIG.hours,
+    "areas": [
+      "VIP Road Zirakpur",
+      "Dhakoli",
+      "Baltana",
+      "Patiala Road",
+      "Lohgarh",
+      "Peer Muchalla",
+      "Gazipur"
+    ],
+    "services": [
+      "home-sample-collection"
+    ],
+    "seo": {
+      "title": "Blood Test in Zirakpur | Nearby Centre & On-Request Pickup",
+      "description": "Looking for blood tests near VIP Road, Dhakoli, or Peer Muchalla? Pickup in Zirakpur is on request; Sector 21 Panchkula is just 5–15 minutes away.",
+      "keywords": [
+        "Blood Test Zirakpur",
+        "Dhakoli Blood Test",
+        "Peer Muchalla Pathology",
+        "VIP Road Checkup"
       ]
     },
-    {
-      title: "Doorstep Blood Collection in Mohali",
-      content: [
-        "Our home sample collection service allows patients to book blood tests from their homes without visiting a diagnostic laboratory.",
-        "Trained collection professionals follow appropriate hygiene and safety standards to provide a convenient and comfortable sample collection experience."
+    "overview": {
+      "heading": "Adjacent Society Access Across Peer Muchalla & Dhakoli",
+      "paragraphs": [
+        "Apartment complexes across Peer Muchalla, Dhakoli, Baltana, and Gazipur sit immediately across the Sector 20 dividing road—closer to Sector 21 Panchkula than many distant Tricity neighbourhoods.",
+        "Although Shyam Budget Friendly Labs does not maintain an office inside Zirakpur municipal limits, residents regularly drive across in 5 to 15 minutes for walk-in sampling between 8 AM and 5 PM.",
+        "Society home pickups along VIP Road, Lohgarh, and Patiala Highway are arranged on request. Ring +91 9914899300 beforehand to verify gate clearance and morning slot times."
+      ],
+      "highlights": [
+        "Borders Sector 20/21",
+        "5–15 Min Walk-In Drive",
+        "Society Visits on Request",
+        "Affiliate Lab Processing"
       ]
     },
-    {
-      title: "Preventive Health Screening for Mohali Residents",
-      content: [
-        "Routine health screening can help identify potential health concerns at an early stage and support timely medical evaluation.",
-        "Our diagnostic packages include testing for diabetes, thyroid disorders, cholesterol levels, liver function, kidney function, and nutritional deficiencies."
+    "popularTests": {
+      "heading": "Tests Enquired About from Zirakpur Societies",
+      "test": [
+        "cbc-test",
+        "thyroid-profile-test",
+        "vitamin-d-test",
+        "vitamin-b12-test",
+        "lipid-profile",
+        "hba1c-test",
+        "blood-sugar-test",
+        "dengue-test"
       ]
     },
-    {
-      title: "Why Mohali Residents Choose Shyam Budget Friendly Labs",
-      content: [
-        "Affordable pricing, dependable reporting, professional collection staff, and convenient home sample collection make our services accessible to Mohali residents.",
-        "We focus on delivering quality diagnostic services while making routine healthcare more convenient for individuals and families."
+    "packages": [
+      "swasthya-mitra-basic",
+      "swasthya-mitra-premium-package",
+      "fever-panel-basic",
+      "vitamin-d-b12-combo",
+      "mega-health-checkup-premium-package"
+    ],
+    "process": {
+      "heading": "Options for Zirakpur Townships",
+      "steps": [
+        {
+          "title": "Society Ping",
+          "description": "Share your tower name on +91 9914899300 to request home pickup."
+        },
+        {
+          "title": "Quick Alternative",
+          "description": "Or drive 5–15 mins directly into Sector 21, Panchkula."
+        },
+        {
+          "title": "Lab Testing",
+          "description": "Collected vials undergo testing at a partner lab."
+        },
+        {
+          "title": "Instant PDF",
+          "description": "Receive finished lab sheets directly via WhatsApp."
+        }
       ]
-    }
-  ],
-
-  nearbyAreas: [
-    "Phase 3B2",
-    "Phase 5",
-    "Phase 7",
-    "Phase 10",
-    "Sector 68",
-    "Sector 70",
-    "Aerocity",
-    "Airport Road"
-  ],
-
-  testimonials: [
-    {
-      name: "Rahul Mehta",
-      review:
-        "Booked a full body checkup from Phase 7. Home collection was punctual and reports arrived quickly."
     },
-    {
-      name: "Simran Kaur",
-      review:
-        "Affordable blood testing with excellent customer support. The entire booking process was simple and convenient."
-    },
-    {
-      name: "Anil Sharma",
-      review:
-        "Professional staff and convenient home sample collection service. A very comfortable experience."
-    }
-  ],
-
-  faq: [
-    {
-      question: "Do you provide home sample collection across Mohali?",
-      answer:
-        "Yes, we offer doorstep blood sample collection throughout Mohali and nearby areas."
-    },
-    {
-      question: "Which areas of Mohali do you cover?",
-      answer:
-        "We serve Phase 3B2, Phase 5, Phase 7, Phase 10, Sector 68, Sector 70, Aerocity, Airport Road, and surrounding areas."
-    },
-    {
-      question: "Which blood tests are commonly booked in Mohali?",
-      answer:
-        "CBC, Thyroid Profile, HbA1c, Vitamin D, Lipid Profile, Blood Sugar Tests, and Full Body Checkups are among the most commonly booked tests."
-    },
-    {
-      question: "Can I schedule an early morning blood test in Mohali?",
-      answer:
-        "Yes, early morning appointments can be scheduled, particularly for fasting blood tests."
-    },
-    {
-      question: "Do you provide diabetes screening in Mohali?",
-      answer:
-        "Yes, diabetes screening includes blood sugar testing and HbA1c testing, depending on the selected package or test."
-    },
-    {
-      question: "Are thyroid profile tests available in Mohali?",
-      answer:
-        "Yes, thyroid profile testing is available with convenient home sample collection."
-    },
-    {
-      question: "Can IT and corporate professionals use home collection?",
-      answer:
-        "Yes, home sample collection is convenient for professionals who prefer testing before or after working hours."
-    },
-    {
-      question: "Can senior citizens book blood tests from home?",
-      answer:
-        "Yes, doorstep sample collection is particularly convenient for senior citizens and patients who prefer avoiding unnecessary travel."
-    },
-    {
-      question: "How are pathology reports delivered?",
-      answer:
-        "Reports are delivered digitally through WhatsApp, email, and secure online access."
-    },
-    {
-      question: "Do you offer preventive health checkup packages?",
-      answer:
-        "Yes, we offer preventive health screening packages for individuals, families, working professionals, and senior citizens."
-    },
-    {
-      question: "Can multiple tests be booked during one home collection visit?",
-      answer:
-        "Yes, multiple eligible tests can be scheduled together during a single sample collection appointment."
-    },
-    {
-      question: "How quickly are routine pathology reports available?",
-      answer:
-        "Many routine pathology reports are available within 24 hours depending on the selected tests."
-    }
-  ],
-
-
-
-  facts: [
-    {
-      label: "Areas Served",
-      value: "35+ Mohali Locations"
-    },
-    {
-      label: "Tests Available",
-      value: "Comprehensive Diagnostic Tests"
-    },
-    {
-      label: "Collection Service",
-      value: "Doorstep Sample Pickup"
-    },
-    {
-      label: "Report Delivery",
-      value: "Online & WhatsApp Reports"
-    }
-  ],
-
-  tags: [
-    "Blood Test in Mohali",
-    "Pathology Lab Mohali",
-    "Diagnostic Centre Mohali",
-    "CBC Test Mohali",
-    "Thyroid Test Mohali",
-    "Home Sample Collection Mohali",
-    "Full Body Checkup Mohali",
-    "Diabetes Test Mohali",
-    "Vitamin D Test Mohali",
-    "Vitamin B12 Test Mohali",
-    "Lipid Profile Mohali",
-    "Kidney Function Test Mohali",
-    "Liver Function Test Mohali",
-    "Health Checkup Packages Mohali",
-    "Preventive Health Screening Mohali",
-    "Medical Lab Mohali"
-  ],
-
-  cta: {
-    title: "Book a Blood Test in Mohali Today",
-    description:
-      "Schedule home sample collection anywhere in Mohali and receive accurate pathology reports from a trusted diagnostic laboratory."
-  },
-
-  author: "Shyam Budget Friendly Labs",
-
-  image: "/locations/mohali.png",
-
-  heroTitle:
-    "Affordable Blood Tests & Home Sample Collection in Mohali",
-
-  heroSubtitle:
-    "Book diagnostic tests from your home with doorstep sample collection, reliable diagnostic testing, and fast online reports."
-},
-{
-  id: 7,
-  slug: "zirakpur",
-  city: "Zirakpur",
-  state: "Punjab",
-
-  title: "Blood Test in Zirakpur",
-
-  shortDescription:
-    "Home sample collection in Zirakpur available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
-
- 
-
-  hours: SITE_CONFIG.hours,
-
-  areas: [
-    "VIP Road",
-    "Baltana",
-    "Dhakoli",
-    "Peer Muchalla",
-    "Lohgarh",
-    "Gazipur",
-    "Patiala Road",
-    "Highland Marg",
-    "Chandigarh Ambala Highway",
-    "Maya Garden",
-    "SBP Homes",
-    "Motia Royal City"
-  ],
-
-  services: [
-    "cbc-test",
-    "thyroid-test-panchkula",
-    "vitamin-d-test-panchkula",
-    "hba1c-test",
-    
-  ],
-
-  seo: {
-    title:
-      "Blood Test in Zirakpur | Home Sample Collection & Full Body Checkup",
-
-    description:
-      "Book affordable blood tests in Zirakpur with Shyam Budget Friendly Labs. Get home sample collection, CBC test, thyroid profile, HbA1c diabetes test, vitamin D & B12 tests, lipid profile, full body checkups, and accurate digital pathology reports.",
-
-    keywords: [
+    "healthConditions": [
+      "Diabetes Monitoring",
+      "Thyroid Disorders",
+      "Vitamin D Deficiency",
+      "Vitamin B12 Deficiency",
+      "High Cholesterol",
+      "Anemia Detection",
+      "Liver Function Assessment",
+      "Kidney Health Monitoring",
+      "Heart Health Risk Assessment",
+      "General Health Screening"
+    ],
+    "whoShouldGetTested": [
+      "Working Professionals",
+      "Corporate Employees",
+      "Senior Citizens",
+      "Women",
+      "Students",
+      "Fitness Enthusiasts",
+      "Patients with Diabetes",
+      "Individuals Seeking Preventive Healthcare",
+      "People with Family History of Lifestyle Diseases"
+    ],
+    "popularSearches": [
       "Blood Test in Zirakpur",
       "CBC Test Zirakpur",
       "Thyroid Test Zirakpur",
       "Vitamin D Test Zirakpur",
       "HbA1c Test Zirakpur",
       "Full Body Checkup Zirakpur",
-      "Home Sample Collection Zirakpur",
       "Diagnostic Lab Zirakpur",
+      "Home Sample Collection Zirakpur",
       "Blood Test Near Me Zirakpur",
       "Pathology Lab in Zirakpur"
-    ]
-  },
-
-  overview: {
-    heading:
-      "Affordable Blood Tests & Home Sample Collection in Zirakpur",
-
-    paragraphs: [
-      `Zirakpur is one of the fastest-growing cities in Punjab and an important gateway to Chandigarh, Mohali, Panchkula, and Ambala. With rapidly expanding residential societies, commercial complexes, educational institutions, and business hubs, the demand for convenient diagnostic services has increased significantly.
-
-Shyam Budget Friendly Labs provides affordable pathology testing, doorstep blood sample collection, preventive health checkups, and convenient digital report delivery throughout Zirakpur. Our services are designed to make routine healthcare accessible for families, professionals, senior citizens, and students.`,
-
-      `Zirakpur has become one of North India's rapidly developing residential and commercial destinations. Its location near Chandigarh International Airport and strong connectivity with Chandigarh, Mohali, Panchkula, and Ambala have contributed to significant residential and business growth.
-
-Residents across VIP Road, Dhakoli, Baltana, Highland Marg, Patiala Road, Chandigarh Ambala Highway, Gazipur, Peer Muchalla, Lohgarh, and nearby residential societies increasingly prioritize preventive healthcare and routine diagnostic screening.
-
-Modern lifestyles have contributed to growing awareness about conditions such as diabetes, thyroid disorders, high cholesterol, vitamin deficiencies, liver disorders, kidney health concerns, and cardiovascular risks. Regular blood testing can help monitor important health parameters and support timely medical evaluation.
-
-Shyam Budget Friendly Labs offers reliable pathology services throughout Zirakpur with affordable pricing and professional home sample collection. Patients can schedule blood tests from home and receive reports digitally through WhatsApp, email, or secure online access.
-
-Popular investigations include CBC Tests, Thyroid Profiles, HbA1c Diabetes Tests, Vitamin D Tests, Vitamin B12 Tests, Lipid Profiles, Liver Function Tests, Kidney Function Tests, Blood Sugar Tests, Urine Tests, and comprehensive Full Body Health Checkups.
-
-Home sample collection is particularly useful for busy professionals, senior citizens, families, and patients who prefer avoiding unnecessary travel. Trained collection professionals follow appropriate hygiene and safety procedures during every visit.
-
-At Shyam Budget Friendly Labs, our goal is to provide accurate diagnostics, affordable pricing, professional sample collection, and convenient digital reporting to help residents of Zirakpur manage their healthcare more efficiently.`
     ],
-
-    highlights: [
-      "Convenient Home Sample Collection",
-      "Ideal for Busy Professionals & Families",
-      "Comprehensive Health Screening",
-      "Fast Digital Reports",
-      "40+ Zirakpur Locations",
-      "Comprehensive Diagnostic Tests",
-      "Doorstep Sample Pickup",
-      "WhatsApp, Email & Online Reports"
-    ]
-  },
-
-  popularTests: {
-    heading: "Popular Blood Tests in Zirakpur",
-
-    test: [
-      "CBC Blood Test Zirakpur",
+    "sections": [
+      {
+        "title": "Immediate Proximity to Peer Muchalla & Dhakoli",
+        "content": [
+          "Morning commuters leaving Peer Muchalla or Dhakoli societies can drop samples effortlessly before entering the Panchkula expressway."
+        ]
+      }
+    ],
+    "nearbyAreas": [
+      "VIP Road Zirakpur",
+      "Dhakoli",
+      "Baltana",
+      "Patiala Road",
+      "Lohgarh",
+      "Peer Muchalla",
+      "Gazipur"
+    ],
+    "testimonials": [],
+    "faq": [
+      {
+        "question": "How far is Sector 21 Panchkula from Peer Muchalla and Dhakoli?",
+        "answer": "Roughly 3 to 5 kilometres—around a 5 to 12 minute drive."
+      },
+      {
+        "question": "Are VIP Road society visits guaranteed without calling?",
+        "answer": "No; home visits across Zirakpur require advance phone verification at +91 9914899300."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Society Access",
+        "value": "On request via phone"
+      },
+      {
+        "label": "Drive Time",
+        "value": "5–15 mins to Sector 21"
+      },
+      {
+        "label": "Confirm Visit",
+        "value": "+91 9914899300"
+      },
+      {
+        "label": "Open Daily",
+        "value": "8:00 AM – 5:00 PM"
+      }
+    ],
+    "tags": [
+      "Blood Test in Zirakpur",
+      "Pathology Lab Zirakpur",
+      "Diagnostic Centre Zirakpur",
+      "CBC Test Zirakpur",
       "HbA1c Test Zirakpur",
-      "Full Body Checkup Zirakpur",
-      "Thyroid Profile Zirakpur",
+      "Thyroid Test Zirakpur",
       "Vitamin D Test Zirakpur",
       "Vitamin B12 Test Zirakpur",
-      "Blood Sugar Test Zirakpur",
-      "Lipid Profile Zirakpur",
-      "Liver Function Test Zirakpur",
-      "Kidney Function Test Zirakpur",
-      "Urine Routine Test Zirakpur",
-      "Dengue Test Zirakpur"
-    ]
+      "Full Body Checkup Zirakpur",
+      "Home Sample Collection Zirakpur",
+      "Blood Test Near Me Zirakpur",
+      "Health Checkup Packages Zirakpur",
+      "Medical Lab Zirakpur",
+      "Affordable Blood Test Zirakpur",
+      "Diagnostic Lab Near Me Zirakpur"
+    ],
+    "cta": {
+      "title": "Verify a Zirakpur Pickup or Drive Across",
+      "description": "Call +91 9914899300 for on-request society pickup in Zirakpur, or visit Sector 21 Panchkula in minutes."
+    },
+    "author": "Shyam Budget Friendly Labs",
+    "image": "/locations/zirakpur.png",
+    "heroTitle": "Blood Tests for Zirakpur, Dhakoli & Peer Muchalla",
+    "heroSubtitle": "Bordering Sector 20/21 Panchkula—drop in within 10 minutes or call +91 9914899300 to confirm on-request society visits.",
+    "whyChoose": {
+      "features": [
+        {
+          "title": "Zero Society Guesswork",
+          "description": "Confirm gate entry and technician timing beforehand by phone.",
+          "icon": "check"
+        },
+        {
+          "title": "Border Convenience",
+          "description": "Dhakoli and Peer Muchalla sit minutes from our counter.",
+          "icon": "shield"
+        },
+        {
+          "title": "Fast Digital Copies",
+          "description": "Eliminate second trips for paper reports.",
+          "icon": "clock"
+        }
+      ]
+    }
   },
-
-  packages: [
-  
-    "executive-full-body-checkup",
-    "swasthya-mitra-advance",
-    "lipid-profile-test",
-    "vitamin-d-b12-combo",
-    "hba1c-test",
-    "senior-citizen-male-package",
-    "home-sample-collection"
-  ],
-
-  process: {
-    heading: "How to Get a Blood Test in Zirakpur",
-
-    steps: [
+  {
+    "id": 8,
+    "slug": "pinjore",
+    "city": "Pinjore",
+    "state": "Haryana",
+    "title": "Blood Test in Pinjore",
+    "shortDescription": "Home sample collection in Pinjore available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
+    "hours": SITE_CONFIG.hours,
+    "areas": [
+      "Pinjore Town",
+      "HMT Colony",
+      "Amravati Enclave",
+      "Surajpur",
+      "Bitna",
+      "Ratpur Colony",
+      "Kalka Road"
+    ],
+    "services": [
+      "home-sample-collection"
+    ],
+    "seo": {
+      "title": "Blood Test in Pinjore | NH-5 Corridor & On-Request Visits",
+      "description": "Inquiring about blood testing from Pinjore Town, HMT, or Amravati Enclave? Home visits are arranged on prior request via +91 9914899300.",
+      "keywords": [
+        "Blood Test Pinjore",
+        "Amravati Enclave Diagnostic Inquiry",
+        "HMT Pinjore Checkup"
+      ]
+    },
+    "overview": {
+      "heading": "Serving NH-5 Commuters from Pinjore & Surajpur",
+      "paragraphs": [
+        "Families residing around Yadavindra Gardens, HMT Colony, Bitna, Surajpur, and Amravati Enclave rely heavily on the NH-5 highway toward Panchkula for work and specialist hospitals.",
+        "We do not run a separate walk-in outlet in Pinjore town; commuters travelling south pass our Sector 21 Panchkula counter directly after Chandimandir.",
+        "Because Pinjore sits outside our routine Panchkula sector boundary, home draws require prior confirmation at +91 9914899300 so route timing can be verified cleanly."
+      ],
+      "highlights": [
+        "Direct NH-5 Highway Link",
+        "Chandimandir Bypass",
+        "Confirm Before Fasting",
+        "Partner Lab Reports"
+      ]
+    },
+    "popularTests": {
+      "heading": "Tests Enquired About from Pinjore & Amravati Enclave",
+      "test": [
+        "cbc-test",
+        "blood-sugar-test",
+        "hba1c-test",
+        "thyroid-profile-test",
+        "lipid-profile",
+        "kidney-function-test",
+        "liver-function-test"
+      ]
+    },
+    "packages": [
+      "swasthya-mitra-basic",
+      "essential-health-tests",
+      "senior-citizen-male-package",
+      "fever-panel-basic"
+    ],
+    "process": {
+      "heading": "Pinjore Inquiry Steps",
+      "steps": [
+        {
+          "title": "Highway Check",
+          "description": "Dial +91 9914899300 to inquire about NH-5 home scheduling."
+        },
+        {
+          "title": "Morning Plan",
+          "description": "Pick an approved visit slot or stop at Panchkula en route."
+        },
+        {
+          "title": "Lab Processing",
+          "description": "Samples are evaluated by an external lab partner."
+        },
+        {
+          "title": "Phone PDF",
+          "description": "Download completed reports via WhatsApp."
+        }
+      ]
+    },
+    "faq": [
       {
-        title: "Book Your Test",
-        description:
-          "Book pathology tests from home with convenient sample collection, affordable pricing, and reliable report delivery."
+        "question": "Does Shyam Labs have an office near Pinjore Gardens?",
+        "answer": "No office exists in Pinjore; walk-ins run in Sector 21, Panchkula (~15 km south)."
       },
       {
-        title: "Schedule Home Collection",
-        description:
-          "Choose a convenient appointment time for doorstep blood sample collection anywhere across Zirakpur."
-      },
-      {
-        title: "Sample Collection",
-        description:
-          "Phlebotomy staff follow appropriate safety and hygiene standards during every home sample collection visit."
-      },
-      {
-        title: "Receive Digital Reports",
-        description:
-          "Receive accurate pathology reports through WhatsApp, email, and secure online access."
+        "question": "Can elderly patients in Amravati Enclave get home visits?",
+        "answer": "Possible on prior request—ring +91 9914899300 to confirm route availability."
       }
-    ]
-  },
-
-  healthConditions: [
-    "Diabetes Monitoring",
-    "Thyroid Disorders",
-    "Vitamin D Deficiency",
-    "Vitamin B12 Deficiency",
-    "High Cholesterol",
-    "Anemia Detection",
-    "Liver Function Assessment",
-    "Kidney Health Monitoring",
-    "Heart Health Risk Assessment",
-    "General Health Screening"
-  ],
-
-  whoShouldGetTested: [
-    "Working Professionals",
-    "Corporate Employees",
-    "Senior Citizens",
-    "Women",
-    "Students",
-    "Fitness Enthusiasts",
-    "Patients with Diabetes",
-    "Individuals Seeking Preventive Healthcare",
-    "People with Family History of Lifestyle Diseases"
-  ],
-
-  popularSearches: [
-    "Blood Test in Zirakpur",
-    "CBC Test Zirakpur",
-    "Thyroid Test Zirakpur",
-    "Vitamin D Test Zirakpur",
-    "HbA1c Test Zirakpur",
-    "Full Body Checkup Zirakpur",
-    "Diagnostic Lab Zirakpur",
-    "Home Sample Collection Zirakpur",
-    "Blood Test Near Me Zirakpur",
-    "Pathology Lab in Zirakpur"
-  ],
-
-  sections: [
-    {
-      title: "Reliable Blood Testing Across Zirakpur",
-      content: [
-        "Residents across Zirakpur trust Shyam Budget Friendly Labs for affordable blood investigations and preventive health checkups.",
-        "We provide pathology services for families, working professionals, senior citizens, students, and corporate employees."
-      ]
+    ],
+    "hero": {
+      "title": "Reliable Blood Testing & Home Sample Collection in Pinjore",
+      "subtitle": "Book affordable pathology tests with doorstep home sample collection, reliable laboratory reports, and preventive health packages throughout Pinjore and nearby areas."
     },
-    {
-      title: "Home Sample Collection in Zirakpur",
-      content: [
-        "Patients can avoid unnecessary travel by booking doorstep blood collection at a convenient time.",
-        "Trained collection professionals follow appropriate hygiene and safety standards during every sample collection visit."
-      ]
-    },
-    {
-      title: "Preventive Health Checkups for Zirakpur Residents",
-      content: [
-        "Regular health screening can help identify potential health concerns before symptoms become serious.",
-        "Our preventive health packages include diabetes screening, thyroid testing, cholesterol profiles, liver function, kidney function, vitamin testing, and general wellness assessments."
-      ]
-    },
-    {
-      title: "Why Zirakpur Residents Choose Shyam Budget Friendly Labs",
-      content: [
-        "Affordable pricing, dependable pathology reports, experienced professionals, and convenient home collection make diagnostic testing easier for Zirakpur residents.",
-        "Our focus is to provide reliable healthcare services with comfort, convenience, and accessible pricing."
-      ]
-    }
-  ],
-
-  nearbyAreas: [
-    "VIP Road",
-    "Baltana",
-    "Dhakoli",
-    "Peer Muchalla",
-    "Lohgarh",
-    "Gazipur",
-    "Patiala Road",
-    "Highland Marg",
-    "Chandigarh Ambala Highway",
-    "Maya Garden",
-    "SBP Homes",
-    "Motia Royal City"
-  ],
-
-  testimonials: [
-    {
-      name: "Aman Gupta",
-      review:
-        "Excellent home sample collection service in VIP Road. Reports were accurate and delivered on time."
-    },
-    {
-      name: "Neha Sharma",
-      review:
-        "Booked a full body checkup for my parents. Professional staff, affordable pricing, and hassle-free experience."
-    },
-    {
-      name: "Rohit Verma",
-      review:
-        "Very satisfied with the pathology services. Highly recommended for blood tests in Zirakpur."
-    }
-  ],
-
-  faq: [
-    {
-      question: "Do you provide home sample collection throughout Zirakpur?",
-      answer:
-        "Yes, we provide doorstep blood sample collection across major residential and commercial areas of Zirakpur."
-    },
-    {
-      question: "Which areas of Zirakpur do you cover?",
-      answer:
-        "We serve VIP Road, Baltana, Dhakoli, Peer Muchalla, Lohgarh, Gazipur, Patiala Road, Highland Marg, Chandigarh Ambala Highway, and nearby societies."
-    },
-    {
-      question: "Which blood tests are most commonly booked in Zirakpur?",
-      answer:
-        "CBC, Thyroid Profile, HbA1c, Vitamin D, Lipid Profile, Blood Sugar Tests, Liver Function Tests, Kidney Function Tests, and Full Body Health Checkups are among the most commonly booked tests."
-    },
-    {
-      question: "Can I schedule an early morning fasting blood test?",
-      answer:
-        "Yes, early morning appointments can be scheduled for tests that require fasting."
-    },
-    {
-      question: "How will I receive my pathology reports?",
-      answer:
-        "Reports are delivered digitally through WhatsApp, email, and secure online access."
-    },
-    {
-      question: "Do you provide diabetes testing in Zirakpur?",
-      answer:
-        "Yes, diabetes testing includes blood sugar and HbA1c tests, depending on the selected test or package."
-    },
-    {
-      question: "Are thyroid profile tests available in Zirakpur?",
-      answer:
-        "Yes, thyroid profile testing is available with convenient home sample collection."
-    },
-    {
-      question: "Can senior citizens book blood tests from home?",
-      answer:
-        "Yes, doorstep sample collection is particularly convenient for senior citizens and patients who prefer avoiding unnecessary travel."
-    },
-    {
-      question: "Can multiple tests be booked during one home collection visit?",
-      answer:
-        "Yes, multiple eligible tests can be scheduled together during a single sample collection appointment."
-    },
-    {
-      question: "Do you offer full body health checkups in Zirakpur?",
-      answer:
-        "Yes, comprehensive full body health checkup packages are available with convenient home sample collection."
-    },
-    {
-      question: "Are Vitamin D and Vitamin B12 tests available?",
-      answer:
-        "Yes, Vitamin D and Vitamin B12 testing is available individually and through selected health packages."
-    },
-    {
-      question: "How quickly are routine pathology reports available?",
-      answer:
-        "Many routine pathology reports are available within 24 hours depending on the selected tests."
-    }
-  ],
-
- 
-
-  facts: [
-    {
-      label: "Areas Served",
-      value: "40+ Zirakpur Locations"
-    },
-    {
-      label: "Tests Available",
-      value: "Comprehensive Health Tests"
-    },
-    {
-      label: "Collection Service",
-      value: "Doorstep Home Sample Collection"
-    },
-    {
-      label: "Report Delivery",
-      value: "WhatsApp, Email & Online Reports"
-    }
-  ],
-
-  tags: [
-    "Blood Test in Zirakpur",
-    "Pathology Lab Zirakpur",
-    "Diagnostic Centre Zirakpur",
-    "CBC Test Zirakpur",
-    "HbA1c Test Zirakpur",
-    "Thyroid Test Zirakpur",
-    "Vitamin D Test Zirakpur",
-    "Vitamin B12 Test Zirakpur",
-    "Full Body Checkup Zirakpur",
-    "Home Sample Collection Zirakpur",
-    "Blood Test Near Me Zirakpur",
-    "Health Checkup Packages Zirakpur",
-    "Medical Lab Zirakpur",
-    "Affordable Blood Test Zirakpur",
-    "Diagnostic Lab Near Me Zirakpur"
-  ],
-
-  cta: {
-    title: "Book Your Blood Test in Zirakpur Today",
-    description:
-      "Schedule affordable home sample collection anywhere in Zirakpur and receive accurate pathology reports from Shyam Budget Friendly Labs. Book your blood test online for convenient, reliable, and budget-friendly diagnostic services."
-  },
-
-  author: "Shyam Budget Friendly Labs",
-
-  image: "/locations/zirakpur.png",
-
-  heroTitle:
-    "Affordable Blood Tests & Home Sample Collection in Zirakpur",
-
-  heroSubtitle:
-    "Book reliable pathology tests from the comfort of your home with doorstep sample collection, affordable pricing, and fast online reports across Zirakpur."
-},
-{
-  id: 8,
-  slug: "pinjore",
-  city: "Pinjore",
-  state: "Haryana",
-
-  title: "Blood Test in Pinjore",
-
-  shortDescription:
-    "Home sample collection in Pinjore available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
-
-
-
-  hours: SITE_CONFIG.hours,
-
-  areas: [
-    "Pinjore Gardens",
-    "Bitna Road",
-    "Housing Board Colony",
-    "Mallah Road",
-    "Kalka Road",
-    "Sector 28",
-    "Sector 27",
-    "Baddi Road",
-    "Amravati",
-    "Kalka",
-    "Parwanoo",
-    "Bharatgarh",
-    "Surajpur",
-    "Bhogpur",
-    "Nanakpur"
-  ],
-
-  services: [
-    "cbc-test",
-    "thyroid-test-panchkula",
-    "hba1c-test",
-    "vitamin-d-test-panchkula",
-    "kidney-function-test",
-    "liver-function-test",
-    "lipid-profile-test",
-   
-  ],
-
-  seo: {
-    title:
-      "Blood Test in Pinjore | Home Sample Collection & Full Body Checkup",
-
-    description:
-      "Book affordable blood tests in Pinjore with Shyam Budget Friendly Labs. Get home sample collection, CBC Test, Thyroid Profile, HbA1c Diabetes Test, Vitamin D & B12 Tests, Lipid Profile, Full Body Health Checkups, Kidney Function Tests, Liver Function Tests, and accurate digital pathology reports across Pinjore and nearby areas.",
-
-    keywords: [
+    "healthConditions": [
+      "Diabetes Monitoring",
+      "Thyroid Disorders",
+      "Vitamin D Deficiency",
+      "Vitamin B12 Deficiency",
+      "High Cholesterol",
+      "Anemia",
+      "Kidney Disease Monitoring",
+      "Liver Function Disorders",
+      "Heart Health Assessment",
+      "Seasonal Infections",
+      "Dengue Screening",
+      "Typhoid Testing",
+      "Malaria Testing",
+      "Preventive Health Screening"
+    ],
+    "whoShouldGetTested": [
+      "Working Professionals",
+      "Senior Citizens",
+      "Women",
+      "Children",
+      "College Students",
+      "Corporate Employees",
+      "People with Diabetes",
+      "Individuals with Thyroid Disorders",
+      "Fitness Enthusiasts",
+      "People Looking for Preventive Health Checkups",
+      "Patients with Doctor-Prescribed Blood Tests"
+    ],
+    "sections": [
+      {
+        "title": "Amravati Enclave & Surajpur Morning Timing",
+        "content": [
+          "Morning highway traffic moves directly toward Sector 21, allowing commuters to complete fasting walk-in draws cleanly between 08:00 AM and 05:00 PM."
+        ]
+      }
+    ],
+    "testimonials": [],
+    "facts": [
+      {
+        "label": "Pinjore Route",
+        "value": "On request via NH-5"
+      },
+      {
+        "label": "Highway Distance",
+        "value": "~15 km north of Sec 21"
+      },
+      {
+        "label": "Inquiry Phone",
+        "value": "+91 9914899300"
+      },
+      {
+        "label": "Hours",
+        "value": "8 AM – 5 PM Daily"
+      }
+    ],
+    "tags": [
       "Blood Test in Pinjore",
-      "Pathology Lab in Pinjore",
+      "Pathology Lab Pinjore",
+      "Diagnostic Centre Pinjore",
+      "Blood Test Near Me Pinjore",
       "CBC Test Pinjore",
-      "Thyroid Test Pinjore",
       "HbA1c Test Pinjore",
+      "Thyroid Test Pinjore",
       "Vitamin D Test Pinjore",
       "Vitamin B12 Test Pinjore",
       "Kidney Function Test Pinjore",
       "Liver Function Test Pinjore",
-      "Blood Sugar Test Pinjore",
-      "Full Body Checkup Pinjore",
-      "Diagnostic Centre Pinjore",
-      "Home Sample Collection Pinjore",
-      "Blood Test Near Me Pinjore",
-      "Affordable Blood Test Pinjore",
       "Lipid Profile Pinjore",
+      "Full Body Checkup Pinjore",
+      "Home Sample Collection Pinjore",
+      "Affordable Blood Test Pinjore",
       "Diagnostic Lab Near Me Pinjore",
       "Health Checkup Packages Pinjore",
       "Blood Collection at Home Pinjore",
       "Medical Lab Pinjore",
       "Shyam Budget Friendly Labs"
-    ]
-  },
-
-  overview: {
-    heading: "Diagnostic Blood Tests & Home Sample Collection in Pinjore",
-
-    paragraphs: [
-      `
-Pinjore is one of the fastest-growing towns in Haryana's Panchkula district, known for its historic Yadavindra Gardens, residential colonies, industries, educational institutions, and easy connectivity to Kalka, Panchkula, Chandigarh, Baddi, and Parwanoo. As healthcare awareness continues to increase, more families are choosing preventive blood testing to monitor their overall health and detect diseases at an early stage.
-
-
-Shyam Budget Friendly Labs proudly provides reliable pathology services across Pinjore with affordable pricing, professional home sample collection, diagnostic blood testing, and quick digital reports. Whether you require routine blood investigations, preventive health screening, diabetes monitoring, thyroid testing, vitamin deficiency assessment, or full body health checkups, our experienced team ensures a smooth, safe, and convenient diagnostic experience.
-
-
-Our goal is to make high-quality pathology services accessible for every household in Pinjore by offering doorstep sample collection, transparent pricing, partner lab processing, and dependable reporting that doctors and patients can trust.
-`,
-
-      `
-Pinjore is a rapidly developing town in the Panchkula district of Haryana, strategically located on the Chandigarh–Shimla Highway. Famous for the historic Yadavindra Gardens (Pinjore Gardens), the town has witnessed significant residential, commercial, and industrial growth over the past decade. Its excellent connectivity to Kalka, Panchkula, Chandigarh, Parwanoo, Baddi, and nearby hill stations has made Pinjore a preferred residential destination for families, working professionals, business owners, and senior citizens.
-
-
-With increasing awareness about preventive healthcare, more residents now prefer regular blood testing to monitor diabetes, thyroid disorders, cholesterol levels, vitamin deficiencies, liver function, kidney health, infections, and other common health conditions. Routine pathology investigations help identify potential health problems before symptoms become serious, allowing timely medical treatment and improved long-term health outcomes.
-
-
-Shyam Budget Friendly Labs proudly offers comprehensive pathology and diagnostic services across Pinjore with affordable pricing, partner lab testing, home sample collection, and quick digital reporting. Our mission is to make quality diagnostics convenient and accessible for every household without requiring patients to travel long distances.
-
-
-We provide a wide range of blood investigations including Complete Blood Count (CBC), Blood Sugar Tests, HbA1c Diabetes Monitoring, Thyroid Profile (T3, T4 & TSH), Vitamin D Test, Vitamin B12 Test, Lipid Profile, Liver Function Test (LFT), Kidney Function Test (KFT), Urine Routine Examination, Dengue Test, Malaria Test, Typhoid Test, Allergy Testing, Pregnancy Testing, and comprehensive Full Body Health Checkup Packages.
-
-
-Our trained phlebotomists provide safe doorstep blood sample collection throughout Pinjore, ensuring a comfortable experience for senior citizens, children, working professionals, pregnant women, and patients with mobility challenges. Every sample is collected using strict hygiene protocols and transported under controlled conditions to maintain accuracy and reliability.
-
-
-Patients receive accurate pathology reports digitally through WhatsApp, email, and secure online access, allowing doctors to review results quickly and begin treatment without unnecessary delays. Whether you require routine annual screening, preventive healthcare, chronic disease monitoring, or doctor-prescribed investigations, Shyam Budget Friendly Labs is committed to delivering dependable diagnostic services with professional care, affordable pricing, and complete convenience across Pinjore and nearby locations.
-`
     ],
-
-    highlights: [
-      "Doorstep Blood Collection",
-      "Affordable Diagnostic Services",
-      "Experienced Collection Team",
-      "Fast Digital Reports",
-      "Doorstep Collection Across Pinjore",
-      "Comprehensive Health Tests",
-      "Home Collection Available 7 Days a Week",
-      "Report Delivery Through WhatsApp, Email & Online Reports"
+    "author": "Shyam Budget Friendly Labs",
+    "cta": {
+      "title": "Check Availability for Pinjore",
+      "description": "Call +91 9914899300 to verify on-request pickup in Pinjore or plan a highway stop in Sector 21."
+    },
+    "heroTitle": "Blood Test Inquiries for Pinjore & Amravati Enclave",
+    "heroSubtitle": "Along the Kalka–Shimla NH-5 highway ~15 km northeast of Panchkula. Home collection in Pinjore is arranged on prior request.",
+    "whyChoose": {
+      "features": [
+        {
+          "title": "Honest Outskirts Notice",
+          "description": "Visits in Pinjore and Amravati are confirmed case by case.",
+          "icon": "check"
+        },
+        {
+          "title": "Highway Commute Fit",
+          "description": "Convenient morning access along NH-5.",
+          "icon": "shield"
+        },
+        {
+          "title": "Digital Turnaround",
+          "description": "No physical revisit needed for printed reports.",
+          "icon": "clock"
+        }
+      ]
+    },
+    "nearbyAreas": [
+      "Pinjore Town",
+      "HMT Colony",
+      "Amravati Enclave",
+      "Surajpur",
+      "Bitna",
+      "Ratpur Colony",
+      "Kalka Road"
     ]
   },
-
-  popularTests: {
-    heading: "Popular Blood Tests in Pinjore",
-
-    test: [
-      "cbc-test",
-      "blood-sugar-test",
-      "hba1c-test",
-      "thyroid-test-panchkula",
-      "vitamin-d-test-panchkula",
-      "vitamin-b12-test",
-      "lipid-profile-test",
-      "kidney-function-test",
-      "liver-function-test",
-      "dengue-test",
-      "malaria-test",
-      "typhoid-test",
-      "urine-routine-test",
-  
-    ]
-  },
-
-  packages: [
-
-    "executive-full-body-checkup",
-    "swasthya-mitra-advance",
-    "lipid-profile-test",
-    "vitamin-d-b12-combo",
-    "hba1c-test",
-    "senior-citizen-male-package",
-    "home-sample-collection"
-  ],
-
-  process: {
-    heading: "How to Get a Blood Test in Pinjore",
-
-    steps: [
+  {
+    "id": 9,
+    "slug": "kalka",
+    "city": "Kalka",
+    "state": "Haryana",
+    "title": "Blood Test in Kalka",
+    "shortDescription": "Home sample collection in Kalka available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
+    "hours": SITE_CONFIG.hours,
+    "areas": [
+      "Railway Road Kalka",
+      "Main Bazaar",
+      "Old Kalka",
+      "Taksal",
+      "Parwanoo Border",
+      "Koti"
+    ],
+    "services": [
+      "home-sample-collection"
+    ],
+    "seo": {
+      "title": "Blood Test in Kalka | Prior-Request Inquiries & Foothill Access",
+      "description": "Checking test prices from Kalka or Parwanoo border? Home visits at the foothills (~22 km away) happen strictly on prior request via +91 9914899300.",
+      "keywords": [
+        "Blood Test Kalka",
+        "Kalka Railway Road Inquiry",
+        "Parwanoo Border Blood Test"
+      ]
+    },
+    "overview": {
+      "heading": "Foothill Corridor Notes for Kalka & Taksal Residents",
+      "paragraphs": [
+        "Townspeople near Kalka Railway Station, Old Bazaar, Taksal, and neighbouring Parwanoo frequently look up affordable blood test rates before commuting down the bypass.",
+        "We operate zero walk-in booths inside Kalka town. Anyone travelling down toward Panchkula for errands or doctor consults can submit samples directly during daily operating hours.",
+        "Because steep foothill distances require advance dispatch planning, home visits in Kalka are handled strictly on prior request via +91 9914899300 rather than regular daily rounds."
+      ],
+      "highlights": [
+        "~22 km Shivalik Foothills",
+        "Advance Dispatch Check",
+        "Zero Kalka Walk-In Booth",
+        "Affiliate Lab Processing"
+      ]
+    },
+    "popularTests": {
+      "heading": "Tests Enquired About from Kalka & Foothills",
+      "test": [
+        "cbc-test",
+        "blood-sugar-test",
+        "thyroid-profile-test",
+        "lipid-profile",
+        "kidney-function-test",
+        "liver-function-test",
+        "widal-test"
+      ]
+    },
+    "packages": [
+      "swasthya-mitra-basic",
+      "essential-health-tests",
+      "fever-panel-basic",
+      "vitamin-d-b12-combo"
+    ],
+    "process": {
+      "heading": "How Foothill Requests Work",
+      "steps": [
+        {
+          "title": "Foothill Inquiry",
+          "description": "Ring +91 9914899300 to ask if a technician visit is open near Kalka."
+        },
+        {
+          "title": "Verify Clearance",
+          "description": "Proceed with fasting only after slot confirmation."
+        },
+        {
+          "title": "Lab Analysis",
+          "description": "Drawn samples are analysed at an external affiliate lab."
+        },
+        {
+          "title": "WhatsApp Copy",
+          "description": "Save your PDF directly without descending twice."
+        }
+      ]
+    },
+    "faq": [
       {
-        title: "Select Your Test",
-        description:
-          "Choose from single blood tests or full body health packages."
+        "question": "Can I walk into a booth on Kalka Main Bazaar?",
+        "answer": "No facility operates in Kalka town; our counter sits at Sector 21, Panchkula."
       },
       {
-        title: "Schedule Sample Collection",
-        description:
-          "Book home collection or visit our diagnostic collection center at your preferred time."
-      },
-      {
-        title: "Sample Collection",
-        description:
-          "Our trained phlebotomists collect your sample safely using sterile equipment and strict hygiene protocols."
-      },
-      {
-        title: "Receive Digital Reports",
-        description:
-          "Receive accurate pathology reports through WhatsApp, email, and secure online access."
+        "question": "How do Kalka callers arrange doorstep blood draws?",
+        "answer": "Speak with +91 9914899300 at least a day early to verify foothill route feasibility."
       }
-    ]
-  },
-
-  faq: [
-    {
-      question: "Do you provide home sample collection throughout Pinjore?",
-      answer:
-        "Yes. We provide doorstep blood sample collection across all major residential and commercial areas of Pinjore."
+    ],
+    "hero": {
+      "title": "Affordable Blood Tests & Home Sample Collection in Kalka",
+      "subtitle": "Book reliable pathology tests with doorstep home sample collection, experienced phlebotomists, fast digital reports, and preventive health packages across Kalka and surrounding areas."
     },
-    {
-      question: "Which blood tests are most commonly booked in Pinjore?",
-      answer:
-        "CBC Tests, Blood Sugar Tests, HbA1c, Thyroid Profile, Vitamin D, Vitamin B12, Lipid Profile, Liver Function Test, Kidney Function Test, Dengue Test, Malaria Test, Typhoid Test, and Full Body Health Checkups are among the most commonly booked investigations."
-    },
-    {
-      question: "How can I book a blood test in Pinjore?",
-      answer:
-        "You can contact Shyam Budget Friendly Labs by phone or online to schedule a laboratory visit or home sample collection at your preferred time."
-    },
-    {
-      question: "Are fasting blood tests available in Pinjore?",
-      answer:
-        "Yes. Early morning fasting appointments are available for investigations such as Blood Sugar, Lipid Profile, and other fasting-required tests."
-    },
-    {
-      question: "How will I receive my pathology reports?",
-      answer:
-        "Reports are delivered digitally through WhatsApp, email, and secure online access, making it easy to share them with your doctor."
-    }
-  ],
-
-  hero: {
-    title: "Reliable Blood Testing & Home Sample Collection in Pinjore",
-    subtitle:
-      "Book affordable pathology tests with doorstep home sample collection, reliable laboratory reports, and preventive health packages throughout Pinjore and nearby areas."
-  },
-
-  healthConditions: [
-    "Diabetes Monitoring",
-    "Thyroid Disorders",
-    "Vitamin D Deficiency",
-    "Vitamin B12 Deficiency",
-    "High Cholesterol",
-    "Anemia",
-    "Kidney Disease Monitoring",
-    "Liver Function Disorders",
-    "Heart Health Assessment",
-    "Seasonal Infections",
-    "Dengue Screening",
-    "Typhoid Testing",
-    "Malaria Testing",
-    "Preventive Health Screening"
-  ],
-
-  whoShouldGetTested: [
-    "Working Professionals",
-    "Senior Citizens",
-    "Women",
-    "Children",
-    "College Students",
-    "Corporate Employees",
-    "People with Diabetes",
-    "Individuals with Thyroid Disorders",
-    "Fitness Enthusiasts",
-    "People Looking for Preventive Health Checkups",
-    "Patients with Doctor-Prescribed Blood Tests"
-  ],
-
-  sections: [
-    {
-      title: "Reliable Blood Testing Across Pinjore",
-      content: [
-        "Residents across Pinjore trust Shyam Budget Friendly Labs for accurate pathology testing, preventive health checkups, and affordable diagnostic services. Whether you require a routine blood investigation or doctor-prescribed laboratory tests, our experienced team is committed to delivering reliable results with complete convenience.",
-        "We serve individuals, families, senior citizens, corporate employees, students, and patients with chronic medical conditions by providing high-quality diagnostic services supported by partner lab processing and professional sample collection."
-      ]
-    },
-    {
-      title: "Home Sample Collection in Pinjore",
-      content: [
-        "Traveling to a diagnostic center can be difficult for elderly patients, busy professionals, young children, and individuals recovering from illness. Our doorstep blood sample collection service allows patients to undergo laboratory testing from the comfort of their homes.",
-        "Our trained phlebotomists follow strict hygiene protocols, use sterile equipment, and ensure safe sample transportation to the laboratory. Patients can schedule appointments according to their convenience and receive digital reports without unnecessary travel."
-      ]
-    },
-    {
-      title: "Comprehensive Preventive Health Checkups",
-      content: [
-        "Preventive healthcare helps detect health problems before symptoms become severe. Regular health screening enables early diagnosis of diabetes, thyroid disorders, vitamin deficiencies, high cholesterol, liver diseases, kidney disorders, anemia, and several lifestyle-related conditions.",
-        "Our preventive health packages are designed for working professionals, senior citizens, families, and individuals who wish to monitor their overall health regularly. Early diagnosis often results in simpler treatment, better disease management, and improved long-term well-being."
-      ]
-    },
-    {
-      title: "Wide Range of Blood Tests Available",
-      content: [
-        "Shyam Budget Friendly Labs provides a wide range of diagnostic investigations including CBC Tests, Blood Sugar Tests, HbA1c Diabetes Monitoring, Thyroid Profiles, Vitamin D Tests, Vitamin B12 Tests, Lipid Profiles, Liver Function Tests, Kidney Function Tests, Urine Tests, Dengue Tests, Malaria Tests, Typhoid Tests, Pregnancy Tests, Allergy Tests, and Full Body Health Checkup Packages.",
-        "All investigations are performed following standardized laboratory protocols to ensure reliable and clinically useful reports that assist doctors in making accurate treatment decisions."
-      ]
-    },
-    {
-      title: "Why Families in Pinjore Trust Shyam Budget Friendly Labs",
-      content: [
-        "Our commitment to quality, affordability, convenience, and patient satisfaction has made us one of the trusted diagnostic service providers for residents of Pinjore and nearby areas. We combine experienced healthcare staff with partner lab testing to provide dependable diagnostic services.",
-        "From online booking and home sample collection to digital report delivery and responsive customer support, every step of our diagnostic process is designed to make healthcare simple, transparent, and accessible for every patient."
-      ]
-    }
-  ],
-
-  testimonials: [
-    {
-      name: "Deepak Sharma",
-      review:
-        "Very professional home sample collection service in Pinjore. Reports were delivered quickly, and the entire experience was smooth."
-    },
-    {
-      name: "Pooja Verma",
-      review:
-        "Booked a Full Body Checkup for my parents. The staff was polite, sample collection was painless, and reports were shared on WhatsApp the same day."
-    },
-    {
-      name: "Rajesh Kumar",
-      review:
-        "Affordable pricing with accurate reports. I highly recommend Shyam Budget Friendly Labs for blood tests in Pinjore."
-    }
-  ],
-
-  facts: [
-    {
-      label: "Areas Served",
-      value: "Doorstep Collection Across Pinjore"
-    },
-    {
-      label: "Diagnostic Tests",
-      value: "Comprehensive Health Tests"
-    },
-    {
-      label: "Home Collection",
-      value: "Available 7 Days a Week"
-    },
-    {
-      label: "Report Delivery",
-      value: "WhatsApp, Email & Online Reports"
-    }
-  ],
-
- 
-
-  tags: [
-    "Blood Test in Pinjore",
-    "Pathology Lab Pinjore",
-    "Diagnostic Centre Pinjore",
-    "Blood Test Near Me Pinjore",
-    "CBC Test Pinjore",
-    "HbA1c Test Pinjore",
-    "Thyroid Test Pinjore",
-    "Vitamin D Test Pinjore",
-    "Vitamin B12 Test Pinjore",
-    "Kidney Function Test Pinjore",
-    "Liver Function Test Pinjore",
-    "Lipid Profile Pinjore",
-    "Full Body Checkup Pinjore",
-    "Home Sample Collection Pinjore",
-    "Affordable Blood Test Pinjore",
-    "Diagnostic Lab Near Me Pinjore",
-    "Health Checkup Packages Pinjore",
-    "Blood Collection at Home Pinjore",
-    "Medical Lab Pinjore",
-    "Shyam Budget Friendly Labs"
-  ],
-
-  author: "Shyam Budget Friendly Labs",
-
-  cta: {
-    title: "Book Your Blood Test in Pinjore Today",
-    description:
-      "Schedule affordable blood tests with convenient home sample collection anywhere in Pinjore. Get accurate pathology reports, preventive health checkups, and reliable diagnostic services from Shyam Budget Friendly Labs with fast digital report delivery."
-  }
-},
-{
-  id: 9,
-  slug: "kalka",
-  city: "Kalka",
-  state: "Haryana",
-
-  title: "Blood Test in Kalka",
-
-  shortDescription:
-    "Home sample collection in Kalka available on request. Call +91 9914899300 to confirm availability. Tests are processed at a partner laboratory.",
-
-
-  hours: SITE_CONFIG.hours,
-
-  areas: [
-    "Railway Road",
-    "Old Kalka",
-    "Main Bazaar",
-    "Taksal",
-    "Bitna",
-    "Parwanoo",
-    "Pinjore",
-    "Amravati",
-    "Surajpur",
-    "Sector 1 Panchkula",
-    "Sector 20 Panchkula",
-    "Sector 21 Panchkula",
-    "Baddi",
-    "Dharampur",
-    "Koti",
-    "Chandimandir"
-  ],
-
-  services: [
-    "cbc-test",
-    "fasting-blood-sugar",
-    "hba1c-test",
-    "thyroid-test-panchkula",
-    "vitamin-d-test-panchkula",
-    "vitamin-b12-test",
-    "kidney-function-test",
-    "liver-function-test",
-    "lipid-profile-test",
-    "urine-routine-examination",
-  
-  ],
-
-  seo: {
-    title:
-      "Blood Test in Kalka | Home Sample Collection & Full Body Checkup",
-
-    description:
-      "Book affordable blood tests in Kalka with Shyam Budget Friendly Labs. Get home sample collection, CBC Test, Blood Sugar Test, Thyroid Profile, HbA1c Diabetes Test, Vitamin D & B12 Tests, Lipid Profile, Kidney Function Test, Liver Function Test, Urine Tests, Full Body Health Checkups, and accurate pathology reports across Kalka and nearby areas.",
-
-    keywords: [
+    "healthConditions": [
+      "Diabetes Screening & Monitoring",
+      "Prediabetes Detection",
+      "Thyroid Disorders",
+      "Vitamin D Deficiency",
+      "Vitamin B12 Deficiency",
+      "High Cholesterol",
+      "Heart Health Assessment",
+      "Anemia Detection",
+      "Kidney Function Monitoring",
+      "Liver Function Disorders",
+      "Urinary Tract Infections (UTI)",
+      "Dengue Screening",
+      "Typhoid Testing",
+      "Malaria Testing",
+      "Seasonal Viral Infections",
+      "Routine Preventive Health Screening"
+    ],
+    "whoShouldGetTested": [
+      "Working Professionals",
+      "Senior Citizens",
+      "Women",
+      "Children",
+      "College Students",
+      "Business Owners",
+      "Corporate Employees",
+      "Patients with Diabetes",
+      "Individuals with Thyroid Disorders",
+      "People with High Blood Pressure",
+      "Fitness Enthusiasts",
+      "Pregnant Women (As Advised by Their Doctor)",
+      "Patients Recovering from Illness",
+      "Individuals Planning Annual Health Checkups",
+      "Anyone with Doctor-Prescribed Blood Tests"
+    ],
+    "sections": [
+      {
+        "title": "Commuters Descending NH-5 Toward Panchkula",
+        "content": [
+          "Downhill travellers passing Pinjore Bypass reach Sector 21 smoothly during daytime hours and review reports remotely via WhatsApp."
+        ]
+      }
+    ],
+    "testimonials": [],
+    "facts": [
+      {
+        "label": "Foothill Policy",
+        "value": "Strictly on prior request"
+      },
+      {
+        "label": "Bypass Distance",
+        "value": "~22 km down NH-5"
+      },
+      {
+        "label": "Contact Line",
+        "value": "+91 9914899300"
+      },
+      {
+        "label": "Daily Window",
+        "value": "08:00 AM – 05:00 PM"
+      }
+    ],
+    "nearbyAreas": [
+      "Railway Road Kalka",
+      "Main Bazaar",
+      "Old Kalka",
+      "Taksal",
+      "Parwanoo Border",
+      "Koti"
+    ],
+    "popularSearches": [
       "Blood Test in Kalka",
       "Pathology Lab in Kalka",
       "Diagnostic Centre Kalka",
@@ -2953,615 +1908,217 @@ Patients receive accurate pathology reports digitally through WhatsApp, email, a
       "Typhoid Test Kalka",
       "Malaria Test Kalka",
       "Full Body Checkup Kalka",
-      "Affordable Blood Test Kalka",
-      "Complete Blood Count Kalka",
-      "Health Checkup Package Kalka",
-      "Home Blood Collection Kalka",
-      "Diagnostic Lab Kalka",
+      "Affordable Blood Test Kalka"
+    ],
+    "tags": [
+      "Blood Test in Kalka",
+      "Pathology Lab Kalka",
+      "Diagnostic Centre Kalka",
       "Blood Test Near Me Kalka",
+      "Home Sample Collection Kalka",
+      "CBC Test Kalka",
+      "Complete Blood Count Kalka",
+      "Blood Sugar Test Kalka",
+      "HbA1c Test Kalka",
+      "Diabetes Test Kalka",
+      "Thyroid Test Kalka",
+      "Thyroid Profile Kalka",
+      "Vitamin D Test Kalka",
+      "Vitamin B12 Test Kalka",
+      "Lipid Profile Kalka",
+      "Kidney Function Test Kalka",
+      "Liver Function Test Kalka",
+      "Urine Routine Test Kalka",
+      "Dengue Test Kalka",
+      "Typhoid Test Kalka",
+      "Malaria Test Kalka",
       "Health Checkup Kalka",
+      "Full Body Checkup Kalka",
       "Preventive Health Checkup Kalka",
       "Blood Collection at Home Kalka",
       "Medical Lab Kalka",
+      "Affordable Blood Test Kalka",
       "Diagnostic Lab Near Me Kalka",
       "Health Packages Kalka",
       "Shyam Budget Friendly Labs"
-    ]
-  },
-
-  overview: {
-    heading: "Trusted Diagnostic & Pathology Services in Kalka",
-
-    paragraphs: [
-      `Kalka is a historic town located at the foothills of the Shivalik Hills in Haryana and serves as the gateway to Himachal Pradesh. The town connects thousands of travelers and residents through the famous Kalka-Shimla Railway while also being closely connected to Panchkula, Chandigarh, Pinjore, Parwanoo, and Baddi. Over the years, Kalka has developed into an important residential and commercial hub where people increasingly recognize the importance of preventive healthcare and timely diagnostic testing.
-
-Regular pathology investigations play a significant role in detecting diseases before symptoms become severe. Whether it is diabetes monitoring, thyroid disorders, vitamin deficiencies, liver diseases, kidney disorders, infections, or routine annual health screening, accurate laboratory testing helps doctors make informed medical decisions and allows patients to receive timely treatment.
-
-Shyam Budget Friendly Labs proudly provides reliable pathology services throughout Kalka with affordable pricing, professional home sample collection, partner lab processing, and digital reports. Our experienced team is committed to making healthcare convenient for every household by offering doorstep blood collection, quick turnaround times, and dependable diagnostic services.
-
-From routine blood investigations to comprehensive preventive health packages, we help individuals, families, senior citizens, children, working professionals, and patients with chronic medical conditions access high-quality pathology services without unnecessary travel. Our focus on patient comfort, laboratory accuracy, transparent pricing, and responsive customer support has made us a trusted choice for blood testing in Kalka and nearby locations.`,
-
-      `Kalka is one of the most important towns in northern Haryana and serves as the gateway to the beautiful hill stations of Himachal Pradesh. Located at the foothills of the Shivalik Hills, Kalka is widely known for the historic Kalka–Shimla Railway, a UNESCO World Heritage attraction, and its excellent road and rail connectivity to Panchkula, Chandigarh, Pinjore, Parwanoo, Solan, and Baddi. Along with its historical significance, Kalka has grown into a vibrant residential and commercial town where thousands of families, students, business owners, government employees, and travelers depend on quality healthcare services throughout the year.
-
-As awareness about preventive healthcare continues to increase, more people in Kalka are choosing regular blood tests to monitor their health instead of waiting for symptoms to appear. Routine pathology investigations help identify conditions such as diabetes, thyroid disorders, vitamin deficiencies, anemia, liver disease, kidney disorders, infections, and high cholesterol at an early stage. Early diagnosis allows timely treatment, prevents complications, and supports a healthier lifestyle.
-
-Shyam Budget Friendly Labs is committed to making reliable diagnostic services easily accessible for residents of Kalka by providing affordable blood tests, professional home sample collection, accurate laboratory analysis, and fast digital report delivery. Whether you need a routine blood investigation prescribed by your doctor or wish to undergo a preventive health checkup for your family, our experienced team ensures a smooth and comfortable testing experience from start to finish.
-
-We offer a comprehensive range of pathology services including Complete Blood Count (CBC), Blood Sugar Tests, HbA1c Diabetes Monitoring, Thyroid Profile (T3, T4 & TSH), Lipid Profile, Liver Function Test (LFT), Kidney Function Test (KFT), Vitamin D Test, Vitamin B12 Test, Urine Routine Examination, Dengue Test, Malaria Test, Typhoid Test, Pregnancy Tests, Allergy Testing, Infection Screening, and comprehensive Full Body Health Checkup Packages. Every investigation is processed at our partner laboratory following standard procedures.
-
-For many patients, visiting a laboratory can be challenging because of busy work schedules, advanced age, illness, or transportation issues. To make healthcare more convenient, Shyam Budget Friendly Labs offers doorstep blood sample collection throughout Kalka and surrounding areas. Our phlebotomy staff visit your home at a scheduled time, collect samples using sterile equipment, follow strict hygiene standards, and safely transport specimens under controlled temperature conditions to our partner laboratory for analysis. This service is especially helpful for senior citizens, children, pregnant women, and patients recovering from illness who prefer testing from the comfort of their homes.
-
-Preventive healthcare is becoming increasingly important because lifestyle-related diseases often develop silently. Conditions like diabetes, hypertension, thyroid disorders, high cholesterol, fatty liver disease, and vitamin deficiencies may not show noticeable symptoms during their early stages. Regular blood testing helps identify these conditions before they become serious, enabling doctors to recommend lifestyle changes or medical treatment at the right time. Annual health screening is one of the simplest ways to maintain long-term wellness for individuals of all age groups.
-
-Our preventive health packages are carefully designed to meet the needs of working professionals, senior citizens, families, corporate employees, students, and individuals looking for complete wellness assessments. These packages combine multiple diagnostic investigations into a single affordable health checkup, providing a comprehensive overview of your overall health. Regular monitoring also helps patients with existing medical conditions track treatment progress and make informed healthcare decisions with their physicians.
-
-Accuracy and reliability remain at the heart of every pathology investigation we perform. Our diagnostic collection service follows standardized operating procedures, ensuring samples are carefully handled from collection to reporting. Every sample is handled carefully from collection to reporting, ensuring consistency, precision, and patient safety throughout the testing process.
-
-In addition to quality diagnostics, we believe healthcare should be simple and stress-free. Patients can conveniently schedule appointments, choose home sample collection when required, and receive reports digitally through WhatsApp, email, or secure online access. This allows doctors to review results quickly and begin treatment without unnecessary delays while patients enjoy a hassle-free diagnostic experience.
-
-Residents from Kalka and nearby locations such as Pinjore, Parwanoo, Amravati, Taksal, Bitna, Surajpur, Baddi, Panchkula, and Chandigarh trust Shyam Budget Friendly Labs for reliable pathology services, transparent pricing, professional sample collection, and compassionate customer support. Whether you require routine blood testing, preventive health screening, chronic disease monitoring, or specialized laboratory investigations, our mission is to deliver accurate diagnostic services that help you make informed decisions about your health.
-
-By combining experienced healthcare staff, partner lab processing, affordable pricing, and convenient home sample collection, Shyam Budget Friendly Labs continues to support healthier communities across Kalka. We are dedicated to providing trusted pathology services that make preventive healthcare accessible, dependable, and convenient for every patient.`
     ],
-
-    highlights: [
-      "Convenient Home Sample Collection",
-      "Affordable Blood Tests & Health Packages",
-      "Partner Lab Testing",
-      "Quick Digital Report Delivery",
-      "Doorstep Collection Across Kalka",
-      "Comprehensive Health Tests",
-      "Home Collection Available 7 Days a Week",
-      "WhatsApp, Email & Secure Online Reports"
-    ]
-  },
-
-  popularTests: {
-    heading: "Popular Blood Tests in Kalka",
-
-    test: [
-      "cbc-test",
-      "fasting-blood-sugar",
-      "hba1c-test",
-      "thyroid-test-panchkula",
-      "vitamin-d-test-panchkula",
-      "vitamin-b12-test",
-      "lipid-profile-test",
-      "kidney-function-test",
-      "liver-function-test",
-      "urine-routine-examination",
-      "dengue-test",
-      "typhoid-test",
-      "malaria-test",
-  
-    ]
-  },
-
-  packages: [
- 
-    "executive-full-body-checkup",
-    "swasthya-mitra-advance",
-    "lipid-profile-test",
-    "vitamin-d-b12-combo",
-    "hba1c-test",
-    "senior-citizen-male-package",
-    "home-sample-collection"
-  ],
-
-  process: {
-    heading: "How to Get a Blood Test in Kalka",
-
-    steps: [
-      {
-        title: "Select Your Test",
-        description:
-          "Choose from routine blood tests, specialized investigations, or comprehensive full body health packages."
-      },
-      {
-        title: "Schedule Sample Collection",
-        description:
-          "Book convenient doorstep sample collection anywhere across Kalka and nearby areas."
-      },
-      {
-        title: "Sample Collection",
-        description:
-          "Our phlebotomy staff collect your sample safely using sterile equipment and strict hygiene protocols."
-      },
-      {
-        title: "Receive Digital Reports",
-        description:
-          "Receive accurate pathology reports through WhatsApp, email, or secure online access."
-      }
-    ]
-  },
-
-  faq: [
-    {
-      question: "Do you provide home sample collection throughout Kalka?",
-      answer:
-        "Yes. We offer doorstep blood sample collection across Kalka and nearby locations, allowing patients to book pathology tests from the comfort of their homes."
+    "author": "Shyam Budget Friendly Labs",
+    "cta": {
+      "title": "Verify Foothill Pickup Feasibility",
+      "description": "Ring +91 9914899300 to check whether an exception pickup is possible in Kalka or Taksal."
     },
-    {
-      question: "Which blood tests are most commonly booked in Kalka?",
-      answer:
-        "The most frequently booked investigations include CBC Test, Blood Sugar Test, HbA1c Test, Thyroid Profile, Lipid Profile, Liver Function Test (LFT), Kidney Function Test (KFT), Vitamin D Test, Vitamin B12 Test, Urine Routine Examination, and Full Body Health Checkup Packages."
-    },
-    {
-      question: "Can I book a Full Body Health Checkup in Kalka?",
-      answer:
-        "Yes. We provide affordable preventive health checkup packages that include multiple blood investigations to help monitor your overall health and detect potential medical conditions early."
-    },
-    {
-      question: "Are fasting blood tests available in Kalka?",
-      answer:
-        "Yes. Early morning appointments are available for fasting investigations such as Blood Sugar Tests, Lipid Profile, and other tests that require fasting. Our team will provide preparation instructions while booking your appointment."
-    },
-    {
-      question: "How will I receive my pathology reports?",
-      answer:
-        "Most reports are delivered digitally through WhatsApp, email, and secure online access, making it convenient to review or share them with your doctor."
-    },
-    {
-      question: "Why should I choose Shyam Budget Friendly Labs in Kalka?",
-      answer:
-        "Patients choose us for our accurate pathology reports, experienced collection staff, affordable pricing, convenient home sample collection, fast report delivery, and patient-focused service."
-    }
-  ],
-
-  hero: {
-    title: "Affordable Blood Tests & Home Sample Collection in Kalka",
-    subtitle:
-      "Book reliable pathology tests with doorstep home sample collection, experienced phlebotomists, fast digital reports, and preventive health packages across Kalka and surrounding areas."
-  },
-
-  healthConditions: [
-    "Diabetes Screening & Monitoring",
-    "Prediabetes Detection",
-    "Thyroid Disorders",
-    "Vitamin D Deficiency",
-    "Vitamin B12 Deficiency",
-    "High Cholesterol",
-    "Heart Health Assessment",
-    "Anemia Detection",
-    "Kidney Function Monitoring",
-    "Liver Function Disorders",
-    "Urinary Tract Infections (UTI)",
-    "Dengue Screening",
-    "Typhoid Testing",
-    "Malaria Testing",
-    "Seasonal Viral Infections",
-    "Routine Preventive Health Screening"
-  ],
-
-  whoShouldGetTested: [
-    "Working Professionals",
-    "Senior Citizens",
-    "Women",
-    "Children",
-    "College Students",
-    "Business Owners",
-    "Corporate Employees",
-    "Patients with Diabetes",
-    "Individuals with Thyroid Disorders",
-    "People with High Blood Pressure",
-    "Fitness Enthusiasts",
-    "Pregnant Women (As Advised by Their Doctor)",
-    "Patients Recovering from Illness",
-    "Individuals Planning Annual Health Checkups",
-    "Anyone with Doctor-Prescribed Blood Tests"
-  ],
-
-  sections: [
-    {
-      title: "Reliable Blood Testing Services in Kalka",
-      content: [
-        "Residents across Kalka trust Shyam Budget Friendly Labs for accurate pathology testing, preventive health checkups, and reliable diagnostic services. Whether you need a routine blood test, a doctor-prescribed investigation, or a comprehensive wellness screening, our experienced team is committed to delivering dependable results with complete convenience. Every test is performed following standardized laboratory protocols to ensure quality, accuracy, and timely reporting.",
-        "Our diagnostic services support individuals of all age groups, including children, adults, senior citizens, and patients managing chronic medical conditions. From routine health monitoring to specialized investigations, we focus on making laboratory testing affordable, accessible, and stress-free for every family in Kalka."
-      ]
-    },
-
-    {
-      title: "Convenient Home Sample Collection Across Kalka",
-      content: [
-        "Visiting a diagnostic laboratory is not always convenient, especially for senior citizens, working professionals, pregnant women, young children, and patients recovering from illness. Our doorstep blood sample collection service allows patients to undergo testing from the comfort of their homes without compromising quality or safety.",
-        "Our phlebotomy staff arrive at your preferred location with sterile equipment, follow strict hygiene protocols, and safely transport every sample to our partner laboratory under controlled temperature conditions. Patients can schedule appointments at a convenient time and receive digital pathology reports through WhatsApp, email, or secure online access, making healthcare more accessible than ever."
-      ]
-    },
-
-    {
-      title: "Comprehensive Blood Tests & Preventive Health Checkups",
-      content: [
-        "Preventive healthcare has become an essential part of maintaining long-term wellness. Regular blood investigations help detect diabetes, thyroid disorders, anemia, vitamin deficiencies, high cholesterol, kidney disease, liver disorders, infections, and several lifestyle-related conditions before noticeable symptoms appear. Early diagnosis allows doctors to recommend timely treatment and helps patients avoid future complications.",
-        "Shyam Budget Friendly Labs offers a wide range of diagnostic investigations including Complete Blood Count (CBC), Blood Sugar Tests, HbA1c Diabetes Monitoring, Thyroid Profile, Lipid Profile, Liver Function Test (LFT), Kidney Function Test (KFT), Vitamin D Test, Vitamin B12 Test, Urine Routine Examination, Dengue Test, Typhoid Test, Malaria Test, and comprehensive Full Body Health Checkup Packages. Our preventive health packages provide a convenient way to monitor multiple health parameters in a single visit."
-      ]
-    },
-
-    {
-      title: "Partner Laboratory Testing with Standardized Care",
-      content: [
-        "Accurate diagnostic reports are the foundation of effective medical treatment. At Shyam Budget Friendly Labs, samples collected by Shyam Budget Friendly Labs are processed at a partner laboratory following standardized procedures. Our trained team carefully handles each sample to maintain sample integrity throughout collection and transit.",
-        "We understand that doctors rely on pathology reports to diagnose diseases and plan treatments. That is why we follow careful sample handling protocols and focus on delivering timely digital reports. Whether you are undergoing a routine health checkup or an individual blood test, our focus is on patient convenience and clear reporting."
-      ]
-    },
-
-    {
-      title: "Why Families Across Kalka Choose Shyam Budget Friendly Labs",
-      content: [
-        "Thousands of patients prefer Shyam Budget Friendly Labs because we combine affordability, convenience, professional service, and reliable diagnostic reporting under one roof. From the moment you book your appointment until you receive your pathology report, our team works to provide a smooth and hassle-free experience. Transparent pricing, responsive customer support, and convenient home sample collection make healthcare easier for busy families and working professionals.",
-        "Our collection centre serves students, corporate employees, senior citizens, children, and patients managing long-term medical conditions by offering dependable pathology services without unnecessary waiting or complicated booking procedures. Every patient receives personalized attention, timely report delivery, and professional assistance whenever required."
-      ]
-    },
-
-    {
-      title: "Supporting Better Health Through Preventive Diagnostics",
-      content: [
-        "Many serious health conditions develop gradually and may not show noticeable symptoms during their early stages. Regular diagnostic screening allows doctors to identify potential health concerns before they become severe. Annual blood tests, diabetes monitoring, thyroid screening, cholesterol testing, kidney function assessment, and vitamin deficiency evaluation are valuable tools for maintaining long-term health and reducing future medical risks.",
-        "At Shyam Budget Friendly Labs, our goal is to encourage preventive healthcare by making high-quality diagnostic services affordable and easily accessible across Kalka. Whether you need a routine blood investigation, a comprehensive health package, or regular monitoring for an existing medical condition, our experienced team is committed to helping you make informed healthcare decisions with confidence."
+    "heroTitle": "Diagnostic Inquiries for Kalka & Shivalik Foothills",
+    "heroSubtitle": "Located at the Himachal foothills ~22 km up NH-5. Home draws in Kalka require advance telephone confirmation at +91 9914899300.",
+    "whyChoose": {
+      "features": [
+        {
+          "title": "Zero False Promises",
+          "description": "Explicitly states foothill coverage depends on advance dispatch confirmation.",
+          "icon": "shield"
+        },
+        {
+          "title": "Single-Trip Advantage",
+          "description": "Read finished test reports back home in Kalka or Parwanoo.",
+          "icon": "clock"
+        },
+        {
+          "title": "Transparent Rates",
+          "description": "Published test pricing shared upfront on call.",
+          "icon": "check"
+        }
       ]
     }
-  ],
-
-  testimonials: [
-    {
-      name: "Amit Sharma",
-      review:
-        "Excellent home sample collection service in Kalka. The technician arrived on time, the sample collection was smooth, and I received my reports digitally the very same day. Highly recommended for anyone looking for reliable pathology services."
-    },
-    {
-      name: "Neha Gupta",
-      review:
-        "I booked a Full Body Health Checkup for my parents. The booking process was simple, the staff was courteous, and the reports were detailed and easy to understand. The home collection service made everything very convenient."
-    },
-    {
-      name: "Sandeep Verma",
-      review:
-        "Affordable pricing, professional staff, and accurate pathology reports. I regularly book my diabetes and thyroid tests here because the service is always reliable and the report delivery is quick."
-    }
-  ],
-
-  facts: [
-    {
-      label: "Areas Served",
-      value: "Doorstep Collection Across Kalka"
-    },
-    {
-      label: "Diagnostic Tests",
-      value: "Comprehensive Health Tests"
-    },
-    {
-      label: "Home Collection",
-      value: "Available 7 Days a Week"
-    },
-    {
-      label: "Report Delivery",
-      value: "WhatsApp, Email & Secure Online Reports"
-    }
-  ],
-
-  nearbyAreas: [
-    "Railway Road",
-    "Old Kalka",
-    "Main Bazaar",
-    "Taksal",
-    "Bitna",
-    "Parwanoo",
-    "Pinjore",
-    "Amravati",
-    "Surajpur",
-    "Sector 1 Panchkula",
-    "Sector 20 Panchkula",
-    "Sector 21 Panchkula",
-    "Baddi",
-    "Dharampur",
-    "Koti",
-    "Chandimandir"
-  ],
-
-
-
-  popularSearches: [
-    "Blood Test in Kalka",
-    "Pathology Lab in Kalka",
-    "Diagnostic Centre Kalka",
-    "Home Sample Collection Kalka",
-    "Blood Test Near Me Kalka",
-    "CBC Test in Kalka",
-    "Blood Sugar Test Kalka",
-    "HbA1c Test Kalka",
-    "Thyroid Test Kalka",
-    "Vitamin D Test Kalka",
-    "Vitamin B12 Test Kalka",
-    "Lipid Profile Kalka",
-    "Kidney Function Test Kalka",
-    "Liver Function Test Kalka",
-    "Urine Test Kalka",
-    "Dengue Test Kalka",
-    "Typhoid Test Kalka",
-    "Malaria Test Kalka",
-    "Full Body Checkup Kalka",
-    "Affordable Blood Test Kalka"
-  ],
-
-  tags: [
-    "Blood Test in Kalka",
-    "Pathology Lab Kalka",
-    "Diagnostic Centre Kalka",
-    "Blood Test Near Me Kalka",
-    "Home Sample Collection Kalka",
-    "CBC Test Kalka",
-    "Complete Blood Count Kalka",
-    "Blood Sugar Test Kalka",
-    "HbA1c Test Kalka",
-    "Diabetes Test Kalka",
-    "Thyroid Test Kalka",
-    "Thyroid Profile Kalka",
-    "Vitamin D Test Kalka",
-    "Vitamin B12 Test Kalka",
-    "Lipid Profile Kalka",
-    "Kidney Function Test Kalka",
-    "Liver Function Test Kalka",
-    "Urine Routine Test Kalka",
-    "Dengue Test Kalka",
-    "Typhoid Test Kalka",
-    "Malaria Test Kalka",
-    "Health Checkup Kalka",
-    "Full Body Checkup Kalka",
-    "Preventive Health Checkup Kalka",
-    "Blood Collection at Home Kalka",
-    "Medical Lab Kalka",
-    "Affordable Blood Test Kalka",
-    "Diagnostic Lab Near Me Kalka",
-    "Health Packages Kalka",
-    "Shyam Budget Friendly Labs"
-  ],
-
-  author: "Shyam Budget Friendly Labs",
-
-  cta: {
-    title: "Book Your Blood Test in Kalka Today",
-    description:
-      "Schedule affordable blood tests with convenient home sample collection anywhere in Kalka. From CBC, Blood Sugar, Thyroid Profile, Vitamin D, HbA1c, Lipid Profile, Kidney & Liver Function Tests to comprehensive Full Body Health Checkups, Shyam Budget Friendly Labs provides accurate pathology reports, fast digital report delivery, and trusted diagnostic services designed to keep you and your family healthy."
-  }
-},
-{
-  id: 10,
-  slug: "new-chandigarh-mullanpur",
-  city: "New Chandigarh (Mullanpur)",
-  state: "Punjab",
-  title:
-    "Blood Test in New Chandigarh (Mullanpur) | Home Sample Collection & Full Body Checkup",
-
-  shortDescription:
-    "Book affordable blood tests in New Chandigarh (Mullanpur) with Shyam Budget Friendly Labs. Get home sample collection, CBC Test, Blood Sugar Test, Thyroid Profile, HbA1c Diabetes Test, Vitamin D & B12 Tests, Lipid Profile, Kidney Function Test, Liver Function Test, Urine Tests, Full Body Health Checkups, and accurate pathology reports across New Chandigarh, Mullanpur, Omaxe New Chandigarh, DLF Hyde Park, Eco City, and nearby areas.",
-
-
-
-  hours: SITE_CONFIG.hours,
-
-  areas: [
-    "Omaxe New Chandigarh",
-    "DLF Hyde Park",
-    "Eco City",
-    "Mullanpur Garibdass",
-    "Kansal",
-    "Karoran",
-    "Nayagaon",
-    "Kurali Road",
-    "North Mullanpur",
-    "South Mullanpur",
-    "Sector 1 New Chandigarh",
-    "Sector 2 New Chandigarh",
-    "Sector 3 New Chandigarh",
-    "Chandigarh",
-    "Mohali",
-    "Kharar"
-  ],
-
-  services: [
-    "cbc-test",
-    "fasting-blood-sugar",
-    "hba1c-test",
-    "thyroid-test-panchkula",
-    "vitamin-d-test-panchkula",
-    "vitamin-b12-test",
-    "kidney-function-test",
-    "liver-function-test",
-    "lipid-profile-test",
-    "urine-routine-examination",
-  
-  ],
-
-  seo: {
-    title:
-      "Blood Test in New Chandigarh (Mullanpur) | Home Sample Collection & Full Body Checkup",
-    description:
-      "Book affordable blood tests in New Chandigarh (Mullanpur) with Shyam Budget Friendly Labs. Get home sample collection, CBC Test, Blood Sugar Test, Thyroid Profile, HbA1c Diabetes Test, Vitamin D & B12 Tests, Lipid Profile, Kidney Function Test, Liver Function Test, Urine Tests, Full Body Health Checkups, and accurate pathology reports across New Chandigarh, Mullanpur, Omaxe New Chandigarh, DLF Hyde Park, Eco City, and nearby areas.",
-    keywords: [
-      "Blood Test in New Chandigarh",
-      "Blood Test in Mullanpur",
-      "Pathology Lab New Chandigarh",
-      "Diagnostic Centre Mullanpur",
-      "Blood Test Near Me New Chandigarh",
-      "Home Sample Collection New Chandigarh",
-      "CBC Test New Chandigarh",
-      "Complete Blood Count Mullanpur",
-      "Blood Sugar Test New Chandigarh",
-      "HbA1c Test Mullanpur",
-      "Diabetes Test New Chandigarh",
-      "Thyroid Test Mullanpur",
-      "Thyroid Profile New Chandigarh",
-      "Vitamin D Test Mullanpur",
-      "Vitamin B12 Test New Chandigarh",
-      "Lipid Profile Mullanpur",
-      "Kidney Function Test New Chandigarh",
-      "Liver Function Test Mullanpur",
-      "Urine Routine Test New Chandigarh",
-      "Dengue Test Mullanpur",
-      "Typhoid Test New Chandigarh",
-      "Malaria Test Mullanpur",
-      "Health Checkup New Chandigarh",
-      "Full Body Checkup Mullanpur",
-      "Preventive Health Checkup New Chandigarh",
-      "Blood Collection at Home Mullanpur",
-      "Medical Lab New Chandigarh",
-      "Affordable Blood Test Mullanpur",
-      "Health Packages New Chandigarh",
-      "Shyam Budget Friendly Labs"
-    ]
   },
-
-  overview: {
-    heading:
-      "Trusted Diagnostic & Pathology Services in New Chandigarh (Mullanpur)",
-
-    paragraphs: [
-      "New Chandigarh, also known as Mullanpur, is one of North India's fastest-growing planned cities located adjacent to Chandigarh in SAS Nagar (Mohali) district, Punjab. The city is home to premium residential townships, educational institutions, healthcare facilities, and rapidly expanding commercial developments. Areas such as Omaxe New Chandigarh, DLF Hyde Park, Eco City, Aerocity Extension, and GMADA sectors have attracted thousands of families seeking modern infrastructure and quality healthcare services.",
-
-      "As New Chandigarh continues to grow, preventive healthcare has become increasingly important for residents. Routine pathology investigations help detect diabetes, thyroid disorders, anemia, vitamin deficiencies, kidney disease, liver disorders, infections, and heart-related risk factors before symptoms become severe.",
-
-      "Shyam Budget Friendly Labs proudly provides reliable pathology services throughout New Chandigarh (Mullanpur) with affordable blood tests, professional home sample collection, accurate laboratory analysis, and fast digital reports. Our phlebotomy staff collect samples from your home while maintaining strict hygiene and safety standards, ensuring a comfortable testing experience.",
-
-      "Whether you require routine blood investigations, preventive health packages, chronic disease monitoring, or doctor-prescribed laboratory tests, we are committed to delivering dependable diagnostic services with transparent pricing, partner lab processing, and patient-focused care.",
-
-      "New Chandigarh (Mullanpur) is one of the most rapidly developing planned cities in North India, located in the SAS Nagar (Mohali) district of Punjab, just a few minutes from Chandigarh. Developed by GMADA as an extension of Chandigarh, the city features modern residential sectors, premium townships, educational institutions, healthcare facilities, wide roads, and green surroundings. Popular communities such as Omaxe New Chandigarh, DLF Hyde Park, Eco City, Altus Space Builders, and other residential projects have attracted thousands of families seeking a healthy and well-planned lifestyle.",
-
-      "With a growing population of professionals, families, senior citizens, and students, the demand for reliable diagnostic and pathology services has increased significantly. Regular blood tests help detect diabetes, thyroid disorders, vitamin deficiencies, anemia, liver diseases, kidney disorders, infections, and heart-related conditions before they progress into serious health problems. Preventive healthcare enables early diagnosis, timely treatment, and improved long-term wellness.",
-
-      "Shyam Budget Friendly Labs proudly provides affordable blood testing services in New Chandigarh (Mullanpur) with professional home sample collection, accurate laboratory investigations, and fast digital report delivery. Whether your doctor has prescribed a routine blood test or you wish to undergo a preventive health checkup, our experienced laboratory team ensures dependable testing with complete patient comfort.",
-
-      "We offer a comprehensive range of pathology services including Complete Blood Count (CBC), Blood Sugar Test, HbA1c Diabetes Test, Thyroid Profile (T3, T4 & TSH), Lipid Profile, Kidney Function Test (KFT), Liver Function Test (LFT), Vitamin D Test, Vitamin B12 Test, Urine Routine Examination, Dengue Test, Typhoid Test, Malaria Test, Pregnancy Tests, Infection Screening, Allergy Testing, and comprehensive Full Body Health Checkup Packages. Every investigation follows strict quality control standards to provide reliable reports that healthcare professionals can confidently use for diagnosis and treatment.",
-
-      "Many residents prefer home sample collection because it saves travel time and offers greater convenience. Our phlebotomy staff visit your home at the scheduled time, collect blood samples using sterile equipment, maintain proper hygiene protocols, and safely transport specimens under controlled temperature conditions to our partner laboratory for analysis. This service is especially beneficial for senior citizens, children, pregnant women, busy professionals, and patients recovering from illness.",
-
-      "Lifestyle-related diseases such as diabetes, hypertension, thyroid disorders, high cholesterol, fatty liver disease, and vitamin deficiencies often develop silently without noticeable symptoms. Routine blood investigations play a crucial role in identifying these conditions at an early stage, allowing doctors to recommend lifestyle changes or medical treatment before complications arise. Annual health screening is therefore recommended for individuals of all age groups.",
-
-      "Our preventive health packages are carefully designed for working professionals, families, senior citizens, students, corporate employees, and individuals seeking complete wellness assessments. These packages combine multiple blood investigations into a single affordable health checkup, helping monitor overall health while reducing the need for separate tests.",
-
-      "At Shyam Budget Friendly Labs, every blood investigation follows standardized handling procedures. Samples are processed at a partner laboratory to ensure dependable diagnostic reporting.",
-
-      "Patients can conveniently book appointments online or by phone and receive pathology reports through WhatsApp, email, or secure online access. This enables doctors to review reports quickly and begin treatment without unnecessary delays while patients enjoy a smooth and hassle-free diagnostic experience.",
-
-      "Residents from New Chandigarh (Mullanpur) and nearby locations including Omaxe New Chandigarh, DLF Hyde Park, Eco City, Kurali Road, Kansal, Chandigarh, Mohali, Nayagaon, Kharar, and surrounding areas trust Shyam Budget Friendly Labs for affordable pathology services, professional home sample collection, transparent pricing, and reliable laboratory reporting.",
-
-      "By combining experienced healthcare professionals, partner lab testing, convenient home sample collection, and patient-focused care, Shyam Budget Friendly Labs continues to make preventive healthcare easily accessible across New Chandigarh (Mullanpur). Our commitment is to provide accurate diagnostics that help every individual make informed decisions about their health and well-being."
+  {
+    "id": 10,
+    "slug": "new-chandigarh-mullanpur",
+    "city": "New Chandigarh (Mullanpur)",
+    "state": "Punjab",
+    "title": "Blood Test in New Chandigarh (Mullanpur) | Home Sample Collection & Full Body Checkup",
+    "shortDescription": "Book affordable blood tests in New Chandigarh (Mullanpur) with Shyam Budget Friendly Labs. Get home sample collection, CBC Test, Blood Sugar Test, Thyroid Profile, HbA1c Diabetes Test, Vitamin D & B12 Tests, Lipid Profile, Kidney Function Test, Liver Function Test, Urine Tests, Full Body Health Checkups, and accurate pathology reports across New Chandigarh, Mullanpur, Omaxe New Chandigarh, DLF Hyde Park, Eco City, and nearby areas.",
+    "hours": SITE_CONFIG.hours,
+    "areas": [
+      "Omaxe New Chandigarh",
+      "Eco City Mullanpur",
+      "DLF Hyde Park",
+      "Medicity Mullanpur",
+      "Mullanpur Garibdass"
     ],
-
-    highlights: [
-      "Doorstep Home Sample Collection",
-      "Affordable Diagnostic Services",
-      "Partner Lab Testing",
-      "Quick Digital Reports",
-      "Experienced Phlebotomists",
-      "Comprehensive Health Tests",
-      "Available 7 Days a Week",
-      "WhatsApp, Email & Secure Online Reports"
-    ]
-  },
-
-  popularTests: {
-    heading: "Popular Blood Tests in New Chandigarh (Mullanpur)",
-    test: [
-      "CBC Test New Chandigarh",
-      "Complete Blood Count Mullanpur",
-      "Blood Sugar Test New Chandigarh",
-      "HbA1c Test Mullanpur",
-      "Thyroid Profile New Chandigarh",
-      "Vitamin D Test Mullanpur",
-      "Vitamin B12 Test New Chandigarh",
-      "Lipid Profile Mullanpur",
-      "Kidney Function Test New Chandigarh",
-      "Liver Function Test Mullanpur",
-      "Urine Routine Test New Chandigarh",
-      "Dengue Test Mullanpur",
-      "Typhoid Test New Chandigarh",
-      "Malaria Test Mullanpur",
-      "Full Body Checkup New Chandigarh",
-      "Health Checkup Package Mullanpur",
-      "Home Blood Collection New Chandigarh",
-      "Diagnostic Lab Mullanpur",
-      "Blood Test Near Me New Chandigarh",
-      "Affordable Blood Test Mullanpur"
-    ]
-  },
-
-  packages: [
-  
-    "executive-full-body-checkup",
-    "swasthya-mitra-advance",
-    "lipid-profile-test",
-    "vitamin-d-b12-combo",
-    "hba1c-test",
-    "senior-citizen-male-package",
-    "home-sample-collection"
-  ],
-
-  process: {
-    heading: "How to Get a Blood Test in New Chandigarh (Mullanpur)",
-    steps: [
+    "services": [
+      "home-sample-collection"
+    ],
+    "seo": {
+      "title": "Blood Test in New Chandigarh Mullanpur | Outstation Request",
+      "description": "Checking diagnostic test availability in Omaxe, Eco City, or Medicity Mullanpur? Visits across the northern corridor require special confirmation via +91 9914899300.",
+      "keywords": [
+        "Blood Test New Chandigarh",
+        "Mullanpur Eco City Diagnostic Inquiry",
+        "Omaxe Blood Test"
+      ]
+    },
+    "overview": {
+      "heading": "Northern Corridor Status for New Chandigarh Townships",
+      "paragraphs": [
+        "New townships emerging around Eco City, Omaxe New Chandigarh, DLF Hyde Park, and the Medicity campus sit north of Sarangpur on the Kurali–Siswan road.",
+        "We operate zero walk-in booths inside Mullanpur Garibdass; our physical counter remains situated across the city in Haryana.",
+        "Given cross-city transit distances (~25 km), doorstep phlebotomy in Mullanpur townships is handled solely on prior phone clearance via +91 9914899300 to verify security gate rules and technician scheduling."
+      ],
+      "highlights": [
+        "~25 km Northern Corridor",
+        "Security Gate Clearance Check",
+        "Zero Local Mullanpur Desk",
+        "WhatsApp PDFs"
+      ]
+    },
+    "popularTests": {
+      "heading": "Tests Enquired About from New Chandigarh (Mullanpur)",
+      "test": [
+        "cbc-test",
+        "thyroid-profile-test",
+        "lipid-profile",
+        "hba1c-test",
+        "vitamin-d-test",
+        "vitamin-b12-test"
+      ]
+    },
+    "packages": [
+      "swasthya-mitra-premium-package",
+      "executive-full-body-checkup",
+      "vitamin-d-b12-combo",
+      "jaanch-heart-screening"
+    ],
+    "process": {
+      "heading": "Mullanpur Request Process",
+      "steps": [
+        {
+          "title": "Township Inquiry",
+          "description": "Provide your Eco City or Omaxe phase on +91 9914899300."
+        },
+        {
+          "title": "Transit Review",
+          "description": "Await confirmation on cross-city travel feasibility."
+        },
+        {
+          "title": "Partner Lab Run",
+          "description": "Collected specimens proceed to an affiliate laboratory."
+        },
+        {
+          "title": "WhatsApp Copy",
+          "description": "Digital reports arrive smoothly on your phone."
+        }
+      ]
+    },
+    "faq": [
       {
-        title: "Select Your Test",
-        description:
-          "Choose from routine blood tests, specialized investigations, preventive health packages, or doctor-prescribed laboratory tests."
+        "question": "Is a counter open near Homi Bhabha / Medicity Mullanpur?",
+        "answer": "No. Our physical collection desk operates solely in Panchkula."
       },
       {
-        title: "Schedule Sample Collection",
-        description:
-          "Book convenient home sample collection anywhere across New Chandigarh (Mullanpur) and surrounding areas."
-      },
-      {
-        title: "Sample Collection",
-        description:
-          "Our phlebotomy staff collect your sample safely using sterile equipment and strict hygiene protocols."
-      },
-      {
-        title: "Receive Digital Reports",
-        description:
-          "Receive accurate pathology reports through WhatsApp, email, or secure online access with fast turnaround times."
+        "question": "How do DLF Hyde Park or Eco City residents ask about pickup?",
+        "answer": "Call +91 9914899300 a day earlier to verify technician route availability."
       }
+    ],
+    "heroTitle": "Blood Test Inquiries for New Chandigarh & Mullanpur",
+    "heroSubtitle": "Townships across Omaxe, Eco City, and Medicity lie ~25 km north across Chandigarh. Home draws require prior phone approval.",
+    "sections": [
+      {
+        "title": "Township Security & Advance Confirmation",
+        "content": [
+          "Gated phases in Eco City and Omaxe require advance visitor entry clearance; calling a day ahead allows our coordinator to confirm feasibility."
+        ]
+      }
+    ],
+    "testimonials": [],
+    "facts": [
+      {
+        "label": "Mullanpur Policy",
+        "value": "Special request only"
+      },
+      {
+        "label": "Cross-City Distance",
+        "value": "~25 km north of Panchkula"
+      },
+      {
+        "label": "Coordinator Line",
+        "value": "+91 9914899300"
+      },
+      {
+        "label": "Testing",
+        "value": "External partner lab"
+      }
+    ],
+    "cta": {
+      "title": "Inquire About Mullanpur Visits First",
+      "description": "Call +91 9914899300 to confirm whether a cross-city visit can cover your New Chandigarh township."
+    },
+    "whyChoose": {
+      "features": [
+        {
+          "title": "Honest Transit Policy",
+          "description": "Outstation townships are scheduled strictly upon feasibility check.",
+          "icon": "check"
+        },
+        {
+          "title": "Gate Entry Coordination",
+          "description": "Advance calls simplify township visitor entry.",
+          "icon": "users"
+        },
+        {
+          "title": "Zero Extra Trips",
+          "description": "Completed reports delivered straight to WhatsApp.",
+          "icon": "clock"
+        }
+      ]
+    },
+    "nearbyAreas": [
+      "Omaxe New Chandigarh",
+      "Eco City Mullanpur",
+      "DLF Hyde Park",
+      "Medicity Mullanpur",
+      "Mullanpur Garibdass"
     ]
   },
-
-  faq: [
-    {
-      question:
-        "Do you provide home sample collection in New Chandigarh (Mullanpur)?",
-      answer:
-        "Yes. We offer doorstep blood sample collection throughout New Chandigarh (Mullanpur), including Omaxe New Chandigarh, DLF Hyde Park, Eco City, North Mullanpur, South Mullanpur, Kansal, Karoran, and nearby areas."
-    },
-    {
-      question:
-        "Which blood tests are commonly booked in New Chandigarh?",
-      answer:
-        "The most frequently booked investigations include CBC Test, Blood Sugar Test, HbA1c Test, Thyroid Profile, Lipid Profile, Liver Function Test (LFT), Kidney Function Test (KFT), Vitamin D Test, Vitamin B12 Test, Urine Routine Examination, and Full Body Health Checkup Packages."
-    },
-    {
-      question:
-        "Can I book a Full Body Health Checkup in New Chandigarh?",
-      answer:
-        "Yes. We offer comprehensive preventive health checkup packages that include multiple blood investigations to evaluate your overall health and detect potential medical conditions at an early stage."
-    },
-    {
-      question:
-        "Are fasting blood tests available in New Chandigarh?",
-      answer:
-        "Yes. Early morning appointments are available for fasting investigations such as Blood Sugar Tests, Lipid Profile, and other doctor-prescribed fasting tests. Our team will guide you regarding preparation while booking your appointment."
-    },
-    {
-      question: "How will I receive my pathology reports?",
-      answer:
-        "Most pathology reports are delivered digitally through WhatsApp, email, and secure online access. This allows you to easily share reports with your doctor whenever required."
-    },
-    {
-      question:
-        "Why should I choose Shyam Budget Friendly Labs in New Chandigarh?",
-      answer:
-        "Patients choose us for our accurate pathology reports, experienced collection staff, affordable pricing, convenient home sample collection, fast report delivery, and patient-focused diagnostic services."
-    }
-  ],
-
-
-},
-{
+  {
   id: 11,
 
   slug: "cbc-test-in-chandigarh",
@@ -6758,4 +5315,5 @@ The test checks 18 parameters, including colour, protein, sugar, ketones, blood,
     "Book your urine routine and microscopy test with simple sample collection, reliable testing, and fast digital report delivery.",
 }
 ];
+
 

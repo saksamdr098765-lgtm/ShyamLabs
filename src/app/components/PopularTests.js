@@ -143,7 +143,7 @@ export default function PopularTests() {
             href="/tests"
             className="shrink-0 inline-flex items-center gap-1.5 rounded-xl border border-[#0A4F8A]/30 bg-white px-4 py-2.5 text-xs font-bold text-[#0A4F8A] hover:bg-[#0A4F8A] hover:text-white transition shadow-2xs self-start md:self-auto"
           >
-            <span>Browse All 60 Tests</span>
+            <span>Browse All {tests.length} Tests</span>
             <FiArrowRight size={13} />
           </Link>
         </div>

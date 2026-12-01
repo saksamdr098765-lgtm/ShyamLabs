@@ -4,10 +4,12 @@ import { tests } from "@/app/data/tests";
 import SITE_CONFIG from "@/app/siteConfig";
 import TestsClient from "./TestsClient";
 
+const totalTestsCount = (tests || []).length;
+const indexableTests = (tests || []).filter((t) => t.indexable !== false);
+
 export const metadata = {
   title: "Diagnostic Blood & Urine Tests in Panchkula - Price List & Home Collection",
-  description:
-    "Browse 60 diagnostic blood and urine tests available at Shyam Budget Friendly Labs in Panchkula. Check transparent prices, preparation requirements, and book doorstep sample collection.",
+  description: `Browse ${totalTestsCount} diagnostic blood and urine tests available at Shyam Budget Friendly Labs in Panchkula. Check listed prices, preparation requirements, and schedule doorstep sample collection.`,
   alternates: {
     canonical: `${SITE_CONFIG.url}/tests`,
   },
@@ -17,8 +19,7 @@ export const metadata = {
   },
   openGraph: {
     title: "Diagnostic Blood & Urine Tests in Panchkula - Price List & Home Collection",
-    description:
-      "Browse 60 diagnostic blood and urine tests available at Shyam Budget Friendly Labs in Panchkula. Check transparent prices, preparation requirements, and book doorstep sample collection.",
+    description: `Browse ${totalTestsCount} diagnostic blood and urine tests available at Shyam Budget Friendly Labs in Panchkula. Check listed prices, preparation requirements, and schedule doorstep sample collection.`,
     url: `${SITE_CONFIG.url}/tests`,
     siteName: SITE_CONFIG.name,
     type: "website",
@@ -35,8 +36,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Diagnostic Blood & Urine Tests in Panchkula - Price List & Home Collection",
-    description:
-      "Browse 60 diagnostic blood and urine tests available at Shyam Budget Friendly Labs in Panchkula. Check transparent prices, preparation requirements, and book doorstep sample collection.",
+    description: `Browse ${totalTestsCount} diagnostic blood and urine tests available at Shyam Budget Friendly Labs in Panchkula. Check listed prices, preparation requirements, and schedule doorstep sample collection.`,
     images: [`${SITE_CONFIG.url}/og-default.jpg`],
   },
 };
@@ -67,9 +67,9 @@ export default function TestsHubPage() {
     "@id": `${SITE_CONFIG.url}/tests#itemlist`,
     name: "Diagnostic Blood & Urine Tests",
     description:
-      "Comprehensive directory of diagnostic laboratory tests and profiles available in Panchkula.",
-    numberOfItems: (tests || []).length,
-    itemListElement: (tests || []).map((test, index) => ({
+      "Directory of indexable diagnostic laboratory tests and profiles available in Panchkula.",
+    numberOfItems: indexableTests.length,
+    itemListElement: indexableTests.map((test, index) => ({
       "@type": "ListItem",
       position: index + 1,
       url: `${SITE_CONFIG.url}/tests/${test.slug}`,
@@ -120,7 +120,7 @@ export default function TestsHubPage() {
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-blue-200 bg-blue-50 text-[#0A4F8A] text-xs font-bold uppercase tracking-wider mb-4">
             <FiActivity size={13} />
-            <span>60 Diagnostic Investigations</span>
+            <span>{totalTestsCount} Diagnostic Investigations</span>
           </div>
 
           {/* Exactly One H1 */}

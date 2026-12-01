@@ -1,4 +1,5 @@
 import TrackingLink from "@/app/components/TrackingLink";
+import SITE_CONFIG from "@/app/siteConfig";
 import {
   FiCheckCircle,
   FiMapPin,
@@ -11,8 +12,13 @@ export default function LocationOverview({ location }) {
     "Blood Tests",
     "Preventive Health Packages",
     "Home Sample Collection",
-    "Quick Report Delivery",
+    "Digital Reports",
   ];
+  const cityLabel = location.city || "Panchkula";
+  const stateLabel =
+    location.state && location.state.toLowerCase() !== cityLabel.toLowerCase()
+      ? `${cityLabel}, ${location.state}`
+      : cityLabel;
 
   return (
     <section className="bg-white py-8 sm:py-12 lg:py-16">
@@ -22,11 +28,11 @@ export default function LocationOverview({ location }) {
           <div>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-[#0A4F8A]">
               <FiMapPin className="h-3.5 w-3.5" />
-              Healthcare in {location.city || "Panchkula"}
+              Healthcare in {cityLabel}
             </span>
 
             <h2 className="mt-3 text-2xl font-black leading-tight text-slate-900 sm:text-3xl lg:text-4xl">
-              Diagnostic Laboratory Serving {location.city || "Panchkula"}, {location.state || "Haryana"}
+              {location.overview?.heading || `Diagnostic Collection & Testing for ${stateLabel}`}
             </h2>
 
             {(location.overview?.paragraphs || []).map((paragraph, index) => (
@@ -65,7 +71,7 @@ export default function LocationOverview({ location }) {
             </h3>
 
             <p className="mt-2 text-xs leading-5 text-slate-600 sm:text-sm">
-              We provide reliable laboratory testing using modern equipment, experienced staff, and strict quality control standards.
+              {SITE_CONFIG.safeCopy.labDescription} Collection centre at Booth No. 199, Sector 21, Panchkula.
             </p>
 
             {/* Services */}

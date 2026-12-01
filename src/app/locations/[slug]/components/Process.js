@@ -1,4 +1,5 @@
 import TrackedWhatsappLink from "@/app/components/TrackedWhatsappLink";
+import SITE_CONFIG from "@/app/siteConfig";
 import {
   FiCalendar,
   FiUserCheck,
@@ -13,25 +14,25 @@ const steps = [
     icon: FiCalendar,
     title: "Book Your Test",
     description:
-      "Schedule online, by phone, or WhatsApp for in-lab or home sample collection.",
+      "Schedule by phone or WhatsApp for collection at Sector 21 Panchkula or home sample collection.",
   },
   {
     icon: FiUserCheck,
     title: "Sample Collection",
     description:
-      "Experienced staff collect your sample using sterile single-use equipment.",
+      "Sample collection at Booth No. 199, Sector 21, Panchkula or scheduled doorstep visit.",
   },
   {
     icon: FiActivity,
-    title: "Lab Analysis",
+    title: "Partner Lab Processing",
     description:
-      "Samples processed using automated technology and strict quality control.",
+      "Tests are processed at a partner laboratory.",
   },
   {
     icon: FiFileText,
     title: "Receive Reports",
     description:
-      "Reports delivered fast digitally or in print for timely healthcare decisions.",
+      "Digital reports delivered on WhatsApp. Reports typically within 24 hours, depending on the test.",
   },
 ];
 

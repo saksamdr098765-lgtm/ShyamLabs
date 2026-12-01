@@ -1,5 +1,6 @@
 import TrackingLink from "@/app/components/TrackingLink";
 import TrackedWhatsappLink from "@/app/components/TrackedWhatsappLink";
+import SITE_CONFIG from "@/app/siteConfig";
 import {
   FiHome,
   FiArrowRight,
@@ -11,35 +12,42 @@ import {
 import { FaWhatsapp } from "react-icons/fa";
 
 export default function HomeCollection({ location }) {
+  const city = location.city || "Panchkula";
+  const isConfirmedCity = (SITE_CONFIG.confirmedServiceAreas || ["Panchkula"])
+    .map((c) => c.toLowerCase())
+    .includes(city.toLowerCase());
+
   const benefits = [
-    "Convenient Home Visits",
-    "Doorstep Collection",
-    "Sterile Collection",
-    "Fast Digital Reports",
-    "Affordable Pricing",
-    "Safe Transportation",
+    isConfirmedCity ? "Home Sample Collection" : "On-Request Home Collection",
+    "Partner Lab Processing",
+    "Digital Reports",
+    "Sector 21 Panchkula Centre",
+    "Published Test Prices",
+    "WhatsApp Scheduling",
   ];
 
   const steps = [
     {
       icon: FiCalendar,
       title: "Book Appointment",
-      text: "Choose a date & time for sample collection.",
+      text: isConfirmedCity
+        ? "Choose a convenient date & time for sample collection."
+        : `Call or WhatsApp to confirm home collection availability in ${city}.`,
     },
     {
       icon: FiHome,
-      title: "Home Visit",
-      text: "Phlebotomist collects your sample at home.",
+      title: "Sample Collection",
+      text: "Sample collected at your doorstep or at Booth 199, Sector 21, Panchkula.",
     },
     {
       icon: FiShield,
-      title: "Safe Processing",
-      text: "Secure transport to lab for testing.",
+      title: "Partner Lab Processing",
+      text: "Tests are processed at a partner laboratory.",
     },
     {
       icon: FiClock,
       title: "Receive Reports",
-      text: "Fast digital & print report delivery.",
+      text: SITE_CONFIG.trustFlags.reportTimeText,
     },
   ];
 
@@ -55,11 +63,15 @@ export default function HomeCollection({ location }) {
             </span>
 
             <h2 className="mt-3 text-2xl font-black leading-tight text-slate-900 sm:text-3xl lg:text-4xl">
-              Home Blood Sample Collection in {location.city || "Panchkula"}
+              {isConfirmedCity
+                ? `Home Blood Sample Collection in ${city}`
+                : `Home Sample Collection Inquiries in ${city}`}
             </h2>
 
             <p className="mt-3 text-xs leading-5 text-slate-600 sm:text-base sm:leading-7">
-              Skip the hassle of visiting the lab. Blood samples are collected safely from your home with strict hygiene standards.
+              {isConfirmedCity
+                ? "Home sample collection is available in Panchkula. Tests are processed at a partner laboratory."
+                : `Home sample collection in ${city} is available on request. Contact us via call or WhatsApp to confirm slot availability, or visit Booth No. 199, Sector 21, Panchkula.`}
             </p>
 
             {/* Benefits */}

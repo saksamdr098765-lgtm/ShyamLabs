@@ -78,7 +78,7 @@ flowchart TD
 - **Fix 11 (Overhaul Remaining 12 Blog Posts) [Effort: L]:** Complete full implementation of `blog-audit.csv`: Widal vs Typhidot, Lipid Profile short forms, KFT creatinine, LFT enzymes, Dengue NS1/platelets, Vitamin D/B12.
 - **Fix 12 (Structured Data / JSON-LD Overhaul) [Effort: M]:** Fix `BlogPosting` schema author type (change from `Person` to `Organization`); ensure ISO 8601 publication dates; implement clean `MedicalBusiness` schema on homepage with verified Panchkula geo coordinates and service area polygons.
 - **Fix 13 (Deploy Mandatory Legal Infrastructure) [Effort: M]:** Create `/privacy-policy`, `/terms`, `/cancellation-refund`, and `/medical-disclaimer` pages with transparent phlebotomy terms and Grievance Officer details.
-- **Fix 14 (Doorway Location Cleanup & Local Page Enhancement) [Effort: M]:** Rewrite core service area pages (`/locations/panchkula`, `/locations/chandigarh`, `/locations/mohali`, `/locations/zirakpur`) with unique local copy, phlebotomy dispatch hubs, and neighborhood coverage.
+- **Fix 14 (Doorway Location Cleanup & Local Page Enhancement) [Effort: M]:** Rewrite core service area pages (`/locations/panchkula`, `/locations/chandigarh`, `/locations/mohali`, `/locations/zirakpur`) with unique local copy and neighborhood coverage.
 
 ### Priority P3: Backlink Acquisition, Doctor Alliances & Entity Authority (Days 46–90)
 - **Fix 15 (Local Medical Citations & Alliances) [Effort: L]:** Partner with local private clinics, gyms, societies, and resident welfare associations (RWAs) in Panchkula and Chandigarh for health camp tie-ups and local editorial backlinks.
@@ -252,7 +252,7 @@ Winnable Queries (Pos 1 - 15, High Impr, 0 Clicks)
   - **Primary Telephone:** +91 99148 99300
 - **Current Defect on Site:** Many pages present Shyam Labs as if it were physically situated in central Chandigarh, Mohali, or Patiala, creating geographical confusion.
 - **Correct Strategic Architecture:**
-  - Primary Physical Hub: **Panchkula** (Booth 199, Sector 21).
+  - Primary Collection Centre: **Panchkula** (Booth 199, Sector 21).
   - Service Area Business (SAB) Coverage: **Chandigarh, Mohali, Zirakpur, Pinjore, Kalka** (served via doorstep sample collection).
 
 ### 2. Google Business Profile (GBP) Remediation Checklist

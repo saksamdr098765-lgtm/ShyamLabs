@@ -2,6 +2,7 @@ import TrackingLink from "@/app/components/TrackingLink";
 import TrackedPhoneLink from "@/app/components/TrackedPhoneLink";
 import TrackedWhatsappLink from "@/app/components/TrackedWhatsappLink";
 import SITE_CONFIG from "@/app/siteConfig";
+import { tests } from "@/app/data/tests";
 import {
   FiMapPin,
   FiPhone,
@@ -13,12 +14,16 @@ import {
 import { FaWhatsapp } from "react-icons/fa";
 
 const features = [
-  "Advanced Diagnostic Technology",
-  "Fast & Accurate Reports",
+  "Partner Lab Processing",
+  "Digital Reports",
   "Home Sample Collection",
 ];
 
 export default function Hero({ location }) {
+  const isConfirmedCity = (SITE_CONFIG.confirmedServiceAreas || ["Panchkula"])
+    .map((c) => c.toLowerCase())
+    .includes((location.city || "").toLowerCase());
+
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-[#0A4F8A] via-blue-900 to-slate-900 pt-28 pb-6 sm:pt-32 sm:pb-10 lg:pt-36 lg:pb-16">
       {/* Background Glow */}
@@ -34,7 +39,9 @@ export default function Hero({ location }) {
             {/* Badge */}
             <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold text-white backdrop-blur sm:text-sm">
               <FiMapPin className="h-3.5 w-3.5" />
-              Trusted Lab in {location.city || "Panchkula"}
+              {isConfirmedCity
+                ? `Collection Centre & Home Collection — ${location.city}`
+                : `Blood Tests for ${location.city} (On Request)`}
             </span>
 
             {/* Heading */}
@@ -81,14 +88,14 @@ export default function Hero({ location }) {
             <div className="mt-6 grid grid-cols-2 gap-2.5 sm:grid-cols-4 sm:gap-3">
               <div className="rounded-xl bg-white/10 p-3 text-center backdrop-blur sm:p-4">
                 <FiActivity className="mx-auto h-5 w-5 text-green-300" />
-                <p className="mt-1 text-lg font-black text-white sm:text-xl">100+</p>
-                <p className="text-[10px] text-blue-100 sm:text-xs">Lab Tests</p>
+                <p className="mt-1 text-lg font-black text-white sm:text-xl">{tests.length}</p>
+                <p className="text-[10px] text-blue-100 sm:text-xs">Tests Listed</p>
               </div>
 
               <div className="rounded-xl bg-white/10 p-3 text-center backdrop-blur sm:p-4">
                 <FiShield className="mx-auto h-5 w-5 text-green-300" />
-                <p className="mt-1 text-lg font-black text-white sm:text-xl">100%</p>
-                <p className="text-[10px] text-blue-100 sm:text-xs">Accurate</p>
+                <p className="mt-1 text-lg font-black text-white sm:text-xl">Digital</p>
+                <p className="text-[10px] text-blue-100 sm:text-xs">WhatsApp Reports</p>
               </div>
 
               <div className="rounded-xl bg-white/10 p-3 text-center backdrop-blur sm:p-4">
@@ -96,13 +103,17 @@ export default function Hero({ location }) {
                 <p className="mt-1 truncate text-base font-black text-white sm:text-lg">
                   {location.city || "Panchkula"}
                 </p>
-                <p className="text-[10px] text-blue-100 sm:text-xs">Service Area</p>
+                <p className="text-[10px] text-blue-100 sm:text-xs">
+                  {isConfirmedCity ? "Confirmed Area" : "On Request"}
+                </p>
               </div>
 
               <div className="rounded-xl bg-white/10 p-3 text-center backdrop-blur sm:p-4">
                 <FiHome className="mx-auto h-5 w-5 text-green-300" />
                 <p className="mt-1 text-base font-black text-white sm:text-lg">Home</p>
-                <p className="text-[10px] text-blue-100 sm:text-xs">Collection</p>
+                <p className="text-[10px] text-blue-100 sm:text-xs">
+                  {isConfirmedCity ? "Collection" : "Call to Confirm"}
+                </p>
               </div>
             </div>
           </div>
@@ -110,15 +121,15 @@ export default function Hero({ location }) {
           {/* Right Card */}
           <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-xl sm:p-6">
             <span className="inline-flex rounded-full bg-blue-100 px-2.5 py-0.5 text-xs font-semibold text-[#0A4F8A]">
-              Why Choose Us
+              Sample Collection
             </span>
 
             <h2 className="mt-2 text-lg font-bold sm:text-xl">
-              Trusted Care in {location.city || "Panchkula"}
+              Testing for {location.city || "Panchkula"}
             </h2>
 
             <p className="mt-1.5 text-xs leading-5 text-slate-600 sm:text-sm">
-              Experienced professionals, modern diagnostic tech, and patient-first reporting.
+              {SITE_CONFIG.safeCopy.labDescription}
             </p>
 
             {/* Features */}
@@ -135,7 +146,7 @@ export default function Hero({ location }) {
                   <div>
                     <h3 className="text-xs font-bold text-slate-900 sm:text-sm">{item}</h3>
                     <p className="text-[11px] text-slate-500 leading-4">
-                      Quality diagnostics with patient-first care.
+                      {SITE_CONFIG.trustFlags.reportTimeText}
                     </p>
                   </div>
                 </div>

@@ -1,4 +1,6 @@
 import TrackingLink from "@/app/components/TrackingLink";
+import SITE_CONFIG from "@/app/siteConfig";
+import { tests } from "@/app/data/tests";
 import {
   FiShield,
   FiClock,
@@ -19,10 +21,14 @@ const iconMap = {
 };
 
 export default function WhyChooseUs({ location }) {
+  const isConfirmedCity = (SITE_CONFIG.confirmedServiceAreas || ["Panchkula"])
+    .map((c) => c.toLowerCase())
+    .includes((location.city || "").toLowerCase());
+
   const featuresList = location.whyChoose?.features || [
-    { title: "Standardized Testing Protocols", description: "Samples processed on modern diagnostic platforms at partner laboratories.", icon: "shield" },
-    { title: "Same Day Fast Reports", description: "Receive digital reports on WhatsApp & Email within 24 Hours.", icon: "clock" },
-    { title: "Doorstep Home Collection", description: "Doorstep sample collection at your scheduled time.", icon: "check" },
+    { title: "Partner Lab Processing", description: "Tests are processed at a partner laboratory.", icon: "shield" },
+    { title: "Digital Reports", description: `Receive digital reports on WhatsApp. ${SITE_CONFIG.trustFlags.reportTimeText}.`, icon: "clock" },
+    { title: "Home Sample Collection", description: isConfirmedCity ? "Home sample collection available in Panchkula." : `Home sample collection in ${location.city} is available on request.`, icon: "check" },
   ];
 
   return (
@@ -31,15 +37,15 @@ export default function WhyChooseUs({ location }) {
         {/* Header */}
         <div className="mx-auto max-w-3xl text-center">
           <span className="inline-flex rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-[#0A4F8A]">
-            Why Choose Us
+            Collection &amp; Reporting
           </span>
 
           <h2 className="mt-3 text-2xl font-black leading-tight text-slate-900 sm:text-3xl lg:text-4xl">
-            Why Patients in {location.city || "Panchkula"} Trust Shyam Labs
+            Diagnostic Testing Support for {location.city || "Panchkula"}
           </h2>
 
           <p className="mt-3 text-xs leading-5 text-slate-600 sm:text-base sm:leading-7">
-            Dependable pathology services through modern technology, experienced professionals, and patient care.
+            {SITE_CONFIG.safeCopy.labDescription}
           </p>
         </div>
 
@@ -74,11 +80,13 @@ export default function WhyChooseUs({ location }) {
           <div className="grid items-center gap-6 lg:grid-cols-[1fr_260px]">
             <div>
               <h3 className="text-xl font-bold sm:text-2xl lg:text-3xl">
-                Accurate Diagnostics. Trusted Healthcare.
+                Diagnostic Testing &amp; Digital Reports
               </h3>
 
               <p className="mt-2 text-xs leading-5 text-blue-100 sm:text-base sm:leading-7">
-                Whether you need a routine blood test, preventive health screening, or health packages, our team is dedicated to providing reliable results in {location.city || "Panchkula"}.
+                {isConfirmedCity
+                  ? "Walk in to Booth No. 199, Sector 21, Panchkula or schedule doorstep sample collection."
+                  : `Home sample collection in ${location.city} is available on request. Call ${SITE_CONFIG.phone} to confirm availability.`}
               </p>
 
               <div className="mt-4">
@@ -96,23 +104,23 @@ export default function WhyChooseUs({ location }) {
             {/* Mini Stats */}
             <div className="grid grid-cols-2 gap-2 text-center sm:gap-3">
               <div className="rounded-xl bg-white/10 p-3 backdrop-blur">
-                <p className="text-xl font-black text-white sm:text-2xl">100+</p>
-                <p className="text-[10px] text-blue-100 sm:text-xs">Lab Tests</p>
+                <p className="text-xl font-black text-white sm:text-2xl">{tests.length}</p>
+                <p className="text-[10px] text-blue-100 sm:text-xs">Tests Listed</p>
               </div>
 
               <div className="rounded-xl bg-white/10 p-3 backdrop-blur">
-                <p className="text-xl font-black text-white sm:text-2xl">Fast</p>
+                <p className="text-xl font-black text-white sm:text-2xl">Digital</p>
                 <p className="text-[10px] text-blue-100 sm:text-xs">Report Delivery</p>
               </div>
 
               <div className="rounded-xl bg-white/10 p-3 backdrop-blur">
-                <p className="text-xl font-black text-white sm:text-2xl">100%</p>
-                <p className="text-[10px] text-blue-100 sm:text-xs">Accurate</p>
+                <p className="text-xl font-black text-white sm:text-2xl">Partner</p>
+                <p className="text-[10px] text-blue-100 sm:text-xs">Lab Processing</p>
               </div>
 
               <div className="rounded-xl bg-white/10 p-3 backdrop-blur">
-                <p className="text-xl font-black text-white sm:text-2xl">Care</p>
-                <p className="text-[10px] text-blue-100 sm:text-xs">Patient First</p>
+                <p className="text-xl font-black text-white sm:text-2xl">Daily</p>
+                <p className="text-[10px] text-blue-100 sm:text-xs">08 AM – 05 PM</p>
               </div>
             </div>
           </div>

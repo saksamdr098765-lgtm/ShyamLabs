@@ -25,7 +25,7 @@ export default function PopularTests({ location }) {
           </h2>
 
           <p className="mt-3 text-xs leading-5 text-slate-600 sm:text-base sm:leading-7">
-            Book individual laboratory tests in {location.city || "Panchkula"} with doorstep sample collection & fast report turnaround.
+            View listed diagnostic tests for {location.city || "Panchkula"}. Tests are processed at a partner laboratory with digital reports on WhatsApp.
           </p>
         </div>
 

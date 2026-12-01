@@ -43,6 +43,8 @@ export async function generateMetadata({ params }) {
     ? `${SITE_CONFIG.url}${test.hero.image}`
     : `${SITE_CONFIG.url}/og-default.jpg`;
 
+  const isIndexable = test.indexable === true;
+
   return {
     title: cleanTitle,
     description,
@@ -50,7 +52,7 @@ export async function generateMetadata({ params }) {
       canonical: url,
     },
     robots: {
-      index: true,
+      index: isIndexable,
       follow: true,
     },
     openGraph: {
@@ -112,19 +114,19 @@ export default async function TestSlugPage({ params }) {
   };
 
   const effectiveHero = test.hero || {
-    badge: "Home Sample Collection Available",
+    badge: "Home Sample Collection",
     title: `${test.name} in Panchkula`,
     description:
       test.description ||
       test.shortDescription ||
-      `Book ${test.name} with convenient home sample collection in Panchkula from Shyam Labs. Affordable price of ₹${test.price} with fast digital reports.`,
-    reportTime: test.reportTime || "Reports typically within 24 hours",
+      `Book ${test.name} with home sample collection in Panchkula. Tests are processed at a partner laboratory. Price: ₹${test.price} (subject to master price list).`,
+    reportTime: SITE_CONFIG.trustFlags.reportTimeText,
     homeCollection: "Available in Panchkula",
     trustPoints: [
       "Home Sample Collection",
       "Digital Reports",
-      `₹${test.price} Test Price`,
-      "Partner Lab Processing",
+      `₹${test.price} (subject to master price list)`,
+      "Tests processed at a partner laboratory",
     ],
     bookButton: `Book ${test.name}`,
     phone: `tel:${SITE_CONFIG.phone}`,
@@ -132,67 +134,67 @@ export default async function TestSlugPage({ params }) {
 
   const effectiveQuickFacts = test.quickFacts || {
     sample: test.sampleType || "Blood Sample",
-    reportTime: test.reportTime || "Reports typically within 24 hours",
+    reportTime: SITE_CONFIG.trustFlags.reportTimeText,
     fasting: test.fasting ? "10-12 Hrs Fasting" : "Not Required",
     homeCollection: "Available in Panchkula",
     ageGroup: "All Age Groups",
   };
 
   const effectiveWhyChooseUs = test.whyChooseUs || {
-    title: `Why Choose Shyam Labs for ${test.name}?`,
-    description: `Convenient sample collection, accurate partner laboratory testing, and transparent pricing in Panchkula.`,
+    title: `${test.name} — Sample Collection & Reporting`,
+    description: `Home sample collection in Panchkula. Tests are processed at a partner laboratory.`,
     items: [
       {
         title: "Home Sample Collection",
-        description: "Doorstep phlebotomy service across Panchkula.",
+        description: "Doorstep sample collection available in Panchkula.",
       },
       {
-        title: "Affordable Pricing",
-        description: `Published test price of ₹${test.price} with transparent billing.`,
+        title: "Published Test Price",
+        description: `Listed test price is ₹${test.price} (subject to master price list).`,
       },
       {
-        title: "Digital Report Delivery",
-        description: "Receive PDF diagnostic test reports directly on WhatsApp.",
+        title: "Digital Reports",
+        description: `Digital test reports are shared via WhatsApp. ${SITE_CONFIG.trustFlags.reportTimeText}.`,
       },
       {
         title: "Partner Lab Processing",
-        description: "All patient samples are processed at an accredited partner laboratory.",
+        description: "Tests are processed at a partner laboratory.",
       },
     ],
   };
 
   const effectiveBookingProcess = test.bookingProcess || {
     title: `How to Book Your ${test.name} in Panchkula`,
-    description: `Booking diagnostic tests with Shyam Labs is fast and simple.`,
+    description: `Schedule home sample collection or visit our Sector 21, Panchkula collection centre.`,
     steps: [
       {
         title: "Select Test",
-        description: `Select ${test.name} and submit your booking request online or via call.`,
+        description: `Select ${test.name} and submit your booking request via WhatsApp or phone.`,
       },
       {
         title: "Sample Collection",
-        description: "A phlebotomist arrives at your home in Panchkula to collect your sample.",
+        description: "Sample collection at your home in Panchkula or at Booth 199, Sector 21, Panchkula.",
       },
       {
         title: "Partner Lab Testing",
-        description: "Your specimen is transported and tested under controlled laboratory conditions.",
+        description: "Tests are processed at a partner laboratory.",
       },
       {
         title: "Receive Report",
-        description: "Your digital test report is delivered within the standard turnaround period.",
+        description: `${SITE_CONFIG.trustFlags.reportTimeText}.`,
       },
     ],
   };
 
   const effectivePricePreview = test.pricePreview || {
     title: `${test.name} Price in Panchkula`,
-    description: `Check the latest price for ${test.name} and schedule convenient doorstep sample collection in Panchkula.`,
+    description: `Listed price for ${test.name} (subject to master price list). Home sample collection available in Panchkula.`,
     price: test.price,
   };
 
   const effectiveCTA = test.cta || {
-    title: `Book ${test.name} with Home Collection`,
-    description: `Convenient doorstep sample collection in Panchkula with digital report delivery. Contact Shyam Labs to schedule your appointment.`,
+    title: `Book ${test.name} in Panchkula`,
+    description: `Home sample collection available in Panchkula, with digital report delivery. Contact Shyam Labs to schedule an appointment.`,
     buttonText: `Book ${test.name}`,
   };
 

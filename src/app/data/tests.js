@@ -22,6 +22,7 @@ export const tests = [
   // =========================
  {
   slug: "mp-antigen-test",
+    indexable: true,
   name: "Malaria Antigen Test (MP Antigen)",
   shortName: "MP Antigen",
   category: "Haematology",
@@ -318,6 +319,7 @@ export const tests = [
 },
    {
     slug: "esr-test",
+    indexable: false,
     name: "Erythrocyte Sedimentation Rate",
     shortName: "ESR",
     category: "Haematology",
@@ -337,6 +339,7 @@ export const tests = [
 
   {
     slug: "platelet-count",
+    indexable: false,
     name: "Platelet Count",
     shortName: "Platelet",
     category: "Haematology",
@@ -354,6 +357,7 @@ export const tests = [
 
   {
     slug: "absolute-eosinophil-count",
+    indexable: false,
     name: "Absolute Eosinophil Count",
     shortName: "AEC",
     category: "Haematology",
@@ -371,6 +375,7 @@ export const tests = [
   },
 {
   slug: "vitamin-d-test",
+    indexable: true,
   name: "Vitamin D Test (25-OH)",
   shortName: "Vitamin D",
   category: "Vitamin Test",
@@ -665,6 +670,7 @@ export const tests = [
 },
 {
   slug: "vitamin-b12-test",
+    indexable: true,
   name: "Vitamin B12 Test (Serum Cobalamin)",
   shortName: "Vitamin B12",
   category: "Vitamin Test",
@@ -964,6 +970,7 @@ export const tests = [
 },
  {
   slug: "thyroid-profile-test",
+    indexable: true,
   name: "Thyroid Profile Test",
   shortName: "Thyroid Profile",
   category: "Thyroid Function",
@@ -1258,6 +1265,7 @@ export const tests = [
 
 {
   slug: "cbc-test",
+    indexable: true,
   name: "Complete Blood Count",
   shortName: "CBC",
   category: "Haematology",
@@ -1576,6 +1584,7 @@ export const tests = [
 
   {
     slug: "peripheral-blood-film",
+    indexable: false,
     name: "Peripheral Blood Film",
     shortName: "PBF",
     category: "Haematology",
@@ -1594,6 +1603,7 @@ export const tests = [
 
   {
     slug: "bleeding-time-clotting-time",
+    indexable: false,
     name: "Bleeding Time & Clotting Time",
     shortName: "BT / CT",
     category: "Haematology",
@@ -1616,6 +1626,7 @@ export const tests = [
 
   {
     slug: "glucose-tolerance-test",
+    indexable: false,
     name: "Glucose Tolerance Test",
     shortName: "GTT",
     category: "Biochemistry",
@@ -1634,6 +1645,7 @@ export const tests = [
 
   {
     slug: "glucose-challenge-test",
+    indexable: false,
     name: "Glucose Challenge Test",
     shortName: "GCT",
     category: "Biochemistry",
@@ -1652,6 +1664,7 @@ export const tests = [
 
  {
   slug: "blood-sugar-test",
+    indexable: true,
   name: "Blood Sugar Test",
   shortName: "FBS / PPBS / RBS",
   category: "Biochemistry",
@@ -1957,6 +1970,7 @@ export const tests = [
 
 {
   slug: "kidney-function-test",
+    indexable: true,
   name: "Kidney Function Test (KFT / RFT)",
   shortName: "KFT / RFT",
   category: "Kidney Function",
@@ -2266,6 +2280,7 @@ export const tests = [
 
 {
   slug: "blood-urea",
+    indexable: false,
   name: "Blood Urea",
   shortName: "Urea",
   category: "Kidney Function",
@@ -2284,6 +2299,7 @@ export const tests = [
 
 {
   slug: "serum-creatinine",
+    indexable: false,
   name: "Serum Creatinine",
   shortName: "Creatinine",
   category: "Kidney Function",
@@ -2302,6 +2318,7 @@ export const tests = [
 
 {
   slug: "uric-acid-test",
+    indexable: false,
   name: "Uric Acid Test",
   shortName: "Uric Acid",
   category: "Kidney Function",
@@ -2320,6 +2337,7 @@ export const tests = [
 
 {
   slug: "total-protein-test",
+    indexable: false,
   name: "Total Protein Test",
   shortName: "Protein",
   category: "Kidney Function",
@@ -2338,6 +2356,7 @@ export const tests = [
 
 {
   slug: "serum-albumin",
+    indexable: false,
   name: "Serum Albumin",
   shortName: "Albumin",
   category: "Kidney Function",
@@ -2356,6 +2375,7 @@ export const tests = [
 
 {
   slug: "serum-globulin",
+    indexable: false,
   name: "Serum Globulin",
   shortName: "Globulin",
   category: "Kidney Function",
@@ -2378,6 +2398,7 @@ export const tests = [
 
 {
   slug: "lipid-profile",
+    indexable: true,
   name: "Lipid Profile",
   shortName: "Lipid Profile",
   category: "Cholesterol Test",
@@ -2677,6 +2698,7 @@ export const tests = [
 
 {
   slug: "total-cholesterol",
+    indexable: false,
   name: "Total Cholesterol",
   shortName: "Cholesterol",
   category: "Cholesterol Test",
@@ -2695,6 +2717,7 @@ export const tests = [
 
 {
   slug: "triglycerides-test",
+    indexable: false,
   name: "Triglycerides Test",
   shortName: "Triglycerides",
   category: "Cholesterol Test",
@@ -2713,6 +2736,7 @@ export const tests = [
 
 {
   slug: "hdl-cholesterol",
+    indexable: false,
   name: "HDL Cholesterol",
   shortName: "HDL",
   category: "Cholesterol Test",
@@ -2731,6 +2755,7 @@ export const tests = [
 
 {
   slug: "ldl-cholesterol",
+    indexable: false,
   name: "LDL Cholesterol",
   shortName: "LDL",
   category: "Cholesterol Test",
@@ -2749,6 +2774,7 @@ export const tests = [
 
 {
   slug: "vldl-cholesterol",
+    indexable: false,
   name: "VLDL Cholesterol",
   shortName: "VLDL",
   category: "Cholesterol Test",
@@ -2771,6 +2797,7 @@ export const tests = [
 
 {
   slug: "liver-function-test",
+    indexable: true,
   name: "Liver Function Test",
   shortName: "LFT",
   category: "Liver Function",
@@ -3084,6 +3111,7 @@ export const tests = [
 
 {
   slug: "bilirubin-total",
+    indexable: false,
   name: "Serum Bilirubin Total",
   shortName: "Total Bilirubin",
   category: "Liver Function",
@@ -3102,6 +3130,7 @@ export const tests = [
 
 {
   slug: "bilirubin-direct",
+    indexable: false,
   name: "Serum Bilirubin Direct",
   shortName: "Direct Bilirubin",
   category: "Liver Function",
@@ -3120,6 +3149,7 @@ export const tests = [
 
 {
   slug: "bilirubin-indirect",
+    indexable: false,
   name: "Serum Bilirubin Indirect",
   shortName: "Indirect Bilirubin",
   category: "Liver Function",
@@ -3138,6 +3168,7 @@ export const tests = [
 
 {
   slug: "sgot-test",
+    indexable: false,
   name: "SGOT (AST)",
   shortName: "SGOT",
   category: "Liver Function",
@@ -3156,6 +3187,7 @@ export const tests = [
 
 {
   slug: "sgpt-test",
+    indexable: false,
   name: "SGPT (ALT)",
   shortName: "SGPT",
   category: "Liver Function",
@@ -3174,6 +3206,7 @@ export const tests = [
 
 {
   slug: "alkaline-phosphatase-test",
+    indexable: false,
   name: "Alkaline Phosphatase",
   shortName: "ALP",
   category: "Liver Function",
@@ -3195,6 +3228,7 @@ export const tests = [
 
 {
   slug: "widal-test",
+    indexable: true,
   name: "Widal Test",
   shortName: "Widal",
   category: "Serology",
@@ -3490,6 +3524,7 @@ export const tests = [
 
 {
   slug: "typhidot-test",
+    indexable: true,
   name: "Typhidot Test (IgM & IgG)",
   shortName: "Typhidot",
   category: "Serology",
@@ -3804,6 +3839,7 @@ export const tests = [
 
 {
   slug: "crp-quantitative-test",
+    indexable: false,
   name: "C-Reactive Protein Quantitative",
   shortName: "CRP Quantitative",
   category: "Serology",
@@ -3839,6 +3875,7 @@ export const tests = [
 
 {
   slug: "aso-quantitative-test",
+    indexable: false,
   name: "Anti Streptolysin O Quantitative",
   shortName: "ASO Quantitative",
   category: "Serology",
@@ -3857,6 +3894,7 @@ export const tests = [
 
 {
   slug: "vdrl-test",
+    indexable: false,
   name: "VDRL Test",
   shortName: "VDRL",
   category: "Serology",
@@ -3875,6 +3913,7 @@ export const tests = [
 
 {
   slug: "hiv-1-2-test",
+    indexable: false,
   name: "HIV I & II Test",
   shortName: "HIV I & II",
   category: "Serology",
@@ -3893,6 +3932,7 @@ export const tests = [
 
 {
   slug: "hbsag-test",
+    indexable: false,
   name: "HBsAg Test",
   shortName: "HBsAg",
   category: "Serology",
@@ -3910,6 +3950,7 @@ export const tests = [
 },
 {
   slug: "hba1c-test",
+    indexable: true,
   name: "HbA1c Test (Glycated Hemoglobin)",
   shortName: "HbA1c",
   category: "Biochemistry",
@@ -4216,6 +4257,7 @@ export const tests = [
 },
 {
   slug: "hcv-test",
+    indexable: false,
   name: "Hepatitis C Virus Test",
   shortName: "HCV",
   category: "Serology",
@@ -4234,6 +4276,7 @@ export const tests = [
 
 {
   slug: "blood-group-test",
+    indexable: false,
   name: "Blood Group Test",
   shortName: "Blood Group",
   category: "Blood Test",
@@ -4252,6 +4295,7 @@ export const tests = [
 
 {
   slug: "mantoux-test",
+    indexable: false,
   name: "Mantoux Test",
   shortName: "Mantoux",
   category: "Serology",
@@ -4287,6 +4331,7 @@ export const tests = [
 
 {
   slug: "ra-factor-quantitative-test",
+    indexable: false,
   name: "RA Factor Quantitative",
   shortName: "RA Quantitative",
   category: "Serology",
@@ -4309,6 +4354,7 @@ export const tests = [
 
 {
   slug: "electrolyte-profile",
+    indexable: false,
   name: "Electrolyte Profile",
   shortName: "Electrolytes",
   category: "Electrolytes",
@@ -4327,6 +4373,7 @@ export const tests = [
 
 {
   slug: "serum-sodium",
+    indexable: false,
   name: "Serum Sodium",
   shortName: "Sodium",
   category: "Electrolytes",
@@ -4345,6 +4392,7 @@ export const tests = [
 
 {
   slug: "serum-potassium",
+    indexable: false,
   name: "Serum Potassium",
   shortName: "Potassium",
   category: "Electrolytes",
@@ -4363,6 +4411,7 @@ export const tests = [
 
 {
   slug: "serum-chloride",
+    indexable: false,
   name: "Serum Chloride",
   shortName: "Chloride",
   category: "Electrolytes",
@@ -4381,6 +4430,7 @@ export const tests = [
 
 {
   slug: "serum-calcium",
+    indexable: false,
   name: "Serum Calcium",
   shortName: "Calcium",
   category: "Electrolytes",
@@ -4403,6 +4453,7 @@ export const tests = [
 
 {
   slug: "serum-amylase",
+    indexable: false,
   name: "Serum Amylase",
   shortName: "Amylase",
   category: "Enzyme Test",
@@ -4421,6 +4472,7 @@ export const tests = [
 
 {
   slug: "cpk-mb-test",
+    indexable: false,
   name: "CPK-MB Test",
   shortName: "CPK-MB",
   category: "Cardiac Marker",
@@ -4439,6 +4491,7 @@ export const tests = [
 
 {
   slug: "troponin-t-test",
+    indexable: false,
   name: "Troponin-T Test",
   shortName: "Trop-T",
   category: "Cardiac Marker",
@@ -4457,6 +4510,7 @@ export const tests = [
 
 {
   slug: "dengue-test",
+    indexable: true,
   name: "Dengue Test (NS1, IgM & IgG)",
   shortName: "Dengue",
   category: "Infectious Disease",
@@ -4760,6 +4814,7 @@ export const tests = [
 
 {
   slug: "chikungunya-igm-test",
+    indexable: false,
   name: "Chikungunya IgM Test",
   shortName: "Chikungunya IgM",
   category: "Infectious Disease",
@@ -4781,6 +4836,7 @@ export const tests = [
 
 {
   slug: "urine-examination",
+    indexable: true,
   name: "Urine Routine & Microscopy (Urine R/M)",
   shortName: "Urine Routine",
   category: "Urine Test",
@@ -5095,6 +5151,7 @@ export const tests = [
 
 {
   slug: "semen-examination",
+    indexable: false,
   name: "Semen Examination",
   shortName: "Semen Analysis",
   category: "Fertility Test",
@@ -5113,6 +5170,7 @@ export const tests = [
 
 {
   slug: "stool-examination",
+    indexable: false,
   name: "Stool Examination",
   shortName: "Stool Routine",
   category: "Stool Test",
@@ -5131,6 +5189,7 @@ export const tests = [
 
 {
   slug: "sputum-afb-test",
+    indexable: false,
   name: "Sputum for AFB",
   shortName: "AFB Test",
   category: "Microbiology",
@@ -5149,6 +5208,7 @@ export const tests = [
 
 {
   slug: "gram-stain-test",
+    indexable: false,
   name: "Gram Stain",
   shortName: "Gram Stain",
   category: "Microbiology",

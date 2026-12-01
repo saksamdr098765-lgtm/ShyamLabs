@@ -191,6 +191,11 @@ export default function PricePreview({ pricePreview, slug, test }) {
               <p className="mt-1 text-4xl font-extrabold text-[#0A4F8A] sm:text-5xl">
                 {typeof displayPrice === "number" ? `₹${displayPrice}` : displayPrice ? `₹${displayPrice}` : "Contact for Price"}
               </p>
+              {test?.indexable === false && (
+                <p className="mt-1 text-[11px] font-medium text-slate-500">
+                  Prices subject to master price list.
+                </p>
+              )}
 
               <div className="mt-4 flex flex-wrap gap-2.5 items-center justify-start lg:justify-end">
                 <TrackedWhatsappLink

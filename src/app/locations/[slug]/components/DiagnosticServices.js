@@ -1,4 +1,5 @@
 import { services } from "@/app/data/services";
+import SITE_CONFIG from "@/app/siteConfig";
 import TrackingLink from "@/app/components/TrackingLink";
 import {
   FiArrowRight,
@@ -10,14 +11,17 @@ export default function DiagnosticServices({ location }) {
   const availableServices = (services || []).filter((service) =>
     (location.services || []).includes(service.slug)
   );
+  const isConfirmedCity = (SITE_CONFIG.confirmedServiceAreas || ["Panchkula"])
+    .map((c) => c.toLowerCase())
+    .includes((location.city || "").toLowerCase());
 
   const features = [
-    "Modern Lab Equipment",
-    "Experienced Professionals",
-    "Quality-Controlled Testing",
-    "Fast & Accurate Reports",
-    "Affordable Healthcare",
-    "Patient-Focused Care",
+    "Partner Lab Processing",
+    "Home Sample Collection",
+    "Digital Reports on WhatsApp",
+    "Collection Centre in Panchkula",
+    "Clear Price Listing",
+    "Open Daily 8 AM – 5 PM",
   ];
 
   return (
@@ -30,11 +34,13 @@ export default function DiagnosticServices({ location }) {
           </span>
 
           <h2 className="mt-3 text-2xl font-black leading-tight text-slate-900 sm:text-3xl lg:text-4xl">
-            Laboratory Services Available in {location.city || "Panchkula"}
+            {isConfirmedCity
+              ? `Diagnostic Services in ${location.city || "Panchkula"}`
+              : `Sample Collection Services for ${location.city} (On Request)`}
           </h2>
 
           <p className="mt-3 text-xs leading-5 text-slate-600 sm:text-base sm:leading-7">
-            Comprehensive pathology & diagnostic services for preventive care, disease diagnosis, and routine wellness.
+            {SITE_CONFIG.safeCopy.labDescription}
           </p>
         </div>
 
