@@ -31,7 +31,7 @@
 
 - **Build:** `npm run build` exited `0`, **121/121** static pages built.
 - **Schema Validation (`node scripts/validate-schema.js`):** Validated **116** built HTML pages (**639** JSON-LD blocks), **0** mismatches, **0** errors, **0** forbidden schema keys/types (`ratingValue`, `review`, `aggregateRating`, `hasCredential`, `accreditedBy`, `medicalSpecialty`, `SearchAction` all absent from JSON-LD).
-- **Sitemap (`public/sitemap-0.xml`):** **87** canonical `https://www.shyambudgetfriendlylabs.com/...` URLs. Includes `/privacy-policy` & `/medical-disclaimer`; excludes all **29** noindexed pages (`14` `/prices/*`, `13` `/locations/*-in-chandigarh`, `/terms`, `/refund-cancellation`) and all **46** unbuilt draft `/tests/*` slugs.
+- **Sitemap (`public/sitemap-0.xml`):** **114** canonical `https://www.shyambudgetfriendlylabs.com/...` URLs. Includes `/privacy-policy`, `/medical-disclaimer`, all **14 `/prices/*`** pages, and all **23 `/locations/*`** pages (`index, follow`); excludes the **2** draft legal pages (`/terms`, `/refund-cancellation` with `noindex, follow`) and the **46** unbuilt draft `/tests/*` slugs.
 - **Link & HTML Checks:** **0** broken internal links across all 116 HTML pages, **0** redirect chains, **0** pages with `H1 != 1`.
 
 ---
@@ -57,13 +57,13 @@ Every unresolved factual/legal/commercial item remains safely isolated in `SITE_
 
 ## 4. Google Search Console (GSC) Next Actions After Deployment
 
-1. **Resubmit Sitemaps:** Open GSC -> *Sitemaps* -> resubmit `https://www.shyambudgetfriendlylabs.com/sitemap.xml` (and verify `sitemap-0.xml` parses **87** clean URLs with 0 fetch errors).
+1. **Resubmit Sitemaps:** Open GSC -> *Sitemaps* -> resubmit `https://www.shyambudgetfriendlylabs.com/sitemap.xml` (and verify `sitemap-0.xml` parses **114** clean URLs with 0 fetch errors).
 2. **Request Indexing on Priority Pages:** Use *URL Inspection -> Test Live URL -> Request Indexing* on:
    - `/` (Homepage)
    - `/tests` and top published tests (`/tests/cbc-test`, `/tests/widal-test`, `/tests/typhidot-test`, `/tests/mp-antigen-test`, `/tests/blood-sugar-test`, `/tests/lipid-profile`, `/tests/thyroid-profile-test`, `/tests/vitamin-d-test`)
-   - `/packages`, `/locations/panchkula`, `/privacy-policy`, `/medical-disclaimer`
+   - `/packages`, `/locations/panchkula`, `/prices/blood-test-price-panchkula`, `/privacy-policy`, `/medical-disclaimer`
    - Upgraded blogs (`/blogs/widal-vs-typhidot-test`, `/blogs/malaria-test-symptoms-treatment-guide`, `/blogs/fbs-rbs-ppbs-normal-range`, `/blogs/urine-routine-test-guide`)
-3. **Monitor GSC Indexing -> Pages Report:** Expect planned de-indexing of the `noindex,follow` `/prices/*` (14) and `/locations/*-in-chandigarh` (13) URLs, `/terms` & `/refund-cancellation` (2), and `404` cleanup of the 46 removed draft `/tests/*` URLs while authority consolidates on canonical `/tests/*` and `/locations/panchkula`. Watch *Enhancements* (Breadcrumb & FAQ) for 0 schema errors.
+3. **Monitor GSC Indexing -> Pages Report:** Expect `/terms` & `/refund-cancellation` (2) as intentional `noindex,follow` drafts, and `404` cleanup of the 46 removed draft `/tests/*` URLs while all **114** canonical sitemap URLs remain indexed. Watch *Enhancements* (Breadcrumb & FAQ) for 0 schema errors.
 
 ---
 

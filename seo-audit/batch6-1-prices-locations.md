@@ -1,7 +1,7 @@
 # Batch 6.1 Audit: `/prices/*` and `/locations/*-in-chandigarh` Near-Duplicate Analysis
 
 **Date:** December 1, 2026  
-**Rule Applied:** Every `/prices/*` and `/locations/*-in-chandigarh` page that has **>50% text similarity** (cosine similarity on built `<main>` HTML) or shares the **same primary keyword** as its matching `/tests/` page receives `robots: noindex,follow`, retains a **self-referencing canonical**, and is **removed from `sitemap-0.xml`**. All pages remain live (`200 OK`, none deleted) so you may opt to restore 301 redirects instead.
+**Updated Status (Client Override):** All **14 `/prices/*`** pages and all **13 `/locations/*-in-chandigarh`** pages were restored to **indexable (`index, follow`)**, kept live (`200 OK`, self-referencing canonicals), re-added to **`public/sitemap-0.xml`**, and linked from the site footer (`Test Price List` -> `/prices/blood-test-price-panchkula`, `Panchkula Centre` -> `/locations/panchkula`) alongside blog, price, location, and test interlinks. The metrics table below is preserved for reference.
 
 ---
 

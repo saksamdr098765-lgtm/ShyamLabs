@@ -39,6 +39,14 @@ const links = [
     path: "/packages",
   },
   {
+    name: "Test Price List",
+    path: "/prices/blood-test-price-panchkula",
+  },
+  {
+    name: "Panchkula Centre",
+    path: "/locations/panchkula",
+  },
+  {
     name: "Health Blogs",
     path: "/blogs",
   },

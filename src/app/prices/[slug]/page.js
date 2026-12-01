@@ -37,10 +37,6 @@ export async function generateMetadata({ params }) {
     alternates: {
       canonical: url,
     },
-    robots: {
-      index: false,
-      follow: true,
-    },
     openGraph: {
       title: cleanTitle,
       description,

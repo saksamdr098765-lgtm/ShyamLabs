@@ -42,22 +42,12 @@ export async function generateMetadata({ params }) {
     ? `${SITE_CONFIG.url}${location.coverImage}`
     : `${SITE_CONFIG.url}/og-default.jpg`;
 
-  const isNearDuplicateProgrammatic = location.slug.endsWith("-in-chandigarh");
-
   return {
     title: cleanTitle,
     description: location.seo?.description || location.shortDescription,
     alternates: {
       canonical: url,
     },
-    ...(isNearDuplicateProgrammatic
-      ? {
-          robots: {
-            index: false,
-            follow: true,
-          },
-        }
-      : {}),
     openGraph: {
       title: cleanTitle,
       description: location.seo?.description || location.shortDescription,
