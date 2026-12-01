@@ -13,9 +13,9 @@ export const SITE_CONFIG = {
   logo: "/logo.png",
   ogImage: "/og-default.jpg",
   favicon: "/favicon.ico",
-  hours: "08:00-20:00",
-  openingHoursDisplay: "Monday to Saturday: 08:00 AM – 08:00 PM",
-  openingHoursSchema: "Mo-Sa 08:00-20:00",
+  hours: "08:00-17:00",
+  openingHoursDisplay: "Daily (Including Sunday): 08:00 AM – 05:00 PM",
+  openingHoursSchema: "Mo-Su 08:00-17:00",
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
@@ -26,9 +26,10 @@ export const SITE_CONFIG = {
         "Thursday",
         "Friday",
         "Saturday",
+        "Sunday",
       ],
       opens: "08:00",
-      closes: "20:00",
+      closes: "17:00",
     },
   ],
   phone: "+919914899300",
@@ -73,7 +74,7 @@ export const SITE_CONFIG = {
     trainedPhlebotomistsClaim: false,
     equipmentClaim: null,
     qualityControlClaim: null,
-    hoursConfirmed: false,
+    hoursConfirmed: true,
   },
 
   // Safe factual fallback copy

@@ -1494,7 +1494,7 @@ Shyam Budget Friendly Labs is committed to making quality diagnostic testing aff
     paragraphs: [
       `Shyam Budget Friendly Labs operates its central collection centre at Booth No. 199, Sector 21, Panchkula (Near Doon Public School, 134117). We provide transparent pricing, professional sample collection, and convenient digital report delivery on WhatsApp for individuals, families, and senior citizens throughout Panchkula.`,
 
-      `Our Sector 21 centre is open Monday to Saturday from 08:00 AM to 08:00 PM for walk-in sample submission. For patients who prefer testing at home, we provide dedicated doorstep phlebotomy across Panchkula (with home collection in Chandigarh, Mohali, and Zirakpur available on request). Samples are collected and processed at a partner laboratory.`,
+      `Our Sector 21 centre is open daily (including Sunday) from 08:00 AM to 05:00 PM for walk-in sample submission. For patients who prefer testing at home, we provide dedicated doorstep phlebotomy across Panchkula (with home collection in Chandigarh, Mohali, and Zirakpur available on request). Samples are collected and processed at a partner laboratory.`,
 
       `Most requested diagnostic blood tests in Panchkula include:
 • Complete Blood Count (CBC) — ₹200 (Measures Hb, RBC, WBC, and Platelet count)
@@ -5555,7 +5555,7 @@ The test shows your average blood sugar over the past 2-3 months, giving doctors
 
   coverImage: "/locations/chandigarh-vitamin-b12-test.jpeg",
 
-  hours: "08:00-20:00",
+  hours: SITE_CONFIG.hours,
 
   areas: ["Chandigarh", "Panchkula", "Mohali"],
 
@@ -5798,7 +5798,7 @@ The test measures serum vitamin B12, helping doctors decide whether you are defi
 
   coverImage: "/locations/chandigarh-kidney-function-test.jpeg",
 
-  hours: "08:00-20:00",
+  hours: SITE_CONFIG.hours,
 
   areas: ["Chandigarh", "Panchkula", "Mohali"],
 
@@ -6043,7 +6043,7 @@ The KFT evaluates creatinine, urea, uric acid, eGFR, and electrolytes, giving do
 
   coverImage: "/locations/chandigarh-malaria-test.jpeg",
 
-  hours: "08:00-20:00",
+  hours: SITE_CONFIG.hours,
 
   areas: ["Chandigarh", "Panchkula", "Mohali"],
 
@@ -6285,7 +6285,7 @@ The malaria antigen (MP) test checks for Plasmodium vivax and falciparum antigen
 
   coverImage: "/locations/chandigarh-blood-sugar-test.jpeg",
 
-  hours: "08:00-20:00",
+  hours: SITE_CONFIG.hours,
 
   areas: ["Chandigarh", "Panchkula", "Mohali"],
 
@@ -6530,7 +6530,7 @@ We offer fasting, post-prandial, and random blood sugar tests, and many people a
 
   coverImage: "/locations/chandigarh-urine-test.jpeg",
 
-  hours: "08:00-20:00",
+  hours: SITE_CONFIG.hours,
 
   areas: ["Chandigarh", "Panchkula", "Mohali"],
 

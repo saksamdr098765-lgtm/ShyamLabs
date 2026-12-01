@@ -12,7 +12,7 @@
 Under Batch 5 Scope C and the Client Decision Policy:
 1. **Preserve Commercial Package Families:** Do **NOT** delete or rename `Swasthya Mitra`, `Aarogyam`, `Jaanch`, or `Paleo` URLs, as these brand names drive essential search traffic (e.g. `swasthya-mitra-premium-package` drove 43 clicks and 530 impressions) and remain under formal client authorization review.
 2. **Eliminate Single-Test & Service Duplicates:** Single blood tests that were erroneously published as packages (`fasting-blood-sugar`, `random-blood-sugar`, `lipid-profile-test`, `home-sample-collection`, and `vitamin-d3-vitamin-b12-screening`) are removed from the packages catalogue and 301 redirected to their canonical `/tests/[slug]` or `/services/` destinations.
-3. **Propose Merges for Zero-Impression Tiers:** Near-duplicate tier packages with 0 GSC impressions are flagged for consolidation into their primary impression-bearing counterpart.
+3. **No Further Package Merging:** Near-duplicate tier packages (`Swasthya Mitra`, `Aarogyam`, `Jaanch`, `Health Camps`, `Fever Panels`) remain live separate pages per client policy ("dont consolidate in future batches").
 4. **Zero Price Changes:** All live pricing remains untouched pending receipt of the client's official Master Price Schedule.
 
 ---
@@ -47,34 +47,28 @@ Under Batch 5 Scope C and the Client Decision Policy:
 | `/package-detail-page/vitamin-d3-vitamin-b12-screening` | Vitamin D3 + Vitamin B12 Screening | 2 | ₹599 | **0** | **0** | 0.0 | Vitamin Screening | **301 REDIRECT -> `/package-detail-page/vitamin-d-b12-combo`.** Duplicate combo package with conflicting price (₹599 vs ₹749). |
 | `/package-detail-page/home-sample-collection` | Home Sample Collection | 0 | ₹0 | **0** | **0** | 0.0 | Service Placeholder | **301 REDIRECT -> `/services/home-sample-collection`.** Non-package service placeholder; redirect to live service page. |
 | `/package-detail-page/essential-health-tests` | Essential Health Tests | 3 | ₹250 | **0** | **0** | 0.0 | General Checkup | **KEEP.** Low-cost entry bundle (CBC, Sugar, Urine) suitable for budget-conscious patients. |
-| `/package-detail-page/health-checkup-camp` | Health Checkup Camp | 13 | ₹1,250 | **0** | **0** | 0.0 | Health Camps | **PROPOSED MERGE -> `/package-detail-page/mega-health-checkup-premium-package`.** Zero impressions; identical camp positioning. |
-| `/package-detail-page/fever-panel-advance` | Fever Panel Advance | 7 | ₹1,100 | **0** | **0** | 0.0 | Fever Screening | **PROPOSED MERGE -> `/package-detail-page/fever-panel-basic`.** Zero impressions; near-duplicate of Fever Panel Basic. |
-| `/package-detail-page/jaanch-heart-screening` | Jaanch Heart Screening | 7 | ₹899 | **0** | **0** | 0.0 | Jaanch Heart | **PROPOSED MERGE -> `/package-detail-page/jaanch-heart-comprehensive`.** Zero impressions; lower tier of Jaanch Heart Comprehensive. |
-| `/package-detail-page/jaanch-heart-advanced` | Jaanch Heart Advanced | 7 | ₹2,199 | **0** | **0** | 0.0 | Jaanch Heart | **PROPOSED MERGE -> `/package-detail-page/jaanch-heart-comprehensive`.** Zero impressions; intermediate tier of Jaanch Heart Comprehensive. |
+| `/package-detail-page/health-checkup-camp` | Health Checkup Camp | 13 | ₹1,250 | **0** | **0** | 0.0 | Health Camps | **KEEP LIVE (200 OK).** Separate package landing page. |
+| `/package-detail-page/fever-panel-advance` | Fever Panel Advance | 7 | ₹1,100 | **0** | **0** | 0.0 | Fever Screening | **KEEP LIVE (200 OK).** Separate package landing page. |
+| `/package-detail-page/jaanch-heart-screening` | Jaanch Heart Screening | 7 | ₹899 | **0** | **0** | 0.0 | Jaanch Heart | **KEEP LIVE (200 OK).** Preserved under client policy. |
+| `/package-detail-page/jaanch-heart-advanced` | Jaanch Heart Advanced | 7 | ₹2,199 | **0** | **0** | 0.0 | Jaanch Heart | **KEEP LIVE (200 OK).** Preserved under client policy. |
 | `/package-detail-page/aarogyam-xl-pro` | Aarogyam XL Pro | 21 | ₹9,999 | **0** | **0** | 0.0 | Aarogyam Pro | **KEEP (Preserved).** Ultra-premium tier (₹9,999); preserved under client authorization policy. |
-| `/package-detail-page/aarogyam-tax-saver-basic-utsh` | Aarogyam Tax Saver Basic with UTSH | 15 | ₹2,500 | **0** | **0** | 0.0 | Tax Saver 80D | **PROPOSED MERGE -> `/package-detail-page/aarogyam-tax-saver-advanced-utsh`.** Basic tier with 0 impressions; consolidate into Advanced tier. |
+| `/package-detail-page/aarogyam-tax-saver-basic-utsh` | Aarogyam Tax Saver Basic with UTSH | 15 | ₹2,500 | **0** | **0** | 0.0 | Tax Saver 80D | **KEEP LIVE (200 OK).** Preserved under client policy. |
 | `/package-detail-page/monsoon-gastro-infection-panel` | Monsoon Gastro Infection Panel | 15 | ₹1,999 | **0** | **0** | 0.0 | Seasonal Panel | **KEEP.** Highly specific clinical panel for waterborne enteric illnesses (typhoid, cholera, hepatitis). |
 | `/package-detail-page/executive-full-body-checkup` | Executive Full Body Checkup | 13 | ₹1,800 | **0** | **0** | 0.0 | Full Body Corporate | **KEEP.** Essential anchor corporate wellness package. |
 | `/package-detail-page/jaanch-thyroid-profile-advanced` | Jaanch Thyroid Profile Advanced | 8 | ₹2,500 | **0** | **0** | 0.0 | Jaanch Thyroid | **KEEP (Preserved).** Specialized antibody/thyroid panel; preserved under client decision policy. |
-| `/package-detail-page/jaanch-heat-shield-basic` | Jaanch Heat Shield Basic | 7 | ₹1,199 | **0** | **0** | 0.0 | Seasonal Heat Shield | **PROPOSED MERGE -> `/package-detail-page/jaanch-heat-shield-advanced`.** Zero impressions; lower tier of Heat Shield. |
+| `/package-detail-page/jaanch-heat-shield-basic` | Jaanch Heat Shield Basic | 7 | ₹1,199 | **0** | **0** | 0.0 | Seasonal Heat Shield | **KEEP LIVE (200 OK).** Preserved under client policy. |
 | `/package-detail-page/jaanch-heat-shield-advanced` | Jaanch Heat Shield Advanced | 12 | ₹2,499 | **0** | **0** | 0.0 | Seasonal Heat Shield | **KEEP.** Seasonal electrolyte/hydration heat stress panel. |
 | `/package-detail-page/paleo-profile-basic-new` | Paleo Profile - Basic New | 95 | ₹2,900 | **0** | **0** | 0.0 | Paleo Diet Profile | **KEEP (Preserved).** Specialized lifestyle screening; preserved under client decision policy. |
-| `/package-detail-page/mega-health-checkup-advance-package` | Mega Health Checkup Camp - Advance | 89 | ₹799 | **0** | **0** | 0.0 | Health Camps | **PROPOSED MERGE -> `/package-detail-page/mega-health-checkup-premium-package`.** Zero impressions; near-duplicate of Premium camp. |
-| `/package-detail-page/mega-health-checkup-super-package` | Mega Health Checkup Camp - Super | 16 | ₹1,199 | **0** | **0** | 0.0 | Health Camps | **PROPOSED MERGE -> `/package-detail-page/mega-health-checkup-premium-package`.** Zero impressions; near-duplicate of Premium camp. |
+| `/package-detail-page/mega-health-checkup-advance-package` | Mega Health Checkup Camp - Advance | 89 | ₹799 | **0** | **0** | 0.0 | Health Camps | **KEEP LIVE (200 OK).** Separate camp package landing page. |
+| `/package-detail-page/mega-health-checkup-super-package` | Mega Health Checkup Camp - Super | 16 | ₹1,199 | **0** | **0** | 0.0 | Health Camps | **KEEP LIVE (200 OK).** Separate camp package landing page. |
 
 ---
 
-## 3. Summary of Applied 301 Redirects & Proposed Merges
+## 3. Summary of Active 301 Redirects
 
-### Applied 301 Redirects (Phase 2):
+### Applied 301 Redirects:
 1. `/package-detail-page/fasting-blood-sugar` -> `/tests/blood-sugar-test` (Single test duplicate)
 2. `/package-detail-page/random-blood-sugar` -> `/tests/blood-sugar-test` (Single test duplicate)
 3. `/package-detail-page/lipid-profile-test` -> `/tests/lipid-profile` (Single test duplicate)
 4. `/package-detail-page/vitamin-d3-vitamin-b12-screening` -> `/package-detail-page/vitamin-d-b12-combo` (Conflicting price duplicate)
 5. `/package-detail-page/home-sample-collection` -> `/services/home-sample-collection` (Service placeholder)
-
-### Proposed Merges for Client Approval (Phase 3):
-- **Health Camps:** Merge zero-impression camp variations (`health-checkup-camp`, `mega-health-checkup-advance-package`, `mega-health-checkup-super-package`) into the primary `mega-health-checkup-premium-package`.
-- **Fever Panels:** Merge zero-impression `fever-panel-advance` into `fever-panel-basic`.
-- **Jaanch Heart:** Merge zero-impression tiers (`jaanch-heart-screening`, `jaanch-heart-advanced`) into `jaanch-heart-comprehensive`.
-- **Aarogyam Tax Saver:** Merge zero-impression `aarogyam-tax-saver-basic-utsh` into `aarogyam-tax-saver-advanced-utsh`.

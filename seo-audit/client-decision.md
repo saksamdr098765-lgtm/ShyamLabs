@@ -103,5 +103,5 @@ The following operational details pre-existed in the codebase across legacy sche
 | **Landmark** | "Near Doon Public School" | `src/app/siteConfig.js:35`, `src/app/layout.js:95` | Pre-existing in repo | Client to confirm if this landmark is accurate and recognized for patients. |
 | **Postal Code** | 134117 | `src/app/siteConfig.js:33` | Pre-existing in repo | Client to confirm pincode 134117. |
 | **Primary Phone** | +91 9914899300 | `src/app/siteConfig.js:17` | Pre-existing in repo | Client to confirm if this phone/WhatsApp number is the official customer line. |
-| **Operating Hours** | Monday to Saturday: 08:00 AM – 08:00 PM (Sunday Closed) | `src/app/siteConfig.js:16-32` | Pre-existing in repo (`hoursConfirmed: false`) | Client to confirm opening and closing hours, and whether Sunday walk-in or home collection operates. |
+| **Operating Hours** | Daily (Including Sunday): 08:00 AM – 05:00 PM | `src/app/siteConfig.js:16-33` | **Confirmed by client** (`hoursConfirmed: true`) | Updated from legacy Mon–Sat 08:00–20:00 to 08:00 AM – 05:00 PM daily including Sunday. |
 

@@ -16,31 +16,15 @@ import CTA from "./components/CTA";
 import { getLocationSchema } from "@/schema/locationSchema";
 import SITE_CONFIG from "@/app/siteConfig";
 
-const RETAINED_LOCATIONS = new Set([
-  "panchkula",
-  "chandigarh",
-  "mohali",
-  "zirakpur",
-  "pinjore",
-  "kalka",
-  "ambala",
-  "patiala",
-  "rajpura",
-]);
-
 export async function generateStaticParams() {
-  return (locations || [])
-    .filter((location) => RETAINED_LOCATIONS.has(location.slug))
-    .map((location) => ({
-      slug: location.slug,
-    }));
+  return (locations || []).map((location) => ({
+    slug: location.slug,
+  }));
 }
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
-  const location = (locations || []).find(
-    (loc) => loc.slug === slug && RETAINED_LOCATIONS.has(loc.slug)
-  );
+  const location = (locations || []).find((loc) => loc.slug === slug);
 
   if (!location) {
     return {
@@ -91,9 +75,7 @@ export async function generateMetadata({ params }) {
 
 export default async function LocationPage({ params }) {
   const { slug } = await params;
-  const location = (locations || []).find(
-    (loc) => loc.slug === slug && RETAINED_LOCATIONS.has(loc.slug)
-  );
+  const location = (locations || []).find((loc) => loc.slug === slug);
 
   if (!location) {
     notFound();

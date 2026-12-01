@@ -13,8 +13,9 @@ import { prices } from "@/app/data/prices";
 import { getPriceSchema } from "@/schema/priceSchema";
 
 export async function generateStaticParams() {
-  // All price pages are 301 redirected to canonical /tests/ pages
-  return [];
+  return (prices || []).map((price) => ({
+    slug: price.slug,
+  }));
 }
 
 export async function generateMetadata({ params }) {

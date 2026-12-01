@@ -78,7 +78,7 @@ export default function TestsHubPage() {
   };
 
   return (
-    <main className="bg-white min-h-screen pt-24 sm:pt-28 lg:pt-32">
+    <main className="bg-white min-h-screen">
       {/* JSON-LD Schemas */}
       <script
         type="application/ld+json"
@@ -94,7 +94,7 @@ export default function TestsHubPage() {
       />
 
       {/* Hero Header Section */}
-      <section className="bg-gradient-to-b from-blue-50/70 via-slate-50/40 to-white border-b border-slate-200/60 pb-10 sm:pb-14">
+      <section className="bg-gradient-to-b from-blue-50/70 via-slate-50/40 to-white border-b border-slate-200/60 pt-24 pb-8 sm:pt-28 sm:pb-12">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           {/* Visible Breadcrumbs */}
           <nav aria-label="Breadcrumb" className="mb-4 sm:mb-6">
