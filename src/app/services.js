@@ -7,7 +7,7 @@ export const services = [
 subtitle: "Affordable CBC Blood Test with Fast & Accurate Reports",
 
 description:
-  "Book a CBC Test in Panchkula with free home sample collection. The Complete Blood Count (CBC) test helps detect anemia, infections, inflammation, blood disorders, and overall health conditions. Get accurate reports within 24 hours from Shyam Budget Friendly Labs.",
+  "Book a CBC Test in Panchkula with home sample collection available (confirm charges when booking). The Complete Blood Count (CBC) test helps detect anemia, infections, inflammation, blood disorders, and overall health conditions. Get accurate reports within 24 hours from Shyam Budget Friendly Labs.",
   image: "/services/cbc-test.jpg",
 
   category: "Blood Test",
@@ -229,8 +229,8 @@ keywords: [
   "Blood Investigation",
   "Routine Blood Test",
   "CBC Test Home Collection",
-  "Free Home Sample Collection",
-  "Free Blood Sample Collection Panchkula",
+  "Home Sample Collection",
+  "Blood Sample Collection Panchkula",
   "Blood Test at Home",
   "Pathology Lab in Panchkula",
   "Diagnostic Centre in Panchkula",
@@ -250,7 +250,7 @@ keywords: [
     "Affordable Thyroid Function Test in Panchkula with Accurate Reports in 24 Hours",
 
   description:
-    "Book a Thyroid Test in Panchkula with free home sample collection from Shyam Budget Friendly Labs. Get accurate TSH, T3, and T4 testing to diagnose thyroid disorders, monitor treatment, and assess hormonal balance. Fast reports within 24 hours.",
+    "Book a Thyroid Test in Panchkula with home sample collection available (confirm charges when booking) from Shyam Budget Friendly Labs. Get accurate TSH, T3, and T4 testing to diagnose thyroid disorders, monitor treatment, and assess hormonal balance. Fast reports within 24 hours.",
 
   image: "/services/thyroid-test.jpg",
 symptoms: [
@@ -467,7 +467,7 @@ subtitle:
 "Accurate Vitamin D Testing in Panchkula for Bone Health, Immunity & Overall Wellness",
 
 description:
-"Book a Vitamin D Test in Panchkula with free home sample collection from Shyam Budget Friendly Labs. Measure your 25-OH Vitamin D levels to detect deficiency, assess bone health, improve immunity, and support overall wellness. Fast and accurate reports within 24 hours.",
+"Book a Vitamin D Test in Panchkula with home sample collection available (confirm charges when booking) from Shyam Budget Friendly Labs. Measure your 25-OH Vitamin D levels to detect deficiency, assess bone health, improve immunity, and support overall wellness. Fast and accurate reports within 24 hours.",
 
 image: "/services/vitamin-d-test.jpg",
 symptoms: [
@@ -688,7 +688,7 @@ subtitle:
 "Comprehensive Lipid Profile Test with Home Sample Collection and Fast Reports",
 
 description:
-"Book a Lipid Profile Test in Panchkula with free home sample collection from Shyam Budget Friendly Labs. Measure Total Cholesterol, HDL, LDL, VLDL, and Triglycerides to assess heart health, cardiovascular risk, and overall wellness. Accurate reports within 24 hours.",
+"Book a Lipid Profile Test in Panchkula with home sample collection available (confirm charges when booking) from Shyam Budget Friendly Labs. Measure Total Cholesterol, HDL, LDL, VLDL, and Triglycerides to assess heart health, cardiovascular risk, and overall wellness. Accurate reports within 24 hours.",
 
 image: "/services/lipid-profile-test.jpg",
 symptoms: [
@@ -969,7 +969,7 @@ normalRanges: [
   }
 ],
 description:
-"Book a Liver Function Test (LFT) in Panchkula with free home sample collection from Shyam Budget Friendly Labs. Measure liver enzymes, bilirubin, proteins, and other key markers to assess liver health, detect liver disorders, and monitor ongoing treatment. Accurate reports within 24 hours.",
+"Book a Liver Function Test (LFT) in Panchkula with home sample collection available (confirm charges when booking) from Shyam Budget Friendly Labs. Measure liver enzymes, bilirubin, proteins, and other key markers to assess liver health, detect liver disorders, and monitor ongoing treatment. Accurate reports within 24 hours.",
 
 image: "/services/lft-test.jpg",
 
@@ -1169,7 +1169,7 @@ keywords: [
     "Comprehensive Kidney Function Testing with Home Sample Collection and Fast Reports",
 
   description:
-    "Book a Kidney Function Test (KFT/RFT) in Panchkula with free home sample collection from Shyam Budget Friendly Labs. Measure Creatinine, Urea, Uric Acid, BUN, Electrolytes, and eGFR to evaluate kidney health, detect kidney disease, and monitor ongoing treatment. Accurate reports within 24 hours.",
+    "Book a Kidney Function Test (KFT/RFT) in Panchkula with home sample collection available (confirm charges when booking) from Shyam Budget Friendly Labs. Measure Creatinine, Urea, Uric Acid, BUN, Electrolytes, and eGFR to evaluate kidney health, detect kidney disease, and monitor ongoing treatment. Accurate reports within 24 hours.",
 
   image: "/services/kft-test.png",
 
@@ -1303,7 +1303,7 @@ keywords: [
     {
       title: "Kidney Function Test in Panchkula with Home Collection",
       content: [
-        "Shyam Budget Friendly Labs offers affordable Kidney Function Tests in Panchkula with free home sample collection and accurate laboratory analysis.",
+        "Shyam Budget Friendly Labs offers affordable Kidney Function Tests in Panchkula with home sample collection available (confirm charges when booking) and accurate laboratory analysis.",
         "We serve patients across Panchkula, Chandigarh, Mohali, Zirakpur, and nearby areas with reliable diagnostics and timely reports."
       ]
     },

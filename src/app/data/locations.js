@@ -4295,8 +4295,8 @@ The test measures serum vitamin B12, helping doctors decide whether you are defi
   ],
 
   relatedLocations: [
-    { city: "Panchkula", slug: "/locations/vitamin-b12-test-in-panchkula" },
-    { city: "Mohali", slug: "/locations/vitamin-b12-test-in-mohali" },
+    { city: "Panchkula", slug: "/locations/panchkula" },
+    { city: "Mohali", slug: "/locations/mohali" },
   ],
 
   facts: [
@@ -4539,8 +4539,8 @@ The KFT evaluates creatinine, urea, uric acid, eGFR, and electrolytes, giving do
   ],
 
   relatedLocations: [
-    { city: "Panchkula", slug: "/locations/kidney-function-test-in-panchkula" },
-    { city: "Mohali", slug: "/locations/kidney-function-test-in-mohali" },
+    { city: "Panchkula", slug: "/locations/panchkula" },
+    { city: "Mohali", slug: "/locations/mohali" },
   ],
 
   facts: [
@@ -4782,8 +4782,8 @@ The malaria antigen (MP) test checks for Plasmodium vivax and falciparum antigen
   ],
 
   relatedLocations: [
-    { city: "Panchkula", slug: "/locations/malaria-test-in-panchkula" },
-    { city: "Mohali", slug: "/locations/malaria-test-in-mohali" },
+    { city: "Panchkula", slug: "/locations/panchkula" },
+    { city: "Mohali", slug: "/locations/mohali" },
   ],
 
   facts: [
@@ -5026,8 +5026,8 @@ We offer fasting, post-prandial, and random blood sugar tests, and many people a
   ],
 
   relatedLocations: [
-    { city: "Panchkula", slug: "/locations/blood-sugar-test-in-panchkula" },
-    { city: "Mohali", slug: "/locations/blood-sugar-test-in-mohali" },
+    { city: "Panchkula", slug: "/locations/panchkula" },
+    { city: "Mohali", slug: "/locations/mohali" },
   ],
 
   facts: [
@@ -5270,8 +5270,8 @@ The test checks 18 parameters, including colour, protein, sugar, ketones, blood,
   ],
 
   relatedLocations: [
-    { city: "Panchkula", slug: "/locations/urine-test-in-panchkula" },
-    { city: "Mohali", slug: "/locations/urine-test-in-mohali" },
+    { city: "Panchkula", slug: "/locations/panchkula" },
+    { city: "Mohali", slug: "/locations/mohali" },
   ],
 
   facts: [

@@ -183,11 +183,11 @@ export default function WeekendOffers() {
         <div className="mt-10 rounded-[32px] bg-[#0A4F8A] p-8 md:p-10 text-white flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <h3 className="text-3xl font-black">
-              Free Home Collection Available
+              Home Sample Collection Available
             </h3>
 
             <p className="mt-2 text-white/80">
-              Fast • Reliable • Affordable
+              Confirm charges when booking • Fast • Reliable
             </p>
           </div>
 

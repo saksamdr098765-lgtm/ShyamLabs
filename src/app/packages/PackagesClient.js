@@ -315,7 +315,7 @@ export default function PackagesClient() {
             {/* Mobile Value Chips */}
             <div className="mt-6 pt-5 border-t border-slate-200/60 flex flex-wrap items-center justify-center gap-3 text-xs font-semibold text-slate-600">
               <span className="flex items-center gap-1.5">
-                <FiHome size={13} className="text-[#0A4F8A]" /> Free Doorstep Collection
+                <FiHome size={13} className="text-[#0A4F8A]" /> Home Collection (Confirm charges)
               </span>
               <span className="text-slate-300">•</span>
               <span className="flex items-center gap-1.5">
@@ -494,7 +494,7 @@ export default function PackagesClient() {
           <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#0A4F8A] via-[#08345c] to-slate-900 p-6 sm:p-12 text-white shadow-xl">
             <div className="relative z-10 max-w-2xl">
               <span className="inline-flex rounded-full bg-white/15 px-3 py-1 text-xs font-bold tracking-wider text-white backdrop-blur">
-                ✓ Free Doorstep Sample Collection
+                ✓ Home sample collection available; confirm charges when booking.
               </span>
 
               <h2 className="mt-4 text-2xl sm:text-4xl lg:text-5xl font-black leading-tight">

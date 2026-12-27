@@ -1,4 +1,5 @@
 import Image from "next/image";
+import SITE_CONFIG from "@/app/siteConfig";
 import {
   FiCheckCircle,
   FiClock,
@@ -65,7 +66,13 @@ export default function PackageImage({ pkg }) {
 
           {/* Stats */}
 
-          <div className="grid grid-cols-2 border-t border-slate-200 lg:grid-cols-4">
+          <div
+            className={`grid grid-cols-2 border-t border-slate-200 ${
+              SITE_CONFIG.trustFlags?.testimonialsVerified && pkg.rating
+                ? "lg:grid-cols-4"
+                : "lg:grid-cols-3"
+            }`}
+          >
 
             <Stat
               icon={<FiCheckCircle />}
@@ -88,12 +95,14 @@ export default function PackageImage({ pkg }) {
               value={pkg.reportTime}
             />
 
-            <Stat
-              icon={<FiStar />}
-              color="text-yellow-500"
-              label="Rating"
-              value={`${pkg.rating} ★`}
-            />
+            {SITE_CONFIG.trustFlags?.testimonialsVerified && pkg.rating && (
+              <Stat
+                icon={<FiStar />}
+                color="text-yellow-500"
+                label="Rating"
+                value={`${pkg.rating} ★`}
+              />
+            )}
 
           </div>
 

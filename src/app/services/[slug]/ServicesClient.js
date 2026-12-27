@@ -18,9 +18,9 @@ const whyChooseShyamLabs = [
       "Quality diagnostic testing at budget-friendly rates."
   },
   {
-    title: "Free Home Collection",
+    title: "Home Collection Available",
     description:
-      "Convenient blood sample collection from your home."
+      "Home sample collection available; confirm charges when booking."
   },
   {
     title: "Accurate Reports",

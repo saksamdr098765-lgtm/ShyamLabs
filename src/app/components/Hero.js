@@ -100,13 +100,13 @@ export default function Hero() {
                 type="button"
                 onClick={() =>
                   openWhatsApp(
-                    "Hello Shyam Labs, I want to book a Health Checkup / Blood Test with Free Home Collection."
+                    "Hello Shyam Labs, I want to book a Health Checkup / Blood Test with Home Sample Collection."
                   )
                 }
                 className="flex min-h-[48px] items-center justify-center gap-2.5 rounded-2xl bg-gradient-to-r from-[#0A4F8A] to-[#083d6c] px-7 py-4 text-sm sm:text-base font-bold text-white shadow-xl shadow-[#0A4F8A]/25 hover:shadow-2xl hover:scale-[1.01] active:scale-[0.99] transition cursor-pointer"
               >
                 <FaWhatsapp size={20} className="text-emerald-300" aria-hidden="true" />
-                <span>Book Free Home Collection</span>
+                <span>Book Home Sample Collection</span>
               </button>
 
               <Link
@@ -133,8 +133,8 @@ export default function Hero() {
                   <FiHome size={17} />
                 </div>
                 <div>
-                  <div className="text-xs font-bold text-slate-800">Free Home Pickup</div>
-                  <div className="text-[10px] text-slate-500 hidden sm:block">Zero extra charges</div>
+                  <div className="text-xs font-bold text-slate-800">Home Sample Pickup</div>
+                  <div className="text-[10px] text-slate-500 hidden sm:block">Confirm charges when booking</div>
                 </div>
               </div>
 

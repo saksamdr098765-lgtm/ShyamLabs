@@ -33,7 +33,7 @@ export const prices = [
       includes: {
         title: "Every Booking Includes",
         items: [
-          "Free Doorstep Home Sample Collection",
+          "Home sample collection available; confirm charges when booking.",
           "Digital Report on WhatsApp & Email",
           "No Advance Payment Required",
         ],
@@ -163,7 +163,7 @@ export const prices = [
        title: "Every Booking Includes",
  
        items: [
-         "Free Doorstep Home Sample Collection",
+         "Home sample collection available; confirm charges when booking.",
          "Digital Report on WhatsApp & Email",
          "No Advance Payment Required",
        ],
@@ -298,7 +298,7 @@ export const prices = [
  
      testName: "CBC Test",
  
-     blogUrl: "/blogs/cbc-test-full-guide",
+     blogUrl: "/blogs/complete-blood-count-cbc-test",
  
      serviceUrl: "/locations/cbc-test-in-chandigarh",
  
@@ -358,7 +358,7 @@ export const prices = [
     includes: {
       title: "Every Booking Includes",
       items: [
-        "Free Doorstep Home Sample Collection",
+        "Home sample collection available; confirm charges when booking.",
         "Digital Report on WhatsApp & Email",
         "No Advance Payment Required",
       ],
@@ -526,7 +526,7 @@ export const prices = [
     includes: {
       title: "Every Booking Includes",
       items: [
-        "Free Doorstep Home Sample Collection",
+        "Home sample collection available; confirm charges when booking.",
         "Digital Report on WhatsApp & Email",
         "No Advance Payment Required",
       ],
@@ -693,7 +693,7 @@ export const prices = [
     includes: {
       title: "Every Booking Includes",
       items: [
-        "Free Doorstep Home Sample Collection",
+        "Home sample collection available; confirm charges when booking.",
         "Digital Report on WhatsApp & Email",
         "No Advance Payment Required",
       ],
@@ -867,7 +867,7 @@ export const prices = [
     includes: {
       title: "Every Booking Includes",
       items: [
-        "Free Doorstep Home Sample Collection",
+        "Home sample collection available; confirm charges when booking.",
         "Digital Report on WhatsApp & Email",
         "No Advance Payment Required",
       ],
@@ -1039,7 +1039,7 @@ export const prices = [
     includes: {
       title: "Every Booking Includes",
       items: [
-        "Free Doorstep Home Sample Collection",
+        "Home sample collection available; confirm charges when booking.",
         "Digital Report on WhatsApp & Email",
         "No Advance Payment Required",
       ],
@@ -1211,7 +1211,7 @@ export const prices = [
     includes: {
       title: "Every Booking Includes",
       items: [
-        "Free Doorstep Home Sample Collection",
+        "Home sample collection available; confirm charges when booking.",
         "Digital Report on WhatsApp & Email",
         "No Advance Payment Required",
       ],
@@ -1400,7 +1400,7 @@ export const prices = [
     includes: {
       title: "Every Booking Includes",
       items: [
-        "Free Doorstep Home Sample Collection",
+        "Home sample collection available; confirm charges when booking.",
         "Digital Report on WhatsApp & Email",
         "No Advance Payment Required",
       ],
@@ -1572,7 +1572,7 @@ export const prices = [
     includes: {
       title: "Every Booking Includes",
       items: [
-        "Free Doorstep Home Sample Collection",
+        "Home sample collection available; confirm charges when booking.",
         "Digital Report on WhatsApp & Email",
         "No Advance Payment Required",
       ],
@@ -1744,7 +1744,7 @@ export const prices = [
     includes: {
       title: "Every Booking Includes",
       items: [
-        "Free Doorstep Home Sample Collection",
+        "Home sample collection available; confirm charges when booking.",
         "Digital Report on WhatsApp & Email",
         "No Advance Payment Required",
       ],
@@ -1922,7 +1922,7 @@ export const prices = [
     includes: {
       title: "Every Booking Includes",
       items: [
-        "Free Doorstep Home Sample Collection",
+        "Home sample collection available; confirm charges when booking.",
         "Digital Report on WhatsApp & Email",
         "No Advance Payment Required",
       ],
@@ -2099,7 +2099,7 @@ export const prices = [
     includes: {
       title: "Every Booking Includes",
       items: [
-        "Free Doorstep Home Sample Collection",
+        "Home sample collection available; confirm charges when booking.",
         "Digital Report on WhatsApp & Email",
         "No Advance Payment Required",
       ],

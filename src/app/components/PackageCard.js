@@ -91,7 +91,7 @@ export default function PackageCard({ pkg, featured = false }) {
                 🧪 {totalTestsCount} Tests
               </span>
               <span className="text-emerald-700 font-bold flex items-center gap-0.5">
-                <FiHome size={9} /> Free Home Collection
+                <FiHome size={9} /> Home Collection (Confirm charges)
               </span>
             </div>
           </div>

@@ -90,7 +90,7 @@ export default function CTA() {
           <div className="mt-8 pt-6 border-t border-slate-200/60 flex flex-wrap items-center justify-center gap-4 text-xs font-semibold text-slate-600">
             <div className="flex items-center gap-1.5">
               <FiCheckCircle className="text-[#78BE43]" size={14} />
-              <span>Free Doorstep Collection</span>
+              <span>Home sample collection available; confirm charges when booking.</span>
             </div>
             <span className="text-slate-300">•</span>
             <div className="flex items-center gap-1.5">

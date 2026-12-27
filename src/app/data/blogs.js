@@ -269,7 +269,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: `Our CBC test is priced at ${getTestPrice('cbc-test')}, with same-day reports and free home sample collection available — so you don't need to visit the lab in person or wait days for results.`,
+      text: `Our CBC test is priced at ${getTestPrice('cbc-test')}, with same-day reports and home sample collection available (confirm charges when booking) — so you don't need to visit the lab in person or wait days for results.`,
     },
   {
   type: "interlinking",
@@ -404,7 +404,7 @@ export const blogs = [
     },
     {
       question: "How much does a CBC test cost?",
-      answer: `Our CBC test is priced at ${getTestPrice('cbc-test')}, with same-day reports and free home sample collection available.`,
+      answer: `Our CBC test is priced at ${getTestPrice('cbc-test')}, with same-day reports and home sample collection available (confirm charges when booking).`,
     },
     {
       question: "Can I get a CBC test done at home?",
@@ -670,7 +670,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: `Our thyroid profile test is priced at ${getTestPrice('thyroid-profile-test')}, with same-day reports and free home sample collection available — so you don't need to visit the lab in person or wait days for results.`,
+      text: `Our thyroid profile test is priced at ${getTestPrice('thyroid-profile-test')}, with same-day reports and home sample collection available (confirm charges when booking) — so you don't need to visit the lab in person or wait days for results.`,
     },
     {
       type: "interlinking",
@@ -824,7 +824,7 @@ export const blogs = [
     },
     {
       question: "How much does a thyroid test cost?",
-      answer: `Our thyroid profile test is priced at ${getTestPrice('thyroid-profile-test')}, with same-day reports and free home sample collection available.`,
+      answer: `Our thyroid profile test is priced at ${getTestPrice('thyroid-profile-test')}, with same-day reports and home sample collection available (confirm charges when booking).`,
     },
     {
       question: "Can I get a thyroid test done at home?",
@@ -1167,7 +1167,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: `Our lipid profile test is priced at ${getTestPrice('lipid-profile')}, with same-day reports and free home sample collection available — so you don't need to visit the lab in person or wait days for results.`,
+      text: `Our lipid profile test is priced at ${getTestPrice('lipid-profile')}, with same-day reports and home sample collection available (confirm charges when booking) — so you don't need to visit the lab in person or wait days for results.`,
     },
     {
       type: "interlinking",
@@ -1326,7 +1326,7 @@ export const blogs = [
     },
     {
       question: "How much does a lipid profile test cost?",
-      answer: `Our lipid profile test is priced at ${getTestPrice('lipid-profile')}, with same-day reports and free home sample collection available.`,
+      answer: `Our lipid profile test is priced at ${getTestPrice('lipid-profile')}, with same-day reports and home sample collection available (confirm charges when booking).`,
     },
     {
       question: "Can I do a lipid profile test at home?",
@@ -1695,7 +1695,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: `Our liver function test is priced at ${getTestPrice('liver-function-test')}, with same-day reports and free home sample collection available — so you don't need to visit the lab in person or wait days for results.`,
+      text: `Our liver function test is priced at ${getTestPrice('liver-function-test')}, with same-day reports and home sample collection available (confirm charges when booking) — so you don't need to visit the lab in person or wait days for results.`,
     },
     {
       type: "interlinking",
@@ -1854,7 +1854,7 @@ export const blogs = [
     },
     {
       question: "How much does an LFT test cost?",
-      answer: `Our liver function test is priced at ${getTestPrice('liver-function-test')}, with same-day reports and free home sample collection available.`,
+      answer: `Our liver function test is priced at ${getTestPrice('liver-function-test')}, with same-day reports and home sample collection available (confirm charges when booking).`,
     },
   ],
 
@@ -2186,7 +2186,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: `The vitamin D test uses specialised analyser reagents and is run in smaller volumes than routine tests, so it costs more than a blood sugar or CBC test everywhere. Our vitamin D test is priced at ${getTestPrice('vitamin-d-test')}, with same-day reports and free home sample collection available.`,
+      text: `The vitamin D test uses specialised analyser reagents and is run in smaller volumes than routine tests, so it costs more than a blood sugar or CBC test everywhere. Our vitamin D test is priced at ${getTestPrice('vitamin-d-test')}, with same-day reports and home sample collection available (confirm charges when booking).`,
     },
     {
       type: "interlinking",
@@ -2345,7 +2345,7 @@ export const blogs = [
     },
     {
       question: "How much does a vitamin D test cost?",
-      answer: `Our vitamin D test is priced at ${getTestPrice('vitamin-d-test')}, with same-day reports and free home sample collection available.`,
+      answer: `Our vitamin D test is priced at ${getTestPrice('vitamin-d-test')}, with same-day reports and home sample collection available (confirm charges when booking).`,
     },
     {
       question: "Can I test vitamin D at home?",
@@ -2718,7 +2718,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: `Our dengue test is priced at ${getTestPrice('dengue-test')}, with same-day reports and free home sample collection available. A CBC and platelet count are separate tests that doctors commonly add to monitor the illness.`,
+      text: `Our dengue test is priced at ${getTestPrice('dengue-test')}, with same-day reports and home sample collection available (confirm charges when booking). A CBC and platelet count are separate tests that doctors commonly add to monitor the illness.`,
     },
     {
       type: "interlinking",
@@ -2882,7 +2882,7 @@ export const blogs = [
     },
     {
       question: "How much does a dengue test cost?",
-      answer: `Our dengue test is priced at ${getTestPrice('dengue-test')}, with same-day reports and free home sample collection available.`,
+      answer: `Our dengue test is priced at ${getTestPrice('dengue-test')}, with same-day reports and home sample collection available (confirm charges when booking).`,
     },
     {
       question: "Can I do a dengue test at home?",
@@ -3288,7 +3288,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: `Our Widal test is priced at ${getTestPrice('widal-test')} and the Typhidot test at ${getTestPrice('typhidot-test')}, with same-day reports and free home sample collection available. A CBC is a separate test that doctors commonly add.`,
+      text: `Our Widal test is priced at ${getTestPrice('widal-test')} and the Typhidot test at ${getTestPrice('typhidot-test')}, with same-day reports and home sample collection available (confirm charges when booking). A CBC is a separate test that doctors commonly add.`,
     },
     {
       type: "interlinking",
@@ -3458,7 +3458,7 @@ export const blogs = [
     },
     {
       question: "How much does a typhoid test cost?",
-      answer: `Our Widal test is priced at ${getTestPrice('widal-test')} and the Typhidot test at ${getTestPrice('typhidot-test')}, with same-day reports and free home sample collection available.`,
+      answer: `Our Widal test is priced at ${getTestPrice('widal-test')} and the Typhidot test at ${getTestPrice('typhidot-test')}, with same-day reports and home sample collection available (confirm charges when booking).`,
     },
     {
       question: "Can I test for typhoid at home?",
@@ -3859,7 +3859,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: `Our HbA1c test is priced at ${getTestPrice('hba1c-test')}, with same-day reports and free home sample collection available — so you don't need to visit the lab in person or wait days for results.`,
+      text: `Our HbA1c test is priced at ${getTestPrice('hba1c-test')}, with same-day reports and home sample collection available (confirm charges when booking) — so you don't need to visit the lab in person or wait days for results.`,
     },
     {
       type: "interlinking",
@@ -4023,7 +4023,7 @@ export const blogs = [
     },
     {
       question: "How much does an HbA1c test cost?",
-      answer: `Our HbA1c test is priced at ${getTestPrice('hba1c-test')}, with same-day reports and free home sample collection available.`,
+      answer: `Our HbA1c test is priced at ${getTestPrice('hba1c-test')}, with same-day reports and home sample collection available (confirm charges when booking).`,
     },
     {
       question: "Can I test HbA1c at home?",
@@ -4395,7 +4395,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: `Our vitamin B12 test is priced at ${getTestPrice('vitamin-b12-test')}, with same-day reports and free home sample collection available. You can also pick the Vitamin D & B12 combo package to check both together.`,
+      text: `Our vitamin B12 test is priced at ${getTestPrice('vitamin-b12-test')}, with same-day reports and home sample collection available (confirm charges when booking). You can also pick the Vitamin D & B12 combo package to check both together.`,
     },
     {
       type: "interlinking",
@@ -4554,7 +4554,7 @@ export const blogs = [
     },
     {
       question: "How much does a vitamin B12 test cost?",
-      answer: `Our vitamin B12 test is priced at ${getTestPrice('vitamin-b12-test')}, with same-day reports and free home sample collection available.`,
+      answer: `Our vitamin B12 test is priced at ${getTestPrice('vitamin-b12-test')}, with same-day reports and home sample collection available (confirm charges when booking).`,
     },
     {
       question: "Can I check my B12 at home?",
@@ -4952,7 +4952,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: `Our kidney function test is priced at ${getTestPrice('kidney-function-test')}, with same-day reports and free home sample collection available. A urine routine test and a blood sugar or HbA1c test are separate and commonly added.`,
+      text: `Our kidney function test is priced at ${getTestPrice('kidney-function-test')}, with same-day reports and home sample collection available (confirm charges when booking). A urine routine test and a blood sugar or HbA1c test are separate and commonly added.`,
     },
     {
       type: "interlinking",
@@ -5121,7 +5121,7 @@ export const blogs = [
     },
     {
       question: "How much does a KFT test cost?",
-      answer: `Our kidney function test is priced at ${getTestPrice('kidney-function-test')}, with same-day reports and free home sample collection available.`,
+      answer: `Our kidney function test is priced at ${getTestPrice('kidney-function-test')}, with same-day reports and home sample collection available (confirm charges when booking).`,
     },
     {
       question: "Why is KFT done before a CT scan?",
@@ -5533,7 +5533,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: `Our malaria antigen test is priced at ${getTestPrice('mp-antigen-test')}, with same-day reports and free home sample collection available. A CBC and platelet count are separate tests that doctors commonly add.`,
+      text: `Our malaria antigen test is priced at ${getTestPrice('mp-antigen-test')}, with same-day reports and home sample collection available (confirm charges when booking). A CBC and platelet count are separate tests that doctors commonly add.`,
     },
     {
       type: "interlinking",
@@ -5697,7 +5697,7 @@ export const blogs = [
     },
     {
       question: "How much does a malaria test cost?",
-      answer: `Our malaria antigen test is priced at ${getTestPrice('mp-antigen-test')}, with same-day reports and free home sample collection available.`,
+      answer: `Our malaria antigen test is priced at ${getTestPrice('mp-antigen-test')}, with same-day reports and home sample collection available (confirm charges when booking).`,
     },
     {
       question: "How can I check for malaria at home?",
@@ -6109,7 +6109,7 @@ export const blogs = [
     },
     {
       type: "paragraph",
-      text: `Our blood sugar test is priced at ${getTestPrice('blood-sugar-test')}, with same-day reports and free home sample collection available. The HbA1c (3-month sugar) test is a separate test.`,
+      text: `Our blood sugar test is priced at ${getTestPrice('blood-sugar-test')}, with same-day reports and home sample collection available (confirm charges when booking). The HbA1c (3-month sugar) test is a separate test.`,
     },
     {
       type: "interlinking",
@@ -6284,7 +6284,7 @@ export const blogs = [
     },
     {
       question: "How much does a blood sugar test cost?",
-      answer: `Our blood sugar test is priced at ${getTestPrice('blood-sugar-test')}, with same-day reports and free home sample collection available.`,
+      answer: `Our blood sugar test is priced at ${getTestPrice('blood-sugar-test')}, with same-day reports and home sample collection available (confirm charges when booking).`,
     },
     {
       question: "Can I test sugar at home?",

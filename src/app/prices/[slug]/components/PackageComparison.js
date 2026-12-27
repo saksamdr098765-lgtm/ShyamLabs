@@ -119,7 +119,7 @@ export default function PackageComparison({ testTitle, offerPrice = 399, slug })
                 </li>
                 <li className="flex items-center gap-2">
                   <FiCheckCircle className="text-[#78BE43] shrink-0 text-xs" />
-                  Free Doorstep Home Sample Collection
+                  Home sample collection available; confirm charges when booking.
                 </li>
                 <li className="flex items-center gap-2">
                   <FiCheckCircle className="text-[#78BE43] shrink-0 text-xs" />

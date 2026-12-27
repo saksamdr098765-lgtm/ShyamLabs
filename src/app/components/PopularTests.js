@@ -201,7 +201,7 @@ export default function PopularTests() {
               Looking for a comprehensive full body checkup?
             </h3>
             <p className="mt-1 text-xs sm:text-sm text-blue-100 max-w-2xl">
-              Explore {displayedPackagesCount} curated health packages including Executive Full Body Checkup, Diabetes Screening, and Fever Panels with free home sample collection.
+              Explore {displayedPackagesCount} curated health packages including Executive Full Body Checkup, Diabetes Screening, and Fever Panels. Home sample collection available; confirm charges when booking.
             </p>
           </div>
           <Link

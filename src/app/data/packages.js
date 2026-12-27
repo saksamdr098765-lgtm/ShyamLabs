@@ -1904,11 +1904,13 @@ preparation: [
     "health-checkup",
   ],
 
-  price: 0,
+  price: null,
 
-  originalPrice: 0,
+  originalPrice: null,
 
-  discount: "FREE",
+  discount: null,
+
+  feePolicyNote: "Home sample collection available; confirm charges when booking.",
 
   reportTime: "24-48 Hours",
 
@@ -2032,9 +2034,9 @@ preparation: [
 
   faqs: [
     {
-      question: "Is home sample collection free?",
+      question: "What are the charges for home sample collection?",
       answer:
-        "Home collection is available for eligible locations. Charges may vary depending on your area and selected tests.",
+        "Home sample collection available; confirm charges when booking.",
     },
     {
       question: "Can I book any laboratory test?",
