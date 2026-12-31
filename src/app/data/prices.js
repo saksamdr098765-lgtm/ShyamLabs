@@ -2408,5 +2408,67 @@ export const prices = [
 
     highlights: ["Easy Sample Collection", "Digital Report", "Affordable Rate", "Fast Turnaround"],
   },
+},
+{
+  slug: "full-body-checkup-price-panchkula",
+  seo: {
+    title: "Full Body Checkup Price in Panchkula | ₹799 to ₹1,800",
+    description: "Check full body checkup price in Panchkula for the Executive package (₹1,800) and options from ₹799, with home sample collection, digital reports & easy booking.",
+    keywords: [
+      "full body checkup price in panchkula", "full body checkup cost in panchkula", "full body checkup price",
+      "full body test price", "complete body checkup price", "whole body checkup price",
+      "full body checkup under 1000", "full body checkup package price", "full body checkup near me",
+    ],
+  },
+  hero: {
+    badge: "Quality Testing Standards",
+    title: "Full Body Checkup Price in Panchkula",
+    subtitle: "Check the full body checkup price in Panchkula and book with home sample collection or a walk-in at Sector 21 with Shyam Labs.",
+    image: "/prices/full-body-checkup-price-panchkula.webp",
+  },
+  priceCard: {
+    actualPrice: 2500, offerPrice: 1800, offerText: "Offer Price", reportTime: "24-48 Hours",
+    fasting: "10-12 Hours", sampleType: "Blood", homeCollection: true, labVisit: true,
+    includes: { title: "Every Booking Includes", items: ["Home Sample Collection Available", "Digital Report on WhatsApp & Email", "No Advance Payment Required"] },
+  },
+  whyGetTest: {
+    title: "Why Get a Full Body Checkup in Panchkula",
+    description: "Raised sugar, cholesterol or thyroid levels can go unnoticed for years. One sample visit lets you review them together.",
+    reasons: [
+      { title: "Spots Silent Changes", description: "Checks sugar, HbA1c, lipids and thyroid, which often shift before you feel unwell." },
+      { title: "Covers Key Organs", description: "Liver, kidney, blood count, iron, vitamin and cardiac risk tests give your doctor a wider picture." },
+      { title: "Choose What You Need", description: "The Executive package is ₹1,800; smaller options start at ₹799." },
+    ],
+  },
+  faqs: [
+    { question: "How much does a full body checkup cost in Panchkula?", answer: "The Executive Full Body Checkup is ₹1,800. Smaller options are ₹799, ₹999 and ₹1,199." },
+    { question: "Is there a full body checkup under ₹1000?", answer: "Yes. ₹799 covers blood count, sugar, HbA1c, thyroid, liver, kidney, lipid, iron and urine. ₹999 adds vitamin D and B12." },
+    { question: "Is home sample collection available in Panchkula?", answer: "Yes, home sample collection is available in Panchkula. Confirm any collection charge when you book." },
+    { question: "Is fasting required?", answer: "Yes, fast for 10-12 hours. Plain water is allowed. Ask your doctor about diabetes medicines." },
+    { question: "How soon will I get my report?", answer: "Reports are typically delivered digitally within 24-48 hours of sample collection." },
+  ],
+  relatedTests: ["cbc-test", "blood-sugar-test", "hba1c-test", "lipid-profile", "thyroid-profile-test", "liver-function-test", "kidney-function-test", "urine-examination"],
+  interlinks: {
+    badge: "Included Services & Local Availability",
+    heading: "What's Included & Nearby Availability",
+    description: "Checking the full body checkup price? See what is included and how to book near you.",
+    items: [
+      { title: "What's Included in This Price?", subtitle: "Full Body Checkup Details", description: "See every test, preparation and report time.", href: "/packages/executive-full-body-checkup", icon: "FiActivity", badge: "Package Details", badgeColor: "bg-teal-100 text-teal-800 border-teal-200", btnText: "Explore Package", tracking: "price-interlink-service" },
+      { title: "Available Near You in Panchkula", subtitle: "Location & Home Collection", description: "Find our Sector 21 centre and collection coverage.", href: "/locations/panchkula", icon: "FiMapPin", badge: "Panchkula Location", badgeColor: "bg-sky-100 text-sky-800 border-sky-200", btnText: "Visit Panchkula Page", tracking: "price-interlink-location" },
+    ],
+  },
+  cta: {
+    title: "Book Your Full Body Checkup in Panchkula Today",
+    description: "Clear pricing, digital reports and home sample collection across Panchkula.",
+    offerPrice: 1800, actualPrice: 2500, buttonText: "Book a Test", testName: "Full Body Checkup",
+    blogUrl: "/blogs/full-body-checkup-test-list", serviceUrl: "/packages/executive-full-body-checkup",
+    locationUrl: "/locations/panchkula", packageUrl: "/packages",
+    highlights: ["Home Sample Collection", "Digital Report", "Affordable Rate", "Fast Turnaround"],
+  },
 }
 ];
+
+
+
+
+

@@ -1,6 +1,6 @@
 import SITE_CONFIG from "../siteConfig";
 import { getTestPrice } from "./tests";
-
+const link = (title, href, description) => ({ title, href, description });
 export const blogs = [
 {
   id: 1, 
@@ -7295,8 +7295,8 @@ export const blogs = [
     name: SITE_CONFIG.fullName,
     image: SITE_CONFIG.logo,
   },
-  publishedAt: "2026-11-30T10:00:00+05:30",
-  updatedAt: "2026-11-30T10:00:00+05:30",
+  publishedAt:"November 30, 2026",
+  updatedAt: "November 30, 2026",
   readingTime: "11 min read",
   coverImage: "/blogs/typhoid-test-guide.webp",
   featured: true,
@@ -7553,8 +7553,8 @@ export const blogs = [
     name: SITE_CONFIG.fullName,
     image: SITE_CONFIG.logo,
   },
-  publishedAt: "2026-11-30T10:00:00+05:30",
-  updatedAt: "2026-11-30T10:00:00+05:30",
+  publishedAt: "November 30, 2026",
+  updatedAt: "November 30, 2026",
   readingTime: "10 min read",
   coverImage: "/blogs/blood-sugar-test-guide.webp",
   featured: true,
@@ -7787,18 +7787,74 @@ export const blogs = [
     serviceLink: "/tests/blood-sugar-test",
     serviceName: "Blood Sugar Test"
   }
+},
+
+{
+  id: 18,
+  slug: "full-body-checkup-test-list",
+  title: "Full Body Checkup Test List: Price, Fasting & What's Included",
+  excerpt: "Full body checkup test list explained: what each test checks, what is left out, fasting rules, price and how to read your report.",
+  category: "Health Tips",
+  author: { name: SITE_CONFIG.fullName, image: SITE_CONFIG.logo },
+  publishedAt: "December 31, 2026",
+  readingTime: "7 min read",
+  coverImage: "/blogs/full-body-checkup-guide.webp",
+  featured: true,
+  relatedPackages: ["executive-full-body-checkup", "mega-health-checkup-advance-package", "mega-health-checkup-premium-package", "mega-health-checkup-super-package", "executive-full-body-checkup"],
+  relatedTests: ["cbc-test", "hba1c-test", "blood-sugar-test", "lipid-profile", "thyroid-profile-test", "liver-function-test", "kidney-function-test", "urine-examination"],
+  seo: {
+    title: "Full Body Checkup Test List, Price & Fasting Rules",
+    description: "Full body checkup test list: what each test checks, what is not included, fasting time, price from ₹799 to ₹1,800 and how to read your report.",
+    keywords: ["full body checkup test list", "what is included in full body checkup", "full body checkup fasting time", "full body checkup report", "full body checkup preparation", "full body blood test", "full body checkup price", "full body checkup for women", "full body checkup for senior citizens"],
+  },
+  quickInfo: { "What You Will Learn": "Full Body Checkup", price: 1800, sample: "Blood", fasting: "10-12 Hours", reportTime: "24-48 Hours", homeCollection: "Available", recommendedFor: "Routine Checkup, Family History, Fatigue", booking: "Phone / WhatsApp" },
+  tags: ["Full Body Checkup", "Full Body Test", "Full Body Checkup Test List", "Full Body Checkup Price", "Preventive Health Checkup", "Health Packages", "Full Body Checkup in Panchkula", "Home Sample Collection"],
+  content: [
+    { type: "answer", title: "Direct Answer: What Is Included in a Full Body Checkup?", text: "A routine full body checkup usually includes a CBC, blood sugar and HbA1c, lipid profile, liver and kidney function, thyroid and urine tests. Some add iron, vitamin D and B12. The list varies by package, and none checks for every disease." },
+    { type: "table", title: "Executive Full Body Checkup Test List", headers: ["Test", "What it checks"], rows: [["Complete Hemogram", "Haemoglobin, white cells, platelets"], ["Diabetes Profile", "Blood sugar control"], ["Lipid & Cardiac Risk Markers", "Cholesterol and heart risk indicators"], ["Liver Function Test", "Liver enzymes, bilirubin, proteins"], ["Renal Function Test", "Kidney markers"], ["Thyroid Profile", "Thyroid function"], ["Iron Deficiency Profile", "Iron status"], ["Vitamin D & B12", "Vitamin levels"], ["Hormone & Pancreatic Profiles", "Hormone and pancreas markers"], ["Electrolytes", "Salt and fluid balance"]] },
+    { type: "heading", level: 2, text: "What Is a Full Body Checkup?" }, { type: "paragraph", text: "It is a bundle of routine tests booked together to review general health. The name is a little generous: it looks at common markers, not every part of the body." },
+    { type: "heading", level: 2, text: "Full Body Checkup Price" }, { type: "table", title: "Package Comparison", headers: ["Package", "Price", "Adds"], rows: [["Executive Full Body Checkup", "₹1,800", "Cardiac risk, vitamins, hormones, electrolytes (no urine test)"], ["Mega Advance", "₹799", "Routine blood and urine tests"], ["Mega Premium", "₹999", "Adds vitamin D and B12"], ["Mega Super", "₹1,199", "Adds CRP and RA test"]] },
+    { type: "heading", level: 2, text: "How to Prepare" }, { type: "list", items: ["Fast for 10-12 hours; plain water is fine", "Avoid alcohol for 24 hours", "Ask your doctor about morning medicines", "Mention supplements, including biotin", "Carry earlier reports"] },
+    { type: "heading", level: 2, text: "How to Read Your Report" }, { type: "paragraph", text: "Each value appears beside the laboratory's reference range, often with a flag for high or low. A single flagged value is not a diagnosis. Your doctor looks at how far it is from the range, your symptoms and earlier results, and may ask for a repeat." },
+    { type: "heading", level: 2, text: "What Is Not Included?" }, { type: "paragraph", text: "The Executive package does not include a urine test, ECG, X-ray, ultrasound, blood pressure measurement or cancer screening. See a doctor about symptoms even if the report is normal." },
+    { type: "heading", level: 2, text: "Full Body Checkup for Women" }, { type: "paragraph", text: "Women may need checks beyond the core list depending on age and symptoms, such as hormone tests or screening advised by a gynaecologist. Tell us if you could be pregnant." },
+    { type: "heading", level: 2, text: "Full Body Checkup for Senior Citizens" }, { type: "paragraph", text: "Older adults often monitor sugar, kidney function and blood count. Fasting should be planned carefully for anyone on diabetes medicines. Our senior citizen packages add further tests." },
+    { type: "heading", level: 2, text: "How Often Should You Get One?" }, { type: "paragraph", text: "There is no single interval for everyone. Age, family history, existing conditions and past results all matter, so ask your doctor." },
+    { type: "interlinking", title: "Full Body Checkup Services & Pricing", description: "Compare and book.", items: [
+      { title: "Full Body Checkup Price", description: "Compare four options.", href: "/prices/full-body-checkup-price-panchkula" },
+      { title: "Package Details", description: "Every included test.", href: "/packages/executive-full-body-checkup" },
+      { title: "HbA1c Test", description: "Three-month sugar average.", href: "/tests/hba1c-test" },
+    ] },
+    { type: "interlinking", title: "Areas We Serve", description: "Booking by location.", items: [
+      { title: "Chandigarh", description: "Home collection on request.", href: "/locations/full-body-checkup-in-chandigarh" },
+      { title: "Panchkula", description: "Centre and home collection.", href: "/locations/panchkula" },
+      { title: "Mohali", description: "Collection on request.", href: "/locations/mohali" },
+      { title: "Zirakpur", description: "Collection on request.", href: "/locations/zirakpur" },
+    ] },
+    { type: "heading", level: 2, text: "Key Takeaways" }, { type: "list", items: ["Compare packages by test list, not by name", "Fast for 10-12 hours", "The ₹1,800 Executive package includes vitamin D and B12", "A normal report does not rule out every illness"] },
+    { type: "references", items: [
+      { title: "Complete Blood Count (CBC)", publisher: "MedlinePlus", url: "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/" },
+      { title: "Hemoglobin A1C (HbA1c) Test", publisher: "MedlinePlus", url: "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/" },
+      { title: "Cholesterol Testing and Results", publisher: "MedlinePlus", url: "https://medlineplus.gov/lab-tests/cholesterol-testing-and-results/" },
+    ] },
+  ],
+  faq: [
+    { question: "What is included in a full body checkup?", answer: "Usually blood count, sugar, lipid, liver, kidney and thyroid tests. Check each package's list." },
+    { question: "How much does a full body checkup cost?", answer: "Our packages here range from ₹799 to ₹1,800." },
+    { question: "How many hours of fasting are needed?", answer: "10-12 hours for these packages." },
+    { question: "Can I drink water before the test?", answer: "Yes, plain water is allowed." },
+    { question: "Can I drink tea or coffee while fasting?", answer: "No, have it after your sample is taken." },
+    { question: "Can it detect cancer?", answer: "Not reliably. Cancer screening needs specific tests advised by a doctor." },
+    { question: "Does it include ECG?", answer: "No, it is a blood test package." },
+    { question: "Is vitamin D included?", answer: "Yes, in the Executive package, along with B12." },
+    { question: "How long do reports take?", answer: "Usually 24-48 hours." },
+    { question: "Can I give samples at home?", answer: "Home collection is available in Panchkula, and on request in nearby areas." },
+    { question: "Do I need a prescription?", answer: "You can book routine screening directly, but have a doctor interpret the results." },
+    { question: "Should I test during a fever?", answer: "See a doctor first. A fever needs targeted tests, and routine values may change during illness." },
+  ],
+  cta: { title: "Book Full Body Checkup", description: "Routine testing with home sample collection and digital reports.", buttonText: "Book Test Now", whatsappText: "Hi, I want to book a full body checkup.", features: ["Home Collection", "Diagnostic Tests", "Digital Reports", "Panchkula Centre"], serviceLink: "/packages/executive-full-body-checkup" },
 }
 
 ];
 
-/*
-// Template for adding new blogs:
-{
-  id: 6,
-  slug: "your-blog-slug",
-  title: "...",
-  excerpt: "...",
-  category: "...",
-  ...
-}
-*/
+

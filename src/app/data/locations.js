@@ -5313,6 +5313,76 @@ The test checks 18 parameters, including colour, protein, sugar, ketones, blood,
 
   heroSubtitle:
     "Book your urine routine and microscopy test with simple sample collection, reliable testing, and fast digital report delivery.",
+},
+{
+  id: 24,
+  slug: "full-body-checkup-in-chandigarh",
+  city: "Chandigarh",
+  state: "Chandigarh",
+  title: "Full Body Checkup in Chandigarh",
+  shortDescription: "Looking for a full body checkup in Chandigarh? Shyam Labs offers packages from ₹799 with home sample collection on request and digital reports.",
+  hours: SITE_CONFIG.hours,
+  areas: ["Chandigarh", "Panchkula", "Mohali", "Kalka", "Pinjore", "Derabassi", "Zirakpur"],
+  services: ["home-sample-collection"],
+  seo: {
+    title: "Full Body Checkup in Chandigarh | Home Collection",
+    description: "Looking for a full body checkup in Chandigarh? Packages from ₹799, home sample collection on request and digital reports.",
+    keywords: [
+      "full body checkup in chandigarh", "full body test chandigarh", "complete body checkup chandigarh",
+      "whole body checkup chandigarh", "full body checkup price chandigarh", "full body checkup at home chandigarh",
+      "health checkup packages chandigarh", "full body checkup near me",
+    ],
+  },
+  overview: {
+    heading: "Affordable Full Body Checkup & Home Sample Collection in Chandigarh",
+    paragraphs: [
+      "Office schedules, college hours and family duties make routine testing easy to postpone for people living in Chandigarh. A full body checkup groups the common tests into one visit: blood count, sugar, cholesterol, thyroid, liver, kidney, iron and vitamins.\n\nShyam Budget Friendly Labs is based at Booth No. 199, Sector 21, Panchkula. We have no branch inside Chandigarh, so home visits there are arranged on request.",
+      "Call a day ahead with your sector and preferred package. Once your slot is confirmed, begin your 10-12 hour fast drinking only plain water.\n\nSamples are processed at a partner laboratory, and reports are shared digitally, usually within 24-48 hours.",
+      "Our Executive Full Body Checkup is ₹1,800 and includes vitamin D, B12, cardiac risk and hormone profiles. Smaller packages start at ₹799.",
+    ],
+    highlights: ["Home Sample Collection on Request", "Packages from ₹799", "Digital Reports", "Partner Lab Processing", "Walk-In at Sector 21 Panchkula"],
+  },
+  popularTests: { heading: "Popular Blood Tests Near Chandigarh", test: ["cbc-test", "hba1c-test", "blood-sugar-test", "lipid-profile", "thyroid-profile-test", "liver-function-test", "kidney-function-test", "urine-examination"] },
+  packages: ["executive-full-body-checkup", "mega-health-checkup-advance-package", "mega-health-checkup-premium-package", "mega-health-checkup-super-package"],
+  process: {
+    heading: "How to Get a Full Body Checkup in Chandigarh",
+    steps: [
+      { title: "Book Your Package", description: "Call or WhatsApp +91 9914899300 with your sector." },
+      { title: "Schedule Home Collection", description: "Confirm an early-morning slot before fasting." },
+      { title: "Sample Collection", description: "Give your blood sample." },
+      { title: "Receive Digital Report", description: "Get your report digitally, usually in 24-48 hours." },
+    ],
+  },
+  healthConditions: ["Diabetes Screening", "Cholesterol Monitoring", "Thyroid Health", "Liver & Kidney Health"],
+  whoShouldGetTested: ["Working Professionals", "Senior Citizens", "People with a Family History of Diabetes", "People with Persistent Fatigue", "Those with a Desk-Based Routine", "Anyone Advised by a Doctor"],
+  popularSearches: ["Full Body Checkup in Chandigarh", "Full Body Checkup Price Chandigarh", "Full Body Test Near Me", "Complete Body Checkup Chandigarh", "Whole Body Checkup", "Full Body Checkup at Home", "Health Checkup Chandigarh", "Full Body Checkup Panchkula"],
+  sections: [
+    { title: "Full Body Checkup Services in Chandigarh", content: ["Residents can book for themselves or for parents, subject to slot availability.", "The Executive package does not include a urine test, ECG, X-ray, ultrasound or cancer screening."] },
+    { title: "Doorstep Sample Collection in Chandigarh", content: ["Home visits are on request, so please confirm before fasting.", "Keep earlier reports and your medicine list ready for your doctor."] },
+    { title: "Why Choose Shyam Labs?", content: ["Listed prices let you compare packages by the tests you need.", "Walk-ins are welcome at Booth No. 199, Sector 21, Panchkula."] },
+  ],
+  nearbyAreas: ["Chandigarh", "Panchkula", "Mohali", "Kalka", "Pinjore", "Derabassi", "Zirakpur"],
+  faq: [
+    { question: "What is the full body checkup price in Chandigarh?", answer: "Packages are ₹799, ₹999, ₹1,199 and ₹1,800. Confirm any home collection charge when booking." },
+    { question: "Do you have a centre in Chandigarh?", answer: "No. Our collection centre is in Sector 21, Panchkula." },
+    { question: "Is home sample collection available in Chandigarh?", answer: "It is arranged on request. Call +91 9914899300 to check your sector." },
+    { question: "What tests are included?", answer: "The Executive package covers hemogram, diabetes, lipid, cardiac risk, liver, renal, thyroid, iron, vitamin D, B12, hormone, pancreatic and electrolyte profiles." },
+    { question: "Is fasting required?", answer: "Yes, 10-12 hours. Plain water is allowed." },
+    { question: "Can senior citizens book from home?", answer: "Yes, subject to slot availability. Ask a doctor first about fasting if they take diabetes medicines." },
+  ],
+  facts: [
+    { label: "Starting Price", value: 799 },
+    { label: "Report Time", value: "24-48 Hours" },
+    { label: "Collection Service", value: "Home Pickup on Request" },
+    { label: "Fasting", value: "10-12 Hours" },
+    { label: "Lab Location", value: "Sector 21, Panchkula" },
+  ],
+  tags: ["Full Body Checkup Chandigarh", "Full Body Test Chandigarh", "Complete Body Checkup Chandigarh", "Health Checkup Packages Chandigarh", "Home Sample Collection Chandigarh", "Pathology Lab Chandigarh", "Preventive Health Checkup", "Full Body Checkup Tricity"],
+  cta: { title: "Book a Full Body Checkup in Chandigarh Today", description: "Confirm a home collection slot and receive your report digitally.", phone: "tel:+919914899300", highlights: ["Home Sample Collection", "Affordable Packages", "Digital Reports"] },
+  author: "Shyam Budget Friendly Labs",
+  image: "/locations/chandigarh.jpeg",
+  heroTitle: "Affordable Full Body Checkup & Home Sample Collection in Chandigarh",
+  heroSubtitle: "Book your full body checkup with sample collection on request and digital report delivery.",
 }
 ];
 

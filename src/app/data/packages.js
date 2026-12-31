@@ -5159,241 +5159,55 @@ preparation: [
   ],
 },
 {
-  id: "executive-full-body-checkup",
-
-  slug: "executive-full-body-checkup",
-
+  id: "executive-full-body-checkup", slug: "executive-full-body-checkup",
   name: "Executive Full Body Checkup",
-
-  shortDescription:
-    "Comprehensive preventive health package covering diabetes, thyroid, heart, liver, kidney, vitamins, and complete blood health for annual wellness screening.",
-
-  description:
-    "The Executive Full Body Checkup is a comprehensive preventive health screening package designed to evaluate your overall health. It includes diabetes screening, thyroid function, liver and kidney evaluation, cardiac risk assessment, vitamin deficiency testing, complete blood analysis, hormone profile, and electrolyte assessment to help detect lifestyle-related diseases at an early stage.",
-
-  tags: [
-    "executive-health",
-    "full-body",
-    "preventive",
-    "diabetes",
-    "thyroid",
-    "heart",
-    "liver",
-    "kidney",
-    "vitamins",
-    "wellness",
-  ],
-
-  price: 1800,
-
-  originalPrice: 2500,
-
-  discount: "28% OFF",
-
-  reportTime: "24-48 Hours",
-
-  fasting: "10-12 Hours",
-
-  homeCollection: true,
-
+  shortDescription: "Executive full body checkup in Panchkula at ₹1,800: diabetes, heart, thyroid, liver, kidney, iron, vitamin D and B12.",
+  description: "A wider preventive package for adults in Panchkula, covering blood count, diabetes, lipid and cardiac risk, thyroid, liver, renal, iron, vitamin, hormone, pancreatic and electrolyte profiles. Samples are processed at a partner laboratory.",
+  tags: ["executive-health", "full-body", "preventive", "diabetes", "thyroid", "heart", "liver", "kidney", "vitamins", "wellness"],
+  price: 1800, originalPrice: 2500, discount: "28% OFF", reportTime: "24-48 Hours", fasting: "10-12 Hours", homeCollection: true,
   recommendedFor: [
-    {
-      title: "Working Professionals",
-      description:
-        "Ideal for executives and professionals seeking a complete annual health evaluation.",
-      icon: "briefcase",
-    },
-    {
-      title: "Adults Above 30 Years",
-      description:
-        "Recommended for routine preventive health screening and early disease detection.",
-      icon: "users",
-    },
-    {
-      title: "People with Family History of Lifestyle Diseases",
-      description:
-        "Useful for monitoring diabetes, cholesterol, thyroid disorders, and heart health.",
-      icon: "activity",
-    },
-    {
-      title: "Annual Preventive Checkups",
-      description:
-        "Supports proactive healthcare and long-term wellness monitoring.",
-      icon: "calendar",
-    },
+    { title: "Working Professionals", description: "A broad yearly review.", icon: "briefcase" },
+    { title: "Adults Above 30 Years", description: "Routine preventive screening.", icon: "users" },
+    { title: "Family History", description: "Diabetes, thyroid or heart disease in the family.", icon: "activity" },
+    { title: "Annual Checkup", description: "Compare with earlier reports.", icon: "calendar" },
   ],
-
   preparation: [
-    {
-      title: "Fast for 10–12 Hours",
-      description:
-        "A fasting period is recommended for accurate blood glucose and lipid profile results. Plain water is allowed.",
-    },
-    {
-      title: "Drink Plenty of Water",
-      description:
-        "Stay well hydrated before sample collection for a smoother blood draw.",
-    },
-    {
-      title: "Avoid Alcohol & Heavy Exercise",
-      description:
-        "Avoid alcohol and strenuous physical activity for at least 24 hours before testing.",
-    },
-    {
-      title: "Carry Previous Reports",
-      description:
-        "Bring earlier laboratory reports if available for better comparison of health parameters.",
-    },
-    {
-      title: "Inform About Medications",
-      description:
-        "Tell our healthcare team about any medications or supplements you are taking.",
-    },
+    { title: "Fast for 10–12 Hours", description: "Plain water is allowed." },
+    { title: "Avoid Alcohol & Heavy Exercise", description: "For 24 hours before testing." },
+    { title: "Inform About Medications", description: "Ask your doctor before changing any dose." },
+    { title: "Carry Previous Reports", description: "They help comparison." },
   ],
-
-  testsCount: 13,
-
-  category: "Executive Health Checkup",
-
-  rating: 4.9,
-
-  reviews: 187,
-
+  testsCount: 13, category: "Executive Health Checkup", rating: 4.9, reviews: 187,
   image: "/packages/executive-full-body-checkup.webp",
-
-  highlights: [
-    "Complete Hemogram",
-    "Cardiac Risk Markers",
-    "Thyroid Profile",
-    "Vitamin D & B12",
-    "Diabetes Profile",
-    "Home Sample Collection",
-  ],
-
+  highlights: ["Complete Hemogram", "Cardiac Risk Markers", "Thyroid Profile", "Vitamin D & B12", "Diabetes Profile", "Home Sample Collection"],
   benefits: [
-    {
-      title: "Comprehensive Health Assessment",
-      description:
-        "Evaluates major body systems through advanced preventive health screening.",
-    },
-    {
-      title: "Early Disease Detection",
-      description:
-        "Helps identify diabetes, thyroid disorders, cardiovascular risk, and nutritional deficiencies.",
-    },
-    {
-      title: "Lifestyle Disease Monitoring",
-      description:
-        "Supports long-term monitoring of cholesterol, blood sugar, liver, and kidney health.",
-    },
-    {
-      title: "Convenient Preventive Care",
-      description:
-        "Includes home sample collection with secure digital reports.",
-    },
+    { title: "Broad Assessment", description: "Reviews several body systems together." },
+    { title: "Early Clues", description: "Flags changes that may have no symptoms." },
+    { title: "Digital Reports", description: "Easy to keep and compare." },
   ],
-
   testCategories: [
-    {
-      title: "Blood Health",
-      tests: ["Complete Hemogram"],
-    },
-    {
-      title: "Heart Health",
-      tests: [
-        "Cardiac Risk Markers",
-        "Lipid Profile",
-      ],
-    },
-    {
-      title: "Diabetes",
-      tests: ["Diabetes Profile"],
-    },
-    {
-      title: "Thyroid Health",
-      tests: ["Thyroid Profile"],
-    },
-    {
-      title: "Liver Function",
-      tests: ["Liver Function Test"],
-    },
-    {
-      title: "Kidney Function",
-      tests: ["Renal Function Test"],
-    },
-    {
-      title: "Vitamin Assessment",
-      tests: [
-        "Vitamin D",
-        "Vitamin B12",
-      ],
-    },
-    {
-      title: "Hormonal Health",
-      tests: ["Hormone Profile"],
-    },
-    {
-      title: "Electrolytes",
-      tests: ["Electrolytes"],
-    },
+    { title: "Blood & Iron", tests: ["Complete Hemogram", "Iron Deficiency Profile"] },
+    { title: "Heart & Diabetes", tests: ["Lipid Profile", "Cardiac Risk Markers", "Diabetes Profile"] },
+    { title: "Organs", tests: ["Liver Function Test", "Renal Function Test", "Pancreatic Profile", "Electrolytes"] },
+    { title: "Thyroid & Hormones", tests: ["Thyroid Profile", "Hormone Profile"] },
+    { title: "Vitamins", tests: ["Vitamin D", "Vitamin B12"] },
   ],
-
-  includedTests: [
-    "Complete Hemogram",
-    "Lipid Profile",
-    "Cardiac Risk Markers",
-    "Electrolytes",
-    "Iron Deficiency Profile",
-    "Vitamin D",
-    "Vitamin B12",
-    "Diabetes Profile",
-    "Pancreatic Profile",
-    "Hormone Profile",
-    "Liver Function Test",
-    "Renal Function Test",
-    "Thyroid Profile",
-  ],
-
+  includedTests: ["Complete Hemogram", "Lipid Profile", "Cardiac Risk Markers", "Electrolytes", "Iron Deficiency Profile", "Vitamin D", "Vitamin B12", "Diabetes Profile", "Pancreatic Profile", "Hormone Profile", "Liver Function Test", "Renal Function Test", "Thyroid Profile"],
   seo: {
-    introduction:
-      "The Executive Full Body Checkup provides comprehensive preventive screening for diabetes, thyroid, cardiac health, liver, kidneys, vitamins, and overall wellness.",
-
-    whyImportant:
-      "Routine executive health screening helps detect lifestyle diseases before symptoms become severe.",
-
-    benefits:
-      "This package evaluates multiple body systems to support early diagnosis and preventive healthcare.",
-
-    homeCollection:
-      "Convenient home sample collection with secure digital reports delivered within 24–48 hours.",
-
-    conclusion:
-      "The Executive Full Body Checkup is an ideal annual wellness package for professionals and adults seeking comprehensive preventive healthcare.",
+    introduction: "Book the Executive Full Body Checkup in Panchkula at ₹1,800, with home sample collection or a walk-in at Sector 21.",
+    whyImportant: "Raised sugar and cholesterol often cause no early symptoms.",
+    benefits: "Heart, metabolic, organ and vitamin markers in one report.",
+    homeCollection: "Home sample collection is available in Panchkula. Confirm any charge when booking.",
+    conclusion: "Have a doctor read the report with your history.",
   },
-
   faqs: [
-    {
-      question: "Who should take this package?",
-      answer:
-        "Adults, professionals, and individuals looking for a comprehensive annual preventive health checkup.",
-    },
-    {
-      question: "Is fasting required?",
-      answer:
-        "Yes. A fasting period of 10–12 hours is recommended.",
-    },
-    {
-      question: "When will I receive my reports?",
-      answer:
-        "Reports are generally available within 24–48 hours after sample collection.",
-    },
-    {
-      question: "Is home sample collection available?",
-      answer:
-        "Yes. Home sample collection is available in selected service areas.",
-    },
+    { question: "What is the price of the Executive Full Body Checkup?", answer: "₹1,800." },
+    { question: "Is fasting required?", answer: "Yes, 10–12 hours." },
+    { question: "Are vitamin D and B12 included?", answer: "Yes, both." },
+    { question: "Is a urine test included?", answer: "No. Book a urine routine test separately if needed." },
   ],
 },
+
 {
   id: "jaanch-thyroid-profile-advanced",
 
